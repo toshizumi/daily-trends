@@ -1,0 +1,521 @@
+{
+ "date": "2026-12-06",
+ "collected_at": "2026-12-06T11:10+09:00",
+ "errors": {},
+ "google": [
+  {
+   "term": "蒲鉾",
+   "traffic": "1000+",
+   "news_title": "老舗かまぼこ製造 倒産廃業相次ぐ",
+   "news_url": "https://news.yahoo.co.jp/pickup/6605203",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "ニスモフェスティバル",
+   "traffic": "500+",
+   "news_title": "今年は“1.5倍”出品の大豊作。GTマシンパーツが買えるガレージセールも実施、2年ぶりのニスモフェスティバル開幕",
+   "news_url": "https://www.as-web.jp/supergt/1381043",
+   "news_source": "autosport web"
+  },
+  {
+   "term": "fns 歌謡 祭 2 夜",
+   "traffic": "500+",
+   "news_title": "FNS歌謡祭2026・第2夜の出演者と歌唱曲一覧 12月9日放送、コラボ企画も",
+   "news_url": "https://www.fukuishimbun.co.jp/articles/-/2764735",
+   "news_source": "福井新聞社"
+  },
+  {
+   "term": "阿部慎之助",
+   "traffic": "500+",
+   "news_title": "",
+   "news_url": "",
+   "news_source": ""
+  },
+  {
+   "term": "山口那津男",
+   "traffic": "500+",
+   "news_title": "",
+   "news_url": "",
+   "news_source": ""
+  },
+  {
+   "term": "ヤッホイ",
+   "traffic": "500+",
+   "news_title": "",
+   "news_url": "",
+   "news_source": ""
+  },
+  {
+   "term": "稲田朋美",
+   "traffic": "200+",
+   "news_title": "滋賀県 三日月知事 特急廃止なら湖西線の本数充実など要求へ",
+   "news_url": "https://news.web.nhk/newsweb/na/nd-20261204de86323",
+   "news_source": "NHKニュース"
+  },
+  {
+   "term": "ファクトチェック",
+   "traffic": "200+",
+   "news_title": "",
+   "news_url": "",
+   "news_source": ""
+  },
+  {
+   "term": "伊達みきお",
+   "traffic": "200+",
+   "news_title": "サンド伊達「今日はあんまり調子がよくない」現在の体調明かす「あんまり舌が回ってない」（スポニチアネックス）",
+   "news_url": "https://news.yahoo.co.jp/articles/66aa7934a6fd60e673cc4a4e97d00607fb7d395a",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "サンドウィッチマン 伊達",
+   "traffic": "100+",
+   "news_title": "サンド伊達 著書、舞台、出演番組全てが「本当に面白い」と絶賛するコンビ「凄い才能だな」（スポニチアネックス）",
+   "news_url": "https://news.yahoo.co.jp/articles/06f001991eb613e2caa11e977568a0ab530bfbbe",
+   "news_source": "Yahoo!ニュース"
+  }
+ ],
+ "x": [
+  {
+   "term": "めちゃイケ",
+   "hours": 17,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E3%82%81%E3%81%A1%E3%82%83%E3%82%A4%E3%82%B1"
+  },
+  {
+   "term": "私の同居相手",
+   "hours": 16,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=%E7%A7%81%E3%81%AE%E5%90%8C%E5%B1%85%E7%9B%B8%E6%89%8B"
+  },
+  {
+   "term": "ナゾリ博士の翻訳",
+   "hours": 16,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E3%83%8A%E3%82%BE%E3%83%AA%E5%8D%9A%E5%A3%AB%E3%81%AE%E7%BF%BB%E8%A8%B3"
+  },
+  {
+   "term": "ゲーム年齢",
+   "hours": 13,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E3%82%B2%E3%83%BC%E3%83%A0%E5%B9%B4%E9%BD%A2"
+  },
+  {
+   "term": "岡村さん",
+   "hours": 13,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E5%B2%A1%E6%9D%91%E3%81%95%E3%82%93"
+  },
+  {
+   "term": "#ポケモンとルームシェア",
+   "hours": 12,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%23%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%81%A8%E3%83%AB%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%A7%E3%82%A2"
+  },
+  {
+   "term": "#ぶち割れ16",
+   "hours": 11,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%23%E3%81%B6%E3%81%A1%E5%89%B2%E3%82%8C16"
+  },
+  {
+   "term": "#遊んだゲームで年齢がバレる",
+   "hours": 10,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%23%E9%81%8A%E3%82%93%E3%81%A0%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%A7%E5%B9%B4%E9%BD%A2%E3%81%8C%E3%83%90%E3%83%AC%E3%82%8B"
+  },
+  {
+   "term": "#SixTONESANN",
+   "hours": 9,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%23SixTONESANN"
+  },
+  {
+   "term": "鳴尾記念",
+   "hours": 9,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E9%B3%B4%E5%B0%BE%E8%A8%98%E5%BF%B5"
+  },
+  {
+   "term": "ユナイテッド",
+   "hours": 9,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E3%83%A6%E3%83%8A%E3%82%A4%E3%83%86%E3%83%83%E3%83%89"
+  },
+  {
+   "term": "カイセド",
+   "hours": 9,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E3%82%AB%E3%82%A4%E3%82%BB%E3%83%89"
+  },
+  {
+   "term": "#GamerBio",
+   "hours": 8,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%23GamerBio"
+  },
+  {
+   "term": "バルコラ",
+   "hours": 8,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=%E3%83%90%E3%83%AB%E3%82%B3%E3%83%A9"
+  },
+  {
+   "term": "実年齢とぴったり",
+   "hours": 8,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=%E5%AE%9F%E5%B9%B4%E9%BD%A2%E3%81%A8%E3%81%B4%E3%81%A3%E3%81%9F%E3%82%8A"
+  },
+  {
+   "term": "アスパラ",
+   "hours": 8,
+   "best_rank": 10,
+   "url": "https://x.com/search?q=%E3%82%A2%E3%82%B9%E3%83%91%E3%83%A9"
+  },
+  {
+   "term": "オファーシリーズ",
+   "hours": 8,
+   "best_rank": 13,
+   "url": "https://x.com/search?q=%E3%82%AA%E3%83%95%E3%82%A1%E3%83%BC%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA"
+  },
+  {
+   "term": "インテレオン",
+   "hours": 8,
+   "best_rank": 13,
+   "url": "https://x.com/search?q=%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AC%E3%82%AA%E3%83%B3"
+  },
+  {
+   "term": "チェルシー",
+   "hours": 8,
+   "best_rank": 14,
+   "url": "https://x.com/search?q=%E3%83%81%E3%82%A7%E3%83%AB%E3%82%B7%E3%83%BC"
+  },
+  {
+   "term": "#めちゃめちゃメチャってるッ",
+   "hours": 7,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%23%E3%82%81%E3%81%A1%E3%82%83%E3%82%81%E3%81%A1%E3%82%83%E3%83%A1%E3%83%81%E3%83%A3%E3%81%A3%E3%81%A6%E3%82%8B%E3%83%83"
+  },
+  {
+   "term": "ウインバリアシオン",
+   "hours": 7,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E3%82%A6%E3%82%A4%E3%83%B3%E3%83%90%E3%83%AA%E3%82%A2%E3%82%B7%E3%82%AA%E3%83%B3"
+  },
+  {
+   "term": "ローシャムパーク",
+   "hours": 7,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=%E3%83%AD%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%A0%E3%83%91%E3%83%BC%E3%82%AF"
+  },
+  {
+   "term": "レディネス",
+   "hours": 7,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E3%83%AC%E3%83%87%E3%82%A3%E3%83%8D%E3%82%B9"
+  },
+  {
+   "term": "ステイヤーズS",
+   "hours": 7,
+   "best_rank": 7,
+   "url": "https://x.com/search?q=%E3%82%B9%E3%83%86%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%BAS"
+  },
+  {
+   "term": "ハジャー",
+   "hours": 7,
+   "best_rank": 9,
+   "url": "https://x.com/search?q=%E3%83%8F%E3%82%B8%E3%83%A3%E3%83%BC"
+  },
+  {
+   "term": "サントス",
+   "hours": 7,
+   "best_rank": 10,
+   "url": "https://x.com/search?q=%E3%82%B5%E3%83%B3%E3%83%88%E3%82%B9"
+  },
+  {
+   "term": "大ちゃん",
+   "hours": 7,
+   "best_rank": 10,
+   "url": "https://x.com/search?q=%E5%A4%A7%E3%81%A1%E3%82%83%E3%82%93"
+  },
+  {
+   "term": "パレストラ",
+   "hours": 7,
+   "best_rank": 10,
+   "url": "https://x.com/search?q=%E3%83%91%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9"
+  },
+  {
+   "term": "スカディまどか",
+   "hours": 7,
+   "best_rank": 13,
+   "url": "https://x.com/search?q=%E3%82%B9%E3%82%AB%E3%83%87%E3%82%A3%E3%81%BE%E3%81%A9%E3%81%8B"
+  },
+  {
+   "term": "アリソン",
+   "hours": 7,
+   "best_rank": 17,
+   "url": "https://x.com/search?q=%E3%82%A2%E3%83%AA%E3%82%BD%E3%83%B3"
+  },
+  {
+   "term": "Prizmmy",
+   "hours": 7,
+   "best_rank": 20,
+   "url": "https://x.com/search?q=Prizmmy"
+  },
+  {
+   "term": "論理学者",
+   "hours": 7,
+   "best_rank": 28,
+   "url": "https://x.com/search?q=%E8%AB%96%E7%90%86%E5%AD%A6%E8%80%85"
+  },
+  {
+   "term": "MBTI診断",
+   "hours": 7,
+   "best_rank": 33,
+   "url": "https://x.com/search?q=MBTI%E8%A8%BA%E6%96%AD"
+  },
+  {
+   "term": "カミナリ",
+   "hours": 6,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E3%82%AB%E3%83%9F%E3%83%8A%E3%83%AA"
+  },
+  {
+   "term": "ワンタイム",
+   "hours": 6,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E3%83%AF%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%A0"
+  },
+  {
+   "term": "クーニャ",
+   "hours": 6,
+   "best_rank": 7,
+   "url": "https://x.com/search?q=%E3%82%AF%E3%83%BC%E3%83%8B%E3%83%A3"
+  },
+  {
+   "term": "きょもじゅり",
+   "hours": 6,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=%E3%81%8D%E3%82%87%E3%82%82%E3%81%98%E3%82%85%E3%82%8A"
+  },
+  {
+   "term": "ケルケズ",
+   "hours": 6,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=%E3%82%B1%E3%83%AB%E3%82%B1%E3%82%BA"
+  },
+  {
+   "term": "ブルーノ",
+   "hours": 6,
+   "best_rank": 9,
+   "url": "https://x.com/search?q=%E3%83%96%E3%83%AB%E3%83%BC%E3%83%8E"
+  },
+  {
+   "term": "エンベウモ",
+   "hours": 6,
+   "best_rank": 14,
+   "url": "https://x.com/search?q=%E3%82%A8%E3%83%B3%E3%83%99%E3%82%A6%E3%83%A2"
+  }
+ ],
+ "hatena": [
+  {
+   "title": "なぜ女児向け変身ヒロインは顔を晒し、男児向け変身ヒーローは仮面で覆うのか―「わたしじゃないわたし」の肯定｜どらすと／門倉整理",
+   "url": "https://note.com/dorasuto/n/n3114baad60f5",
+   "users": 142
+  },
+  {
+   "title": "日系漫画は繁体字が使われる。なぜ簡体字の中国で、繁体字版が読まれるのか - 中華IT最新事情",
+   "url": "https://tamakino.hatenablog.com/entry/2026/12/04/080000",
+   "users": 86
+  },
+  {
+   "title": "駄作とわかっていて観た映画に想像以上にキレて悲しくなってしまった話｜桐山",
+   "url": "https://note.com/kiriyama_lion/n/na358a6ca6c9e",
+   "users": 76
+  },
+  {
+   "title": "総裁選で「化粧が下手」と指摘、首相が資金管理団体からメイク費用など５７６万円支出と説明",
+   "url": "https://www.yomiuri.co.jp/politics/20261205-GYT1T00267/",
+   "users": 85
+  },
+  {
+   "title": "やばい、台湾で普通のマッサージ店だと思って入ったら皆めっちゃおっぱい出てる→実際紛らわしいが、台湾人に聞いた「そういう店とそうじゃない店の見分け方」が参考になる",
+   "url": "https://togetter.com/li/2779093",
+   "users": 129
+  },
+  {
+   "title": "防衛費積み増し検討　最大７０兆円視野、近く高市首相判断―与党・保守層を意識：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2026120500342&g=pol",
+   "users": 71
+  },
+  {
+   "title": "氷河期世代が会社にいないせいで、ゆとり世代以下も静かに死んでいる",
+   "url": "https://anond.hatelabo.jp/20261205204918",
+   "users": 117
+  },
+  {
+   "title": "「朝は食パン2枚と缶コーヒー、夜はラーメン半分」生活保護受給78歳女性の食卓…世帯調査で8割超の「生活苦」明らかに　厚労省に基準額引き上げ要望 | 弁護士JPニュース",
+   "url": "https://www.ben54.jp/news/4158",
+   "users": 75
+  },
+  {
+   "title": "駐日デンマーク大使「日本人はもっと誇りを持って努力しろ。観光で稼ぐとか言ってる場合か」 : アルファルファモザイク＠ネットニュースのまとめ",
+   "url": "https://alfalfalfa.com/articles/11138062.html",
+   "users": 46
+  },
+  {
+   "title": "入学金「二重払い」問題 負担軽減策とった大学は2割余 | NHKニュース",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261205de86661",
+   "users": 50
+  },
+  {
+   "title": "読み終えた瞬間に「生涯これを超える作品にはもう出会えないかもしれない」と思った本はありますか？そんな1冊を教えてください",
+   "url": "https://togetter.com/li/2777599",
+   "users": 772
+  },
+  {
+   "title": "SNS「日本旅行やめた」投稿相次ぐ 感情刺激して収益得る目的か | NHKニュース",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261205de86900",
+   "users": 46
+  },
+  {
+   "title": "ラーメン屋の開店前、待合室にお客様を順番に案内したら、後から来た客から「駐車場に一番に乗り付けたのは自分達だから順番おかしい」と怒鳴られた→入店を断ることに",
+   "url": "https://togetter.com/li/2779159",
+   "users": 35
+  },
+  {
+   "title": "Qwen4-35B-A3B の概要 - 新アーキテクチャとローカル実行環境｜npaka",
+   "url": "https://note.com/npaka/n/ne2fe0dd7d968",
+   "users": 25
+  },
+  {
+   "title": "富裕層なのに住民税非課税、所得データのない国民、データ連係を阻む文字コード、給付付き税額控除に立ちふさがる壁 【JBpressセレクション】精緻な給付や税額控除ができないのはマイナンバーの呪いのため | JBpress (ジェイビープレス)",
+   "url": "https://jbpress.ismedia.jp/articles/-/98297",
+   "users": 27
+  },
+  {
+   "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+   "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+   "users": 30
+  },
+  {
+   "title": "福岡県議会の前事務局トップ、偽造の「継続」指示　進言を無視 | 毎日新聞",
+   "url": "https://mainichi.jp/articles/20261205/k00/00m/010/143000c",
+   "users": 23
+  },
+  {
+   "title": "【速報】ユーチューブ、AI生成楽曲を収益対象外に",
+   "url": "https://www.47news.jp/15335759.html",
+   "users": 40
+  },
+  {
+   "title": "童謡『クラリネットをこわしちゃった』の歌詞、突然はじまる「オーパッキャラマドパッキャラマドパオパオパンパンパン」が素直に怖い",
+   "url": "https://togetter.com/li/2779063",
+   "users": 35
+  },
+  {
+   "title": "引率の先生が「なんと今日は…踏切の向こう側に行きます！」と発表して、それを聞いた園児が興奮で沸き立っているのを目撃した「大冒険だ！」",
+   "url": "https://togetter.com/li/2778956",
+   "users": 61
+  },
+  {
+   "title": "AIが進化する速さで、顧客の仕事を変えられるエンジニアになる - 株式会社ヘンリー エンジニアブログ",
+   "url": "https://dev.henry.jp/entry/2026/12/04/232918",
+   "users": 19
+  },
+  {
+   "title": "薛剣パイヤー、一生ネットの宝物　……で済まない話",
+   "url": "https://ysd.theletter.jp/posts/89e91552-c7c7-4560-a598-16279eb81f59",
+   "users": 10
+  },
+  {
+   "title": "ファンタジー世界の幻惑魔法にかけられゴブリンと誤認して村民を虐殺した女騎士を描いた漫画「心神喪失」は精神障害者の犯罪を罰しない理由の解説として適しているという話",
+   "url": "https://togetter.com/li/2779131",
+   "users": 46
+  },
+  {
+   "title": "個人経営の小料理屋で7名の忘年会、会計で持ってきた伝票が何度計算してみても金額が合わない…店主は「じゃあもういいよ、あっちの言う金額で」と怒鳴る…納得がいかない",
+   "url": "https://togetter.com/li/2779026",
+   "users": 124
+  },
+  {
+   "title": "脆弱性判断AI Agentのおかげで安眠できる",
+   "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
+   "users": 18
+  },
+  {
+   "title": "17年作り続けてきた、しっとりおいしいバナナケーキのレシピ｜finom |おいしい日々",
+   "url": "https://note.com/finom_oyatsu_15/n/n37d98683b754",
+   "users": 10
+  },
+  {
+   "title": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
+   "url": "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
+   "users": 58
+  },
+  {
+   "title": "神様の問い合わせ窓口",
+   "url": "https://anond.hatelabo.jp/20261205101751",
+   "users": 135
+  },
+  {
+   "title": "建設や医療分野にＡＩ重点導入、人手不足克服と生産性向上狙う…政府行動計画案の概要判明",
+   "url": "https://www.yomiuri.co.jp/politics/20261205-GYT1T00375/",
+   "users": 35
+  },
+  {
+   "title": "AIで失敗しがちなHTMLコーディング",
+   "url": "https://speakerdeck.com/clockmaker/261205-ai-slop",
+   "users": 105
+  },
+  {
+   "title": "映画『VIVANT』レビュー。「面白さ」への根本的な疑問と、壮大な「社会実験」の果てに待っていたものとは ＜連載：逃げない映画考察＞ | 映画 ねとらぼ",
+   "url": "https://nlab.itmedia.co.jp/cont/articles/4130819/",
+   "users": 142
+  },
+  {
+   "title": "武田一義｜note",
+   "url": "https://note.com/144takeda",
+   "users": 8
+  },
+  {
+   "title": "魔女と傭兵 | 【第80話(後編)】出禁 / マガポケ | 少年マガジン公式無料漫画アプリ",
+   "url": "https://pocket.shonenmagazine.com/title/02368/episode/446764",
+   "users": 17
+  },
+  {
+   "title": "１０９シネマズ公式ウェブサイトへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第２報）",
+   "url": "https://109cinemas.net/acrp-maintenance/files/info-leak-2.html",
+   "users": 15
+  },
+  {
+   "title": "【日記】Museをインストールしてから1週間が経った｜JAKE",
+   "url": "https://note.com/guiltyjake/n/n44ef90bc0d8b",
+   "users": 18
+  },
+  {
+   "title": "AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し",
+   "url": "https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/",
+   "users": 13
+  },
+  {
+   "title": "私には、ロピアの才能がなかった｜かぜよみるいと",
+   "url": "https://note.com/ruito_kazeyomi/n/n6f9b41edf06e",
+   "users": 4
+  },
+  {
+   "title": "紅葉と紅葉 第10話",
+   "url": "https://manga-one.com/manga/28342/chapter/361840",
+   "users": 5
+  },
+  {
+   "title": "新潟県庁よりも都庁に行くほうが時間かからない上越妙高駅、「仕事で使えない」と改善求める声",
+   "url": "https://www.yomiuri.co.jp/national/20261205-GYT1T00131/",
+   "users": 49
+  },
+  {
+   "title": "なぜパスキーは安全だと言われている？自分の言葉で説明できますか？ - Qiita",
+   "url": "https://qiita.com/TooMe/items/d7a8c1821456a5db8464",
+   "users": 13
+  }
+ ]
+}
