@@ -1,0 +1,521 @@
+{
+ "date": "2026-12-07",
+ "collected_at": "2026-12-07T11:21+09:00",
+ "errors": {},
+ "google": [
+  {
+   "term": "木原稔",
+   "traffic": "1000+",
+   "news_title": "木原官房長官の政治資金パーティー疑惑に新事実発覚 外務省北米局長だけでなく防衛省エリート幹部も招待、複数の法的問題につながる可能性（NEWSポストセブン）",
+   "news_url": "https://news.yahoo.co.jp/articles/269038514c7f7fd064d89dcabd030951d3e258fc",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "鹿児島市",
+   "traffic": "500+",
+   "news_title": "レベル４土砂災害危険警報が鹿児島市に発表",
+   "news_url": "https://newsdig.tbs.co.jp/articles/mbc/3138080?display=1",
+   "news_source": "TBS NEWS DIG"
+  },
+  {
+   "term": "広島菊池",
+   "traffic": "500+",
+   "news_title": "「後輩に食事を断られると激怒」「先輩の頭を…」 窮地の「広島カープ」に求められる“王様”菊池涼介の意識変革 「監督の前では態度が一変」「若手は顔色を窺うように」（デイリー新潮）",
+   "news_url": "https://news.yahoo.co.jp/articles/e6821a3b745cda274f8880447474fa4c5713db1d",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "河本結",
+   "traffic": "500+",
+   "news_title": "「だからファンはやめられない」 賞金1.2億円GET、28歳女子ゴルファーのオフの過ごし方に喝采（THE ANSWER）",
+   "news_url": "https://news.yahoo.co.jp/articles/6b9943ef0af5febfbb3ab65d3a65b8c2292964c1",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "安倍なつみ",
+   "traffic": "500+",
+   "news_title": "「『LOVEマシーン』を見て、後ろめたさがふっきれた」人気絶頂を前に14歳でモー娘。を卒業した福田明日香（41）が明かす、つんく♂に相談した日と脱退後の“ホンネ”（文春オンライン）",
+   "news_url": "https://news.yahoo.co.jp/articles/fc3c81f62d994912d19db62e7b31acb86caff81b",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "警察庁",
+   "traffic": "200+",
+   "news_title": "世田谷一家殺害など4事件懸賞延長",
+   "news_url": "https://news.yahoo.co.jp/pickup/6605332",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "消費税",
+   "traffic": "200+",
+   "news_title": "消費税減税 野党は効果を疑問視",
+   "news_url": "https://news.yahoo.co.jp/pickup/6605245",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "坂口杏里",
+   "traffic": "200+",
+   "news_title": "坂口杏里が決意「もう男の人と絡むのやめよ」「笑っちゃうくらい人生諦めた」（日刊スポーツ）",
+   "news_url": "https://news.yahoo.co.jp/articles/5080c60d8aa5c49d3b283477b952ff0c6def46cf",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "原 辰徳",
+   "traffic": "200+",
+   "news_title": "野球中継に“興味なし”「見ようともしなかった」　小6で170センチ…誰も捕れない剛速球",
+   "news_url": "https://topics.smt.docomo.ne.jp/article/fullcount/sports/fullcount-2052505?page=3",
+   "news_source": "ｄメニューニュース"
+  },
+  {
+   "term": "加護亜依",
+   "traffic": "100+",
+   "news_title": "加護亜依、推定Gcupに細いウエスト！驚きの体幹＆筋トレで「頑張りました」（イーファイト）",
+   "news_url": "https://news.yahoo.co.jp/articles/10f1ae56bb12abcbd75a77ed76a24800d621c70e",
+   "news_source": "Yahoo!ニュース"
+  }
+ ],
+ "x": [
+  {
+   "term": "私のオタクディープ度",
+   "hours": 16,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=%E7%A7%81%E3%81%AE%E3%82%AA%E3%82%BF%E3%82%AF%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E5%BA%A6"
+  },
+  {
+   "term": "私のドリンクタイプ",
+   "hours": 14,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%E7%A7%81%E3%81%AE%E3%83%89%E3%83%AA%E3%83%B3%E3%82%AF%E3%82%BF%E3%82%A4%E3%83%97"
+  },
+  {
+   "term": "左門くん",
+   "hours": 14,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E5%B7%A6%E9%96%80%E3%81%8F%E3%82%93"
+  },
+  {
+   "term": "滝川クリステル",
+   "hours": 14,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E6%BB%9D%E5%B7%9D%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%86%E3%83%AB"
+  },
+  {
+   "term": "カオナシ",
+   "hours": 14,
+   "best_rank": 9,
+   "url": "https://x.com/search?q=%E3%82%AB%E3%82%AA%E3%83%8A%E3%82%B7"
+  },
+  {
+   "term": "チャンピオンズカップ",
+   "hours": 9,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3%E3%82%BA%E3%82%AB%E3%83%83%E3%83%97"
+  },
+  {
+   "term": "クリスマスツリーの日",
+   "hours": 8,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%84%E3%83%AA%E3%83%BC%E3%81%AE%E6%97%A5"
+  },
+  {
+   "term": "#コークオン10周年",
+   "hours": 8,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%23%E3%82%B3%E3%83%BC%E3%82%AF%E3%82%AA%E3%83%B310%E5%91%A8%E5%B9%B4"
+  },
+  {
+   "term": "フェルスタッペン",
+   "hours": 8,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E3%83%95%E3%82%A7%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%83%E3%83%9A%E3%83%B3"
+  },
+  {
+   "term": "チャンピオンズC",
+   "hours": 8,
+   "best_rank": 7,
+   "url": "https://x.com/search?q=%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3%E3%82%BAC"
+  },
+  {
+   "term": "サモナー",
+   "hours": 8,
+   "best_rank": 12,
+   "url": "https://x.com/search?q=%E3%82%B5%E3%83%A2%E3%83%8A%E3%83%BC"
+  },
+  {
+   "term": "咎人コラボ",
+   "hours": 8,
+   "best_rank": 16,
+   "url": "https://x.com/search?q=%E5%92%8E%E4%BA%BA%E3%82%B3%E3%83%A9%E3%83%9C"
+  },
+  {
+   "term": "ミッキーファイト",
+   "hours": 7,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E3%83%9F%E3%83%83%E3%82%AD%E3%83%BC%E3%83%95%E3%82%A1%E3%82%A4%E3%83%88"
+  },
+  {
+   "term": "#調色マスター",
+   "hours": 7,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%23%E8%AA%BF%E8%89%B2%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC"
+  },
+  {
+   "term": "ウィルソンテソーロ",
+   "hours": 7,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%E3%82%A6%E3%82%A3%E3%83%AB%E3%82%BD%E3%83%B3%E3%83%86%E3%82%BD%E3%83%BC%E3%83%AD"
+  },
+  {
+   "term": "パイロマンサー",
+   "hours": 7,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E3%83%91%E3%82%A4%E3%83%AD%E3%83%9E%E3%83%B3%E3%82%B5%E3%83%BC"
+  },
+  {
+   "term": "ラムジェット",
+   "hours": 7,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E3%83%A9%E3%83%A0%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88"
+  },
+  {
+   "term": "ダブルハートボンド",
+   "hours": 7,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=%E3%83%80%E3%83%96%E3%83%AB%E3%83%8F%E3%83%BC%E3%83%88%E3%83%9C%E3%83%B3%E3%83%89"
+  },
+  {
+   "term": "骨盤骨折",
+   "hours": 7,
+   "best_rank": 7,
+   "url": "https://x.com/search?q=%E9%AA%A8%E7%9B%A4%E9%AA%A8%E6%8A%98"
+  },
+  {
+   "term": "テニミュ",
+   "hours": 7,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=%E3%83%86%E3%83%8B%E3%83%9F%E3%83%A5"
+  },
+  {
+   "term": "チュアメニ",
+   "hours": 7,
+   "best_rank": 9,
+   "url": "https://x.com/search?q=%E3%83%81%E3%83%A5%E3%82%A2%E3%83%A1%E3%83%8B"
+  },
+  {
+   "term": "全国立海",
+   "hours": 7,
+   "best_rank": 11,
+   "url": "https://x.com/search?q=%E5%85%A8%E5%9B%BD%E7%AB%8B%E6%B5%B7"
+  },
+  {
+   "term": "ドラマクイン",
+   "hours": 7,
+   "best_rank": 15,
+   "url": "https://x.com/search?q=%E3%83%89%E3%83%A9%E3%83%9E%E3%82%AF%E3%82%A4%E3%83%B3"
+  },
+  {
+   "term": "ノーロン",
+   "hours": 7,
+   "best_rank": 16,
+   "url": "https://x.com/search?q=%E3%83%8E%E3%83%BC%E3%83%AD%E3%83%B3"
+  },
+  {
+   "term": "五条先生",
+   "hours": 7,
+   "best_rank": 17,
+   "url": "https://x.com/search?q=%E4%BA%94%E6%9D%A1%E5%85%88%E7%94%9F"
+  },
+  {
+   "term": "YOLO",
+   "hours": 7,
+   "best_rank": 18,
+   "url": "https://x.com/search?q=YOLO"
+  },
+  {
+   "term": "新型スカイライン",
+   "hours": 7,
+   "best_rank": 20,
+   "url": "https://x.com/search?q=%E6%96%B0%E5%9E%8B%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3"
+  },
+  {
+   "term": "警備員さん",
+   "hours": 7,
+   "best_rank": 25,
+   "url": "https://x.com/search?q=%E8%AD%A6%E5%82%99%E5%93%A1%E3%81%95%E3%82%93"
+  },
+  {
+   "term": "#日向坂で会いましょう",
+   "hours": 6,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%23%E6%97%A5%E5%90%91%E5%9D%82%E3%81%A7%E4%BC%9A%E3%81%84%E3%81%BE%E3%81%97%E3%82%87%E3%81%86"
+  },
+  {
+   "term": "#乃木坂工事中",
+   "hours": 6,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%23%E4%B9%83%E6%9C%A8%E5%9D%82%E5%B7%A5%E4%BA%8B%E4%B8%AD"
+  },
+  {
+   "term": "スケリー",
+   "hours": 6,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%E3%82%B9%E3%82%B1%E3%83%AA%E3%83%BC"
+  },
+  {
+   "term": "#羽生結弦誕生祭2026",
+   "hours": 6,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%23%E7%BE%BD%E7%94%9F%E7%B5%90%E5%BC%A6%E8%AA%95%E7%94%9F%E7%A5%AD2026"
+  },
+  {
+   "term": "#コークオンメモリーズ",
+   "hours": 6,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%23%E3%82%B3%E3%83%BC%E3%82%AF%E3%82%AA%E3%83%B3%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%82%BA"
+  },
+  {
+   "term": "クドゥス",
+   "hours": 6,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E3%82%AF%E3%83%89%E3%82%A5%E3%82%B9"
+  },
+  {
+   "term": "韓国デビュー",
+   "hours": 6,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=%E9%9F%93%E5%9B%BD%E3%83%87%E3%83%93%E3%83%A5%E3%83%BC"
+  },
+  {
+   "term": "ティンバー",
+   "hours": 6,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=%E3%83%86%E3%82%A3%E3%83%B3%E3%83%90%E3%83%BC"
+  },
+  {
+   "term": "ダテニム",
+   "hours": 6,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E3%83%80%E3%83%86%E3%83%8B%E3%83%A0"
+  },
+  {
+   "term": "アーセナル",
+   "hours": 6,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E3%82%A2%E3%83%BC%E3%82%BB%E3%83%8A%E3%83%AB"
+  },
+  {
+   "term": "#オタクディープ度診断",
+   "hours": 6,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=%23%E3%82%AA%E3%82%BF%E3%82%AF%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E5%BA%A6%E8%A8%BA%E6%96%AD"
+  },
+  {
+   "term": "ルメール",
+   "hours": 6,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=%E3%83%AB%E3%83%A1%E3%83%BC%E3%83%AB"
+  }
+ ],
+ "hatena": [
+  {
+   "title": "演劇人「もっと補助金をよこせ！」「客が来ないのは政治腐敗のせいだ！」",
+   "url": "https://posfie.com/@ComKhacom/p/Pp7RwmD",
+   "users": 187
+  },
+  {
+   "title": "界隈 - 界隈 | ヤンマガWeb",
+   "url": "https://yanmaga.jp/viewer/comics/%E7%95%8C%E9%9A%88/8bbe28af3b292eae720002e0c7855c53?cid=06Z1100000001022FREE",
+   "users": 109
+  },
+  {
+   "title": "小学生の「INMU KING」問題とインターネットの悪ノリ文化｜たろちん",
+   "url": "https://note.com/tarochin1985/n/n7a6de06c896c",
+   "users": 391
+  },
+  {
+   "title": "ただでさえ強いMuseにimozuruを導入して最高にしよう｜煮卵",
+   "url": "https://note.com/seasonedegg/n/n9e159a56c1df",
+   "users": 472
+  },
+  {
+   "title": "あなたのAIはまだ、「ものの調べ方」を知らない。──調査スキル「imozuru」を作ってバズった話 - Qiita",
+   "url": "https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299",
+   "users": 584
+  },
+  {
+   "title": "滝川クリステルぼうぜん…事故現場で救助した男性「バックしたら自分の子供を巻き込んじゃった」 - 事件・事故 - 芸能 : 日刊スポーツ",
+   "url": "https://www.nikkansports.com/m/entertainment/news/202612060001823_m.html?mode=all",
+   "users": 91
+  },
+  {
+   "title": "ウクライナ避難民50人を受け入れて分かった。善意だけでは、人を救い続けられない。〜支援の舞台裏と、僕がもっと早く知っておきたかった10のこと〜｜Bilovodsky",
+   "url": "https://note.com/bilovodsky1986/n/n5b653fccf98e",
+   "users": 112
+  },
+  {
+   "title": "40代、最近2010年代前半のオタク作品を見て慟哭している",
+   "url": "https://anond.hatelabo.jp/20261206164212",
+   "users": 223
+  },
+  {
+   "title": "日本円の実力は世界最下位 64カ国中64位の衝撃的な現実 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+   "url": "https://forbesjapan.com/articles/detail/109150",
+   "users": 237
+  },
+  {
+   "title": "カクヨム短歌賞ファイナリストの短歌はなぜ５７５７７をきっちり守らないのか｜masahiko.dozono",
+   "url": "https://note.com/dozonomasahiko/n/n447321de68db",
+   "users": 31
+  },
+  {
+   "title": "Muse使うなら「スペース」機能を使い倒せ。毎日開きたくなるアプリが簡単に作れた | ギズモード・ジャパン",
+   "url": "https://www.gizmodo.jp/article/2612-muse-spaces-guide/",
+   "users": 63
+  },
+  {
+   "title": "「なりすまし」で血縁ない子が出生　父がクリニックを提訴 | 毎日新聞",
+   "url": "https://mainichi.jp/articles/20261204/k00/00m/040/331000c",
+   "users": 66
+  },
+  {
+   "title": "1kg以上のPCを持ち運ぶのがツラくなった結果、今年が僕のLinuxデスクトップ元年になりました - えいのうにっき",
+   "url": "https://blog.a-know.me/entry/2026/11/23/175613",
+   "users": 62
+  },
+  {
+   "title": "世界中の古書店に殺到する「大量注文」　店主たちが直面する倫理的な問い | 売るべきか拒むべきか",
+   "url": "https://courrier.jp/news/archives/467623/",
+   "users": 51
+  },
+  {
+   "title": "「17年勤めた会社を辞めた」という人の労働環境の悲惨さに注目→同じ境遇の体験談が多数寄せられ、そんな会社がたくさんある現実があらわに",
+   "url": "https://togetter.com/li/2779522",
+   "users": 69
+  },
+  {
+   "title": "「来年6月のボーナスは払う。99％信じてください」と病院側は説明も不支給　大阪・西成「あいりん地区」の病院で看護師が一斉退職　「戻りたくても戻れない」入院病棟を閉鎖する“異常事態”に（関西テレビ） - Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/b2d0559ee1baeea6ca01788b550c5270cd3115db",
+   "users": 81
+  },
+  {
+   "title": "イオン熊本爆発　ガス遮断弁、不作動の可能性　地盤が要因との見方も：朝日新聞",
+   "url": "https://www.asahi.com/articles/ASVD62VPCVD6ULFA016M.html",
+   "users": 48
+  },
+  {
+   "title": "SaaS統合管理「ジョーシス」に不正アクセス　利用企業のアクセスキー窃取のおそれ　発覚まで2日半",
+   "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003751/",
+   "users": 51
+  },
+  {
+   "title": "亡き父から引き継いだ昭和の純喫茶のココアの作り方で、子供たちはもちろん、調整ココアしか知らなかった夫が浴びるように飲むようになった",
+   "url": "https://togetter.com/li/2779575",
+   "users": 89
+  },
+  {
+   "title": "【独自】日銀、1.5％に今月利上げへ　物価抑制、37年ぶり年3回（共同通信） - Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/640ae7344be97916ec989ca1eedce3e0573cd4a5",
+   "users": 44
+  },
+  {
+   "title": "福岡県議会のドン、ハワイ２８万円ホテルは議員側事情で変更…キャンセル料は公費負担",
+   "url": "https://www.yomiuri.co.jp/national/20261207-GYT1T00004/",
+   "users": 37
+  },
+  {
+   "title": "yosooi｜日本列島のきょうの装い",
+   "url": "https://maps.chizutodesign.com/yosooi/",
+   "users": 123
+  },
+  {
+   "title": "109シネマズ、パスワード含む会員情報約170万件漏えいか　8、9日も全劇場休館",
+   "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003753/",
+   "users": 40
+  },
+  {
+   "title": "インドカレー屋の店員と仲良くなったらヤバかった話｜ﾓﾁﾀﾙ",
+   "url": "https://note.com/glad_yak8616/n/n31cd59b9a39e",
+   "users": 120
+  },
+  {
+   "title": "「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える",
+   "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
+   "users": 22
+  },
+  {
+   "title": "暗号技術を知ろう",
+   "url": "https://speakerdeck.com/tetsu1008/angou-gijutsu-o-shirou",
+   "users": 98
+  },
+  {
+   "title": "「靖国神社は植民地の監獄」　在日で初の提訴、30代女性の覚悟 | 毎日新聞",
+   "url": "https://mainichi.jp/articles/20261206/k00/00m/040/015000c",
+   "users": 44
+  },
+  {
+   "title": "日本列島の「きょうの装い」が眺められるサイト「yosooi」を作りました。｜地図とかデザインとか",
+   "url": "https://note.com/chizutodesign/n/ne5e204b8c607",
+   "users": 11
+  },
+  {
+   "title": "縁切りで有名な安井金比羅宮、社会人になって特定の誰かとの縁切りではなく祈りのようなことをお伝えに参拝…年内に苦手な上司が異動、苦手だった先輩が転職することに",
+   "url": "https://togetter.com/li/2779655",
+   "users": 18
+  },
+  {
+   "title": "40歳になってしまった。ゲイなのに。 - 犬笛日記",
+   "url": "https://www.inubue.com/entry/2026/12/06/182915",
+   "users": 27
+  },
+  {
+   "title": "高市首相“メイク費は総裁選時の支出 公務は自費”SNS投稿 | NHKニュース",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261205de86800",
+   "users": 23
+  },
+  {
+   "title": "滋賀県高島市は古史古伝「ホツマツタヱ」の「聖地」　古事記より古い？「取って代わる日を願う」｜京都新聞デジタル　京都・滋賀のニュースサイト",
+   "url": "https://www.kyoto-np.co.jp/articles/-/1830651",
+   "users": 30
+  },
+  {
+   "title": "台湾、ベトナム人労働者の最大受け入れ先に　日本上回る　失踪は台越が対策で減少傾向 - フォーカス台湾",
+   "url": "https://japan.focustaiwan.tw/society/202612060003",
+   "users": 19
+  },
+  {
+   "title": "480回計測して分かった、Claude Codeのトークン節約 - Findy Tech Blog",
+   "url": "https://tech.findy.co.jp/entry/2026/12/07/070000",
+   "users": 12
+  },
+  {
+   "title": "バナナブレッド｜お菓子・デザート｜料理家 栗原はるみ レシピ・オンラインショップ【公式】ゆとりの空間",
+   "url": "https://www.yutori.co.jp/shop/rp/rp191219",
+   "users": 155
+  },
+  {
+   "title": "Chrome の P-256 CA サポート廃止予告（2027年3月）を受けて、ACM で発行した証明書チェーンを確認してみた | DevelopersIO",
+   "url": "https://dev.classmethod.jp/articles/acm-chrome-p256-ca-chain/",
+   "users": 41
+  },
+  {
+   "title": "ダークウェブ上に「楽天会員情報」流出か　メアドや氏名…トクリュウや詐欺に悪用の懸念",
+   "url": "https://www.sankei.com/article/20261206-ISCLIH4MKFPF7IIAT64RHPUPTE/?outputType=asynd",
+   "users": 69
+  },
+  {
+   "title": "米陸軍が８１年ぶり銃殺刑、当初ライブ配信計画も中止…空砲を撃つ９人含む１４人が執行",
+   "url": "https://www.yomiuri.co.jp/world/20261206-GYT1T00078/",
+   "users": 27
+  },
+  {
+   "title": "演劇にはなぜ公的助成金が支払われるのか？「赤字だから」ではない、そもそもの理由｜けんちゃん/福井健吾",
+   "url": "https://note.com/liveart/n/n557ffc0dfdaf",
+   "users": 10
+  },
+  {
+   "title": "GPU時代の最先端計算に、なぜFortran？開発者が語る20万行のコード資産をAI時代につなぐ挑戦 - レバテックLAB",
+   "url": "https://levtech.jp/media/detail_976/",
+   "users": 8
+  }
+ ]
+}
