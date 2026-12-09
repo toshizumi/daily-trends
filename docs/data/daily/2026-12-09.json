@@ -1,0 +1,521 @@
+{
+ "date": "2026-12-09",
+ "collected_at": "2026-12-09T14:23+09:00",
+ "errors": {},
+ "google": [
+  {
+   "term": "jal",
+   "traffic": "2000+",
+   "news_title": "大手日本企業の発表にMLBファン注目「念願の！」 西武右腕も加入…直行便開通にX沸く（Full-Count）",
+   "news_url": "https://news.yahoo.co.jp/articles/a78dc4195c3307cf5c073b14ba2196c925911db8",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "isuグランプリファイナル",
+   "traffic": "2000+",
+   "news_title": "【フィギュア】 岡田芽依、金沢純禾が重慶の氷に好感触 し烈なメダル争いに挑む（スポニチアネックス）",
+   "news_url": "https://news.yahoo.co.jp/articles/4f27e4bab3b2a25598c9e375ca9ed7b142ead4b8",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "皇室典範",
+   "traffic": "1000+",
+   "news_title": "皇室典範 元宮内庁研究職の見解",
+   "news_url": "https://news.yahoo.co.jp/pickup/6605579",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "このマンガがすごい 2027",
+   "traffic": "500+",
+   "news_title": "＜このマンガがすごい！2027＞1位発表 オトコ編は南賀なん「999号室」 オンナ編はよしながふみ「Talent-タレント-」",
+   "news_url": "https://news.yahoo.co.jp/articles/77e1418af67e80ef611bf2249b1a9176c8da8c2b",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "沢村栄治",
+   "traffic": "500+",
+   "news_title": "",
+   "news_url": "",
+   "news_source": ""
+  },
+  {
+   "term": "石川昂弥",
+   "traffic": "500+",
+   "news_title": "",
+   "news_url": "",
+   "news_source": ""
+  },
+  {
+   "term": "pgaツアー",
+   "traffic": "200+",
+   "news_title": "今月末51歳で平均飛距離307・5ヤード！競技復帰を果たしたタイガー・ウッズ、4日間完走で見えた課題と手応え【武川玲子コラム】（中日スポーツ）",
+   "news_url": "https://news.yahoo.co.jp/articles/81096d8c5de126764d6924d8364a3c0a93b751d6",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "スコット・ボラス",
+   "traffic": "200+",
+   "news_title": "ドジャースがスクバルに正式オファー出さなかった理由は？敏腕代理人ボラス氏「すでに多額の支払いが…」（スポニチアネックス）",
+   "news_url": "https://news.yahoo.co.jp/articles/aa55ea0db0e475431215fa5df1a0d84480bdf215",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "消費税減税",
+   "traffic": "100+",
+   "news_title": "与党「逆転可決」の構え 委員会軽視と野党批判―消費減税法案：時事ドットコム",
+   "news_url": "https://www.jiji.com/jc/article?k=2026120801925&g=pol",
+   "news_source": "時事ドットコム"
+  },
+  {
+   "term": "映画興行収入",
+   "traffic": "100+",
+   "news_title": "【ヤフコメで話題】「堺雅人が主演しないVIVANT続編案に賛否」「役者イメージと作品の関係」 - VIVANTシーズン3の主役交代案に揺れるファン心理",
+   "news_url": "https://news.yahoo.co.jp/articles/a436ff490cfe58c3ba385ac1aa25cd1a2481cd1f",
+   "news_source": "Yahoo!ニュース"
+  }
+ ],
+ "x": [
+  {
+   "term": "CLANNAD",
+   "hours": 17,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=CLANNAD"
+  },
+  {
+   "term": "Kanon",
+   "hours": 17,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=Kanon"
+  },
+  {
+   "term": "麻枝さん",
+   "hours": 16,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E9%BA%BB%E6%9E%9D%E3%81%95%E3%82%93"
+  },
+  {
+   "term": "Angel Beats",
+   "hours": 16,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=Angel%20Beats"
+  },
+  {
+   "term": "リトバス",
+   "hours": 16,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E3%83%AA%E3%83%88%E3%83%90%E3%82%B9"
+  },
+  {
+   "term": "#キテレツCDデビュー",
+   "hours": 15,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%23%E3%82%AD%E3%83%86%E3%83%AC%E3%83%84CD%E3%83%87%E3%83%93%E3%83%A5%E3%83%BC"
+  },
+  {
+   "term": "ヘブバン",
+   "hours": 15,
+   "best_rank": 7,
+   "url": "https://x.com/search?q=%E3%83%98%E3%83%96%E3%83%90%E3%83%B3"
+  },
+  {
+   "term": "Key作品",
+   "hours": 15,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=Key%E4%BD%9C%E5%93%81"
+  },
+  {
+   "term": "Charlotte",
+   "hours": 15,
+   "best_rank": 11,
+   "url": "https://x.com/search?q=Charlotte"
+  },
+  {
+   "term": "刀剣乱舞キャラ診断",
+   "hours": 14,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E5%88%80%E5%89%A3%E4%B9%B1%E8%88%9E%E3%82%AD%E3%83%A3%E3%83%A9%E8%A8%BA%E6%96%AD"
+  },
+  {
+   "term": "本丸の相棒候補",
+   "hours": 14,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=%E6%9C%AC%E4%B8%B8%E3%81%AE%E7%9B%B8%E6%A3%92%E5%80%99%E8%A3%9C"
+  },
+  {
+   "term": "リトルバスターズ",
+   "hours": 14,
+   "best_rank": 9,
+   "url": "https://x.com/search?q=%E3%83%AA%E3%83%88%E3%83%AB%E3%83%90%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA"
+  },
+  {
+   "term": "Nano Banana 3",
+   "hours": 14,
+   "best_rank": 12,
+   "url": "https://x.com/search?q=Nano%20Banana%203"
+  },
+  {
+   "term": "だーまえ",
+   "hours": 13,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E3%81%A0%E3%83%BC%E3%81%BE%E3%81%88"
+  },
+  {
+   "term": "スペースコング",
+   "hours": 13,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9%E3%82%B3%E3%83%B3%E3%82%B0"
+  },
+  {
+   "term": "ESCORT",
+   "hours": 12,
+   "best_rank": 27,
+   "url": "https://x.com/search?q=ESCORT"
+  },
+  {
+   "term": "ガルデモ",
+   "hours": 12,
+   "best_rank": 39,
+   "url": "https://x.com/search?q=%E3%82%AC%E3%83%AB%E3%83%87%E3%83%A2"
+  },
+  {
+   "term": "地球感謝の日",
+   "hours": 11,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=%E5%9C%B0%E7%90%83%E6%84%9F%E8%AC%9D%E3%81%AE%E6%97%A5"
+  },
+  {
+   "term": "刀剣男士",
+   "hours": 11,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=%E5%88%80%E5%89%A3%E7%94%B7%E5%A3%AB"
+  },
+  {
+   "term": "ドームツアー",
+   "hours": 10,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E3%83%89%E3%83%BC%E3%83%A0%E3%83%84%E3%82%A2%E3%83%BC"
+  },
+  {
+   "term": "ファムちゃん",
+   "hours": 10,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=%E3%83%95%E3%82%A1%E3%83%A0%E3%81%A1%E3%82%83%E3%82%93"
+  },
+  {
+   "term": "#王道を奇天烈に",
+   "hours": 9,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%23%E7%8E%8B%E9%81%93%E3%82%92%E5%A5%87%E5%A4%A9%E7%83%88%E3%81%AB"
+  },
+  {
+   "term": "ゲイ狩り",
+   "hours": 9,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E3%82%B2%E3%82%A4%E7%8B%A9%E3%82%8A"
+  },
+  {
+   "term": "梨木先生",
+   "hours": 9,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E6%A2%A8%E6%9C%A8%E5%85%88%E7%94%9F"
+  },
+  {
+   "term": "阿久津先生",
+   "hours": 9,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=%E9%98%BF%E4%B9%85%E6%B4%A5%E5%85%88%E7%94%9F"
+  },
+  {
+   "term": "#恋とき",
+   "hours": 8,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%23%E6%81%8B%E3%81%A8%E3%81%8D"
+  },
+  {
+   "term": "週の真ん中",
+   "hours": 8,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%E9%80%B1%E3%81%AE%E7%9C%9F%E3%82%93%E4%B8%AD"
+  },
+  {
+   "term": "私のボカロ年齢",
+   "hours": 8,
+   "best_rank": 7,
+   "url": "https://x.com/search?q=%E7%A7%81%E3%81%AE%E3%83%9C%E3%82%AB%E3%83%AD%E5%B9%B4%E9%BD%A2"
+  },
+  {
+   "term": "メジャーデビュー",
+   "hours": 8,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=%E3%83%A1%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%87%E3%83%93%E3%83%A5%E3%83%BC"
+  },
+  {
+   "term": "スペースゴジラ",
+   "hours": 8,
+   "best_rank": 10,
+   "url": "https://x.com/search?q=%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9%E3%82%B4%E3%82%B8%E3%83%A9"
+  },
+  {
+   "term": "カマトロP",
+   "hours": 8,
+   "best_rank": 15,
+   "url": "https://x.com/search?q=%E3%82%AB%E3%83%9E%E3%83%88%E3%83%ADP"
+  },
+  {
+   "term": "クレープの日",
+   "hours": 8,
+   "best_rank": 16,
+   "url": "https://x.com/search?q=%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%97%E3%81%AE%E6%97%A5"
+  },
+  {
+   "term": "クラナド",
+   "hours": 8,
+   "best_rank": 19,
+   "url": "https://x.com/search?q=%E3%82%AF%E3%83%A9%E3%83%8A%E3%83%89"
+  },
+  {
+   "term": "どん兵衛アイス",
+   "hours": 8,
+   "best_rank": 22,
+   "url": "https://x.com/search?q=%E3%81%A9%E3%82%93%E5%85%B5%E8%A1%9B%E3%82%A2%E3%82%A4%E3%82%B9"
+  },
+  {
+   "term": "左門くん",
+   "hours": 7,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=%E5%B7%A6%E9%96%80%E3%81%8F%E3%82%93"
+  },
+  {
+   "term": "真島先生",
+   "hours": 7,
+   "best_rank": 7,
+   "url": "https://x.com/search?q=%E7%9C%9F%E5%B3%B6%E5%85%88%E7%94%9F"
+  },
+  {
+   "term": "マウスの誕生日",
+   "hours": 7,
+   "best_rank": 11,
+   "url": "https://x.com/search?q=%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AE%E8%AA%95%E7%94%9F%E6%97%A5"
+  },
+  {
+   "term": "緩和ケア",
+   "hours": 7,
+   "best_rank": 11,
+   "url": "https://x.com/search?q=%E7%B7%A9%E5%92%8C%E3%82%B1%E3%82%A2"
+  },
+  {
+   "term": "ジュニア卒業",
+   "hours": 7,
+   "best_rank": 14,
+   "url": "https://x.com/search?q=%E3%82%B8%E3%83%A5%E3%83%8B%E3%82%A2%E5%8D%92%E6%A5%AD"
+  },
+  {
+   "term": "さねちゃん",
+   "hours": 7,
+   "best_rank": 16,
+   "url": "https://x.com/search?q=%E3%81%95%E3%81%AD%E3%81%A1%E3%82%83%E3%82%93"
+  }
+ ],
+ "hatena": [
+  {
+   "title": "「無料にしても新規客が来ない」という演劇の集客難に、何度も集客に失敗してきたマジシャンが回答したら、有料レベルのマーケティング講座になっていた",
+   "url": "https://togetter.com/li/2780519",
+   "users": 769
+  },
+  {
+   "title": "純文学新人賞における「金原ひとみ問題」を問う｜中埜綾子　なかのあやこ",
+   "url": "https://note.com/ayako_nakano/n/n9df5f5a272b3",
+   "users": 200
+  },
+  {
+   "title": "「私的訓練」で死亡の２０代自衛隊員、指導役に「やめたい」と伝える…遺族証言・過去に参加し骨折も",
+   "url": "https://www.yomiuri.co.jp/national/incident/20261208-GYT1T00345/",
+   "users": 334
+  },
+  {
+   "title": "最近私が知ったMicrosoft Copilotで認知負荷を減らす方法を君たちはまだ知らない - Qiita",
+   "url": "https://qiita.com/yuyanz/items/c6b957ed738457b2057e",
+   "users": 309
+  },
+  {
+   "title": "自分のエージェントは，自分で作ってほしい．｜落合陽一",
+   "url": "https://note.com/ochyai/n/n6dbd84e7de99",
+   "users": 297
+  },
+  {
+   "title": "日本は英語が通じない国というのが常識？→なんと欧米のガイドブックには「日本はほとんどの人が9年間英語を学んでいるため英語は普通に通じる」と書かれているらしい",
+   "url": "https://togetter.com/li/2780279",
+   "users": 183
+  },
+  {
+   "title": "「INMU KING」を踊る小学生がテレビで放送されてしまい、TVer配信で差し替えに→ついにアベプラが取り上げ、「淫夢」についてXで議論に発展する",
+   "url": "https://togetter.com/li/2780458",
+   "users": 177
+  },
+  {
+   "title": "「こんな納得できるランキングになるとは」NHK『あさイチ』で発表された「視聴者が決めた！少女漫画ベスト30」結果がこちら",
+   "url": "https://togetter.com/li/2780527",
+   "users": 125
+  },
+  {
+   "title": "いつでも Gmail から脱出できるようにメールをバックアップしておく | IIJ Engineers Blog",
+   "url": "https://eng-blog.iij.ad.jp/archives/38324",
+   "users": 133
+  },
+  {
+   "title": "麻生コンクリートの不正生コン「天神ビッグバンでも使用」　関係者証言",
+   "url": "https://www.nishinippon.co.jp/item/1569479/",
+   "users": 82
+  },
+  {
+   "title": "小池百合子知事「かの国では」発言の撤回応じず　都議会で質問されても答弁回避　「差別的言動」批判高まる：東京新聞デジタル",
+   "url": "https://www.tokyo-np.co.jp/article/533677",
+   "users": 118
+  },
+  {
+   "title": "戦史研究家が読み解く『VIVANT』葛藤の無い国策コンテンツ【山崎雅弘 特別寄稿】｜映画秘宝公式note",
+   "url": "https://note.com/eiga_hiho/n/nf7364d260ec9",
+   "users": 37
+  },
+  {
+   "title": "YouTuber界隈で動画編集をやってる男のリアルを描いた読み切りマンガ「界隈」が「何かをクリエイトする人」人に刺さりまくると話題に",
+   "url": "https://posfie.com/@golden_haniwa/p/wFvojrz",
+   "users": 99
+  },
+  {
+   "title": "ミュージックビデオ配信サービス「Vevo」　2027年3月末に事業終了、すべての公式MVはアーティストのYouTubeチャンネルに残る予定 - amass",
+   "url": "https://amass.jp/193461/",
+   "users": 46
+  },
+  {
+   "title": "フランス、原子炉の新設１４基に　原発大国、ＡＩとＥＶ対応で８基増：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2026120802011&g=int",
+   "users": 122
+  },
+  {
+   "title": "「有名声優が高市首相の対中政策を批判したら、台湾にも多数いたファンからの反応がーーーー」 - INVISIBLE Dojo.　ーQUIET & COLORFUL PLACE-【反戦】",
+   "url": "https://m-dojo.hatenadiary.com/entry/2026/12/09/032349",
+   "users": 74
+  },
+  {
+   "title": "AI 駆動開発における継続的品質保証と QA 民主化 - Qiita",
+   "url": "https://qiita.com/Autest/items/bcc0fcc0c3f3791021a3",
+   "users": 88
+  },
+  {
+   "title": "『フォールアウト』の核シェルター「Vault」で参加者30人が賞金100万ドルをかけて争うリアリティ番組『Fallout Shelter: The Experiment』のトレーラーが公開",
+   "url": "https://news.denfaminicogamer.jp/news/261209e",
+   "users": 33
+  },
+  {
+   "title": "Netflix Japanのコンテンツってなんであんなエログロだったり人間の汚い欲求を集めた作品ばかりなの？「グロいだけで芸術性もない」",
+   "url": "https://togetter.com/li/2780513",
+   "users": 43
+  },
+  {
+   "title": "「パリで日本人にしか部屋を貸さない大家さんがいた」仲介の不動産屋さんに訊くと、過去20年間誰一人として家賃を滞納せず友人を呼んで大騒ぎをしたこともないからだという",
+   "url": "https://togetter.com/li/2780497",
+   "users": 70
+  },
+  {
+   "title": "いとこの中1の子供にPCを貸したら、管理者パスワード変更、セキュリティ系全停止、ブート順変更など、想像をはるかに超える状態で返ってきた",
+   "url": "https://togetter.com/li/2780511",
+   "users": 87
+  },
+  {
+   "title": "出世して無能になったのではなく踊り場にいるだけ ピーターの法則個人的解釈 ｜柳川慶太",
+   "url": "https://note.com/gimupop/n/n99509274ba18",
+   "users": 61
+  },
+  {
+   "title": "ナンジャタウンにおけるアスベスト含有建材の除去に伴う 安全性の確認状況、及び休園延長のお知らせ 株式会社バンダイナムコエクスペリエンス",
+   "url": "https://xp.bandainamco-am.co.jp/important_20261209/index.html",
+   "users": 31
+  },
+  {
+   "title": "斎藤知事と県議、公益通報めぐる質疑応答かみ合わず　3時間半の中断：朝日新聞",
+   "url": "https://www.asahi.com/articles/ASVD842ZKVD8PIHB016M.html",
+   "users": 140
+  },
+  {
+   "title": "40代はおかしくなってもいい。50代以降はそれすら許されない。 - Everything you've ever Dreamed",
+   "url": "https://delete-all.hatenablog.com/entry/2026/12/08/220000",
+   "users": 97
+  },
+  {
+   "title": "物語と音楽の二刀流、「人生」紡ぎ続けた創作者　「ゴール」は早すぎる　麻枝准さんを悼む",
+   "url": "https://www.sankei.com/article/20261209-VVFXCQFFWNLN7DE7BG23UOVD3M/",
+   "users": 45
+  },
+  {
+   "title": "スマホ画面のコーティング剤「根拠のない表示」1億6000万円課徴金（2026年12月8日掲載）｜日テレNEWS NNN",
+   "url": "https://news.ntv.co.jp/category/society/f06ff790b5804efda7e2a9c09b0c5cfd",
+   "users": 50
+  },
+  {
+   "title": "AI時代もUnit Testは必要なのか？ E2E Testとの使い分けと新しいテスト設計 - レバテックLAB",
+   "url": "https://levtech.jp/media/detail_980/",
+   "users": 32
+  },
+  {
+   "title": "幼い頃の僕「日本って資源がないんだろ？ だったらゴムとか資源を輸入して工場とかで加工して売ったりして金を稼げばいいんじゃね？」 大人「そうだね」 僕「なんでやらないの？」 大人「もうやってるよ」 僕「え？」→「そして現在 工場を海外に出したことにより衰退の一途をたどる国の姿が、そこにはあった」",
+   "url": "https://posfie.com/@kalofollow/p/NoGWMTN",
+   "users": 147
+  },
+  {
+   "title": "ドイツで「極右」州政権誕生 第2次大戦後初",
+   "url": "https://www.afpbb.com/articles/-/3666387",
+   "users": 87
+  },
+  {
+   "title": "AI自動化の「成功事例」はなぜ失敗だったのか。業務をAIに置き換える前に、立ち止まって考えた話 - Speee DEVELOPER BLOG",
+   "url": "https://tech.speee.jp/entry/think-before-you-automate%3A",
+   "users": 36
+  },
+  {
+   "title": "「私的訓練」で死亡した自衛隊員の遺族「どれだけ痛かったか」…ウクライナ侵略機に入隊「正義感強かった」",
+   "url": "https://www.yomiuri.co.jp/national/incident/20261208-GYT1T00368/",
+   "users": 74
+  },
+  {
+   "title": "小説家が本当に必要とする機能満載の無料アプリ「NEO」、『サイロ』作者が小説家志望向けに自作",
+   "url": "https://gigazine.net/news/20261209-neo-author/",
+   "users": 84
+  },
+  {
+   "title": "第一話 出立 / 魔界天領 - 那波歩才 | サンデーうぇぶり",
+   "url": "https://www.sunday-webry.com/episode/12207421984624692297",
+   "users": 36
+  },
+  {
+   "title": "北朝鮮系攻撃グループが日本の組織を狙い、PDFを装ったファイルを送りつける手口、JPCERT/CCが公表　見破りにくい「PDFのアイコンで表示される.lnkファイル」に注意！",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2162927.html",
+   "users": 30
+  },
+  {
+   "title": "Project Hail Mary | For Your Consideration",
+   "url": "https://fyc.projecthailmary.com/",
+   "users": 22
+  },
+  {
+   "title": "Anthropic、「Claude」での暗号解読を禁止",
+   "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
+   "users": 74
+  },
+  {
+   "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+   "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+   "users": 42
+  },
+  {
+   "title": "『VIVANT』劇場は本当に大入りだったのか？行って確かめた。｜みじんコ",
+   "url": "https://note.com/kind_camel103/n/nca61ac8c1c95",
+   "users": 243
+  },
+  {
+   "title": "HashiCorpのCIシステムへの不正アクセスについてまとめてみた - piyolog",
+   "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/022737",
+   "users": 41
+  }
+ ]
+}
