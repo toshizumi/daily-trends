@@ -1,0 +1,521 @@
+{
+ "date": "2026-12-12",
+ "collected_at": "2026-12-12T19:54+09:00",
+ "errors": {},
+ "google": [
+  {
+   "term": "パンチ くん 飼育 員",
+   "traffic": "20000+",
+   "news_title": "芸能界にもファン多数 パンチくん訃報に悲しみの声相次ぐ 浅田美代子、原日出子らが「忘れません」（スポニチアネックス）",
+   "news_url": "https://news.yahoo.co.jp/articles/b361e91f539aee753ad4b0a3d206d9b31906f291",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "足立区 殺人事件",
+   "traffic": "5000+",
+   "news_title": "【速報】集合住宅に20代とみられる女性遺体 外傷あり事件か警視庁捜査 東京・足立区（テレビ朝日系（ANN））",
+   "news_url": "https://news.yahoo.co.jp/articles/f7f9a44b2f7c6b2e2b0e97dcb2e2ddebe7b1dff9",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "オリエンタルランド",
+   "traffic": "500+",
+   "news_title": "オリエンタルランド 「シュガー・ラッシュ：スウィートレスキュー」株主向けプレビューを開催",
+   "news_url": "https://dpost.jp/2026/12/10/wp-144271/",
+   "news_source": "dpost.jp"
+  },
+  {
+   "term": "丸亀",
+   "traffic": "500+",
+   "news_title": "【女性が選ぶ】最高にうまいと思う「丸亀製麺のうどんメニュー」ランキング！ 2位は「明太クリームうどん」、1位は？（ねとらぼ）",
+   "news_url": "https://news.yahoo.co.jp/articles/82e761d37ceb0b344f392cfa7daea95ccbc139ac",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "特別番組",
+   "traffic": "500+",
+   "news_title": "M!LK、憧れの冠総合バラエティー特番『M!LKしようぜ！』放送決定 歌、ゲーム、コントに全力チャレンジ【コメントあり】",
+   "news_url": "https://news.yahoo.co.jp/articles/54afb0ec120fbcde381777f216f8397589f99a4a",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "ニコ生",
+   "traffic": "200+",
+   "news_title": "＼「有馬記念」開催にあわせ激闘を振り返る！／アニメ『ウマ娘 シンデレラグレイ』12/26-27、全23話をニコ生で無料一挙放送",
+   "news_url": "https://prtimes.jp/main/html/rd/p/000001043.000096446.html",
+   "news_source": "PR TIMES"
+  },
+  {
+   "term": "m",
+   "traffic": "200+",
+   "news_title": "Gotye Sues Doechii in Bombshell Lawsuit Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’",
+   "news_url": "https://www.billboard.com/pro/gotye-sues-doechii-over-anxiety-sample-from-somebody/",
+   "news_source": "Billboard"
+  },
+  {
+   "term": "方面隊",
+   "traffic": "200+",
+   "news_title": "陸自再編案 4個方面隊14個師団に",
+   "news_url": "https://news.yahoo.co.jp/pickup/6605991",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "ティモンディ",
+   "traffic": "200+",
+   "news_title": "“7月に離婚を発表”ティモンディ・高岸宏行（34）、2歳長女と過ごす日常の様子を公開",
+   "news_url": "https://news.tv-asahi.co.jp/news_geinou/articles/900205886.html?display=full",
+   "news_source": "テレ朝NEWS"
+  },
+  {
+   "term": "達孝太",
+   "traffic": "200+",
+   "news_title": "ドジャースがジャイアンツの元有望株右腕ダブオービッチをマイナー契約で獲得（日刊スポーツ）",
+   "news_url": "https://news.yahoo.co.jp/articles/e6b0bf8a2eb1495ebc8ed43fde3a7327e92092fb",
+   "news_source": "Yahoo!ニュース"
+  }
+ ],
+ "x": [
+  {
+   "term": "中日新聞杯",
+   "hours": 20,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%E4%B8%AD%E6%97%A5%E6%96%B0%E8%81%9E%E6%9D%AF"
+  },
+  {
+   "term": "マスコット",
+   "hours": 19,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E3%83%9E%E3%82%B9%E3%82%B3%E3%83%83%E3%83%88"
+  },
+  {
+   "term": "エニマイくじ",
+   "hours": 15,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E3%82%A8%E3%83%8B%E3%83%9E%E3%82%A4%E3%81%8F%E3%81%98"
+  },
+  {
+   "term": "#精神年齢診断",
+   "hours": 14,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%23%E7%B2%BE%E7%A5%9E%E5%B9%B4%E9%BD%A2%E8%A8%BA%E6%96%AD"
+  },
+  {
+   "term": "ナクシビト",
+   "hours": 14,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=%E3%83%8A%E3%82%AF%E3%82%B7%E3%83%93%E3%83%88"
+  },
+  {
+   "term": "先の見通し",
+   "hours": 13,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=%E5%85%88%E3%81%AE%E8%A6%8B%E9%80%9A%E3%81%97"
+  },
+  {
+   "term": "キャニスター",
+   "hours": 12,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%E3%82%AD%E3%83%A3%E3%83%8B%E3%82%B9%E3%82%BF%E3%83%BC"
+  },
+  {
+   "term": "あーりん",
+   "hours": 12,
+   "best_rank": 10,
+   "url": "https://x.com/search?q=%E3%81%82%E3%83%BC%E3%82%8A%E3%82%93"
+  },
+  {
+   "term": "天気予報と庭の水やり",
+   "hours": 12,
+   "best_rank": 11,
+   "url": "https://x.com/search?q=%E5%A4%A9%E6%B0%97%E4%BA%88%E5%A0%B1%E3%81%A8%E5%BA%AD%E3%81%AE%E6%B0%B4%E3%82%84%E3%82%8A"
+  },
+  {
+   "term": "ビッグラン",
+   "hours": 12,
+   "best_rank": 20,
+   "url": "https://x.com/search?q=%E3%83%93%E3%83%83%E3%82%B0%E3%83%A9%E3%83%B3"
+  },
+  {
+   "term": "漢字の日",
+   "hours": 11,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E6%BC%A2%E5%AD%97%E3%81%AE%E6%97%A5"
+  },
+  {
+   "term": "ブランケット",
+   "hours": 11,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E3%83%96%E3%83%A9%E3%83%B3%E3%82%B1%E3%83%83%E3%83%88"
+  },
+  {
+   "term": "音楽ガチャ",
+   "hours": 11,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E9%9F%B3%E6%A5%BD%E3%82%AC%E3%83%81%E3%83%A3"
+  },
+  {
+   "term": "君の一曲",
+   "hours": 11,
+   "best_rank": 7,
+   "url": "https://x.com/search?q=%E5%90%9B%E3%81%AE%E4%B8%80%E6%9B%B2"
+  },
+  {
+   "term": "ムメイカイ",
+   "hours": 11,
+   "best_rank": 11,
+   "url": "https://x.com/search?q=%E3%83%A0%E3%83%A1%E3%82%A4%E3%82%AB%E3%82%A4"
+  },
+  {
+   "term": "にじサンタ",
+   "hours": 11,
+   "best_rank": 20,
+   "url": "https://x.com/search?q=%E3%81%AB%E3%81%98%E3%82%B5%E3%83%B3%E3%82%BF"
+  },
+  {
+   "term": "GPT-6.3 Astra",
+   "hours": 10,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=GPT-6.3%20Astra"
+  },
+  {
+   "term": "家族の居場所",
+   "hours": 10,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=%E5%AE%B6%E6%97%8F%E3%81%AE%E5%B1%85%E5%A0%B4%E6%89%80"
+  },
+  {
+   "term": "ジオラマフィギュア",
+   "hours": 10,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=%E3%82%B8%E3%82%AA%E3%83%A9%E3%83%9E%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2"
+  },
+  {
+   "term": "メッセージの最後",
+   "hours": 10,
+   "best_rank": 15,
+   "url": "https://x.com/search?q=%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E3%81%AE%E6%9C%80%E5%BE%8C"
+  },
+  {
+   "term": "ツクヨミ",
+   "hours": 9,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=%E3%83%84%E3%82%AF%E3%83%A8%E3%83%9F"
+  },
+  {
+   "term": "大吉先生",
+   "hours": 9,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=%E5%A4%A7%E5%90%89%E5%85%88%E7%94%9F"
+  },
+  {
+   "term": "パンチくん",
+   "hours": 9,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=%E3%83%91%E3%83%B3%E3%83%81%E3%81%8F%E3%82%93"
+  },
+  {
+   "term": "ミハイル",
+   "hours": 9,
+   "best_rank": 7,
+   "url": "https://x.com/search?q=%E3%83%9F%E3%83%8F%E3%82%A4%E3%83%AB"
+  },
+  {
+   "term": "モーニング娘",
+   "hours": 9,
+   "best_rank": 9,
+   "url": "https://x.com/search?q=%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E5%A8%98"
+  },
+  {
+   "term": "STory movie",
+   "hours": 9,
+   "best_rank": 9,
+   "url": "https://x.com/search?q=STory%20movie"
+  },
+  {
+   "term": "ラストワン",
+   "hours": 9,
+   "best_rank": 13,
+   "url": "https://x.com/search?q=%E3%83%A9%E3%82%B9%E3%83%88%E3%83%AF%E3%83%B3"
+  },
+  {
+   "term": "小田ちゃん",
+   "hours": 9,
+   "best_rank": 19,
+   "url": "https://x.com/search?q=%E5%B0%8F%E7%94%B0%E3%81%A1%E3%82%83%E3%82%93"
+  },
+  {
+   "term": "ヴァンくん",
+   "hours": 9,
+   "best_rank": 24,
+   "url": "https://x.com/search?q=%E3%83%B4%E3%82%A1%E3%83%B3%E3%81%8F%E3%82%93"
+  },
+  {
+   "term": "ネガフィルム",
+   "hours": 9,
+   "best_rank": 38,
+   "url": "https://x.com/search?q=%E3%83%8D%E3%82%AC%E3%83%95%E3%82%A3%E3%83%AB%E3%83%A0"
+  },
+  {
+   "term": "宮川花子",
+   "hours": 8,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E5%AE%AE%E5%B7%9D%E8%8A%B1%E5%AD%90"
+  },
+  {
+   "term": "死亡の陸自隊員",
+   "hours": 8,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=%E6%AD%BB%E4%BA%A1%E3%81%AE%E9%99%B8%E8%87%AA%E9%9A%8A%E5%93%A1"
+  },
+  {
+   "term": "亜矢先生",
+   "hours": 8,
+   "best_rank": 10,
+   "url": "https://x.com/search?q=%E4%BA%9C%E7%9F%A2%E5%85%88%E7%94%9F"
+  },
+  {
+   "term": "オブシディアン",
+   "hours": 8,
+   "best_rank": 12,
+   "url": "https://x.com/search?q=%E3%82%AA%E3%83%96%E3%82%B7%E3%83%87%E3%82%A3%E3%82%A2%E3%83%B3"
+  },
+  {
+   "term": "気持ちの扱い",
+   "hours": 8,
+   "best_rank": 14,
+   "url": "https://x.com/search?q=%E6%B0%97%E6%8C%81%E3%81%A1%E3%81%AE%E6%89%B1%E3%81%84"
+  },
+  {
+   "term": "タクヤくん",
+   "hours": 8,
+   "best_rank": 14,
+   "url": "https://x.com/search?q=%E3%82%BF%E3%82%AF%E3%83%A4%E3%81%8F%E3%82%93"
+  },
+  {
+   "term": "小田さくらさん",
+   "hours": 8,
+   "best_rank": 16,
+   "url": "https://x.com/search?q=%E5%B0%8F%E7%94%B0%E3%81%95%E3%81%8F%E3%82%89%E3%81%95%E3%82%93"
+  },
+  {
+   "term": "第1786回",
+   "hours": 8,
+   "best_rank": 17,
+   "url": "https://x.com/search?q=%E7%AC%AC1786%E5%9B%9E"
+  },
+  {
+   "term": "星穹列車の次の目的地",
+   "hours": 8,
+   "best_rank": 33,
+   "url": "https://x.com/search?q=%E6%98%9F%E7%A9%B9%E5%88%97%E8%BB%8A%E3%81%AE%E6%AC%A1%E3%81%AE%E7%9B%AE%E7%9A%84%E5%9C%B0"
+  },
+  {
+   "term": "#LOST10",
+   "hours": 7,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%23LOST10"
+  }
+ ],
+ "hatena": [
+  {
+   "title": "仏教と量子力学の違いについて｜Masahiro Hotta",
+   "url": "https://note.com/quantumuniverse/n/n7c1e0872bcce",
+   "users": 185
+  },
+  {
+   "title": "スマートグラスはRokidを買えば間違いない｜shi3z",
+   "url": "https://note.com/shi3zblog/n/n0a434ef226fc",
+   "users": 399
+  },
+  {
+   "title": "最近就職氷河期のやつらの怨嗟のこもったポスト流れてくるんだけど",
+   "url": "https://anond.hatelabo.jp/20261212101256",
+   "users": 211
+  },
+  {
+   "title": "「しょっぱい」と「味が濃い」の違いに関する質問です。 ラーメンでもカレーでも居酒屋飯でもいいのですが・・・外食をしていると、ときに「味が濃いな」と思うことがあります。一方、普段家で料理をする中でちょっと塩の量をミスって「少ししょっぱいな...」なんてことがあったりするのですが、あるとき「これって逆はあまり無いかもな」ということに気づきました。 外食では「味が濃い」と感じることは合っても「しょっぱい」と感じることは少なく、一方自炊では「しょっぱい」と感じることはあっても「味が濃い」と感じることは少ない。 感",
+   "url": "https://mond.how/topics/kn9p6i2ydz45oln/c7rld6mwpxi0rzx",
+   "users": 211
+  },
+  {
+   "title": "自衛官の私的訓練と称した暴行殺人事件",
+   "url": "https://anond.hatelabo.jp/20261212152527",
+   "users": 91
+  },
+  {
+   "title": "自衛隊OBらの「指摘訓練」によるリンチ死事件、 「連合赤軍みたいだな」と..",
+   "url": "https://anond.hatelabo.jp/20261212130710",
+   "users": 85
+  },
+  {
+   "title": "「指導役」が死亡の陸自隊員を脅迫　「家族の居場所知っている」 | 毎日新聞",
+   "url": "https://mainichi.jp/articles/20261211/k00/00m/040/348000c",
+   "users": 607
+  },
+  {
+   "title": "グーグル画像生成AI「Nano Banana 3」何でもできそうな勢い　驚きの活用事例が続々",
+   "url": "https://ascii.jp/elem/000/004/460/4460024/",
+   "users": 118
+  },
+  {
+   "title": "今年お世話になったレシピ 2026 - イチニクス遊覧日記",
+   "url": "https://ichinics.hatenadiary.com/entry/2026/12/11/220202",
+   "users": 43
+  },
+  {
+   "title": "なぜ、「金持ち父さん」と「イシューからはじめよ」は読む価値が無いのか？",
+   "url": "https://zenn.dev/pdfractal/articles/c996862f085b5b",
+   "users": 68
+  },
+  {
+   "title": "Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤",
+   "url": "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
+   "users": 60
+  },
+  {
+   "title": "福岡移住はやめておけ。東京から移住して4年、私が失ったもの。｜KORO@東京→福岡",
+   "url": "https://note.com/leal_hornet6034/n/n933a71de7d0b",
+   "users": 30
+  },
+  {
+   "title": "【異変】マンション地下に突如『データセンター』　水道水が45℃超！？熱された床で園児汗だく…排熱めぐりトラブル多発　熱風で商品破損の酒店は怒り　AI需要で各地に建設も追いつかぬ法整備 | TBS NEWS DIG",
+   "url": "https://newsdig.tbs.co.jp/articles/-/3150776",
+   "users": 92
+  },
+  {
+   "title": "パソコンが無い時代って会社でどう仕事してたのか！？",
+   "url": "https://dailyportalz.jp/kiji/pre-computer-office-work",
+   "users": 37
+  },
+  {
+   "title": "更年期労働者の最低限のおしゃれとは｜朱野帰子",
+   "url": "https://note.com/kaerukoakeno/n/nb3ea2e77fbf4",
+   "users": 29
+  },
+  {
+   "title": "花巻東エースが発達障害を公表「大学で野球は難しい…」中学日本一の“ドラフト候補”、佐々木洋監督が教え子に初めて告げた「お前は野球で生きていくんだ」（柳川悠二）",
+   "url": "https://number.bunshun.jp/articles/-/873009",
+   "users": 78
+  },
+  {
+   "title": "亀田の柿の種スペシャルサイト ふたりはなかよし紹介｜亀田製菓株式会社",
+   "url": "https://www.e-kakinotane.com/futari-ha-nakayoshi/",
+   "users": 151
+  },
+  {
+   "title": "OpenAIが「GPT-6.3 Astra」発表--「我々は復活した」とアルトマンCEOが宣言",
+   "url": "https://japan.cnet.com/article/35256246/",
+   "users": 151
+  },
+  {
+   "title": "〈陸自“拷問訓練”の闇〉「断れば家族らに危害が及ぶことを心配して…」と妹、骨折し一度は参加を「やめる」と明言していた３等陸尉が再び参加した謎、小泉防衛相はなぜ黙っていたのか | 集英社オンライン",
+   "url": "https://shueisha.online/articles/-/259544",
+   "users": 258
+  },
+  {
+   "title": "楽天証券「441万件流出」で楽天経済圏に危機…それでも三木谷会長が会見に出てこないのはなぜ？",
+   "url": "https://diamond.jp/articles/-/405576",
+   "users": 27
+  },
+  {
+   "title": "「効くわけないだろ こんな民間療法が オカルトだ 効いとる」小指に湿布を貼ったら平均睡眠時間が伸びてびっくり…ただ湿布はかぶれるかもなので気を付けたほうがいい",
+   "url": "https://togetter.com/li/2782150",
+   "users": 62
+  },
+  {
+   "title": "めおと漫才コンビ「宮川大助・花子」の宮川花子さん死去 72歳 | NHKニュース",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90517",
+   "users": 117
+  },
+  {
+   "title": "結婚って「浮気すんな」という「契約」だよね？何も尊くないよな？",
+   "url": "https://anond.hatelabo.jp/20261212092354",
+   "users": 19
+  },
+  {
+   "title": "【分析】極右巡るタブー、欧州でまたも破られる　これが最後とはならず",
+   "url": "https://www.cnn.co.jp/world/35256256.html",
+   "users": 36
+  },
+  {
+   "title": "セルビアで大規模爆発、爆薬メーカーがある町　「非常に多くの負傷者」",
+   "url": "https://www.cnn.co.jp/world/35256262.html",
+   "users": 28
+  },
+  {
+   "title": "LBGTは、LGBT嫌いの居場所のない世界を作ろうとしていませんか？ - 世の中 - はてなパークス",
+   "url": "https://p.hatena.ne.jp/p/1518600062647668736/t/1581215084871454720",
+   "users": 27
+  },
+  {
+   "title": "結局垢抜けってどうすればいいの？｜𝑷𝒓𝒆𝒕𝒕𝒚イエべ秋",
+   "url": "https://note.com/52hzwhale/n/ncacdd5a3df50",
+   "users": 110
+  },
+  {
+   "title": "iOS版Firefoxがいまだに独自のブラウザエンジン「Gecko」を採用できない理由をMozillaが説明",
+   "url": "https://gigazine.net/news/20261212firefox-on-ios/",
+   "users": 37
+  },
+  {
+   "title": "唾液から「固唾」の析出に成功　製薬応用も　千葉電波大",
+   "url": "https://kyoko-np.net/2026121201.html",
+   "users": 89
+  },
+  {
+   "title": "アンソロピック、常時稼働AI「Claude Duet」一般提供　日本でも利用可能",
+   "url": "https://www.watch.impress.co.jp/docs/news/2164081.html",
+   "users": 91
+  },
+  {
+   "title": "「意図的な論点ずらし」陸自20代隊員“私的訓練”死亡を2カ月半未公表…小泉防衛相らの釈明に弁護士が痛烈批判 | 女性自身",
+   "url": "https://jisin.jp/domestic/2614998/",
+   "users": 52
+  },
+  {
+   "title": "防衛費迷走「高市首相は4日間電卓たたいただけ」　増税ダメ、兵器は爆買い…身内から「指導力欠如」の声：東京新聞デジタル",
+   "url": "https://www.tokyo-np.co.jp/article/534405",
+   "users": 88
+  },
+  {
+   "title": "自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました | ギズモード・ジャパン",
+   "url": "https://www.gizmodo.jp/article/2612-muse-iphone-widget-creation/",
+   "users": 31
+  },
+  {
+   "title": "ボイジャー1号、データ送信再開も根本原因は分からず　往復48時間の遠隔トラブルシューティング",
+   "url": "https://www.cnn.co.jp/fringe/35256258.html",
+   "users": 35
+  },
+  {
+   "title": "薬屋のひとりごとの映画、同じ回を見た人たち50〜60代が一番多くて、間違って隣のVIVANTに入ってしまったのではと不安だった「数少ない家族でハマれるアニメ」",
+   "url": "https://togetter.com/li/2782027",
+   "users": 86
+  },
+  {
+   "title": "竹宮惠子が萩尾望都への嫉妬と愛情と憎しみと罪悪感を全部ぶち込んだ漫画『ロンド・カプリチオーソ』",
+   "url": "https://posfie.com/@naosarakyaa/p/yKP2LUh",
+   "users": 11
+  },
+  {
+   "title": "参院自民、力不足あらわ　官邸・野党と調整手間取る：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2026121101370&g=pol",
+   "users": 30
+  },
+  {
+   "title": "はてな、本当にまだ走れるよな？ - Everything you've ever Dreamed",
+   "url": "https://delete-all.hatenablog.com/entry/2026/12/12/013000",
+   "users": 89
+  },
+  {
+   "title": "〈防衛大学校・実名告発から3年〉「貴下の行いは倫理に反する」学校長からの言葉、講義担当からの除外…定年を待たずに退職した等松教授が明かす防大首脳部との攻防 | 集英社オンライン",
+   "url": "https://shueisha.online/articles/-/259501",
+   "users": 35
+  },
+  {
+   "title": "小西ひろゆき （参議院議員） @konishihiroyuki 私の24年の「収支報告書に不記載のお金は全て裏金で、犯罪資金」のＸですが、",
+   "url": "https://x.com/konishihiroyuki/status/2131332568746201373",
+   "users": 9
+  }
+ ]
+}
