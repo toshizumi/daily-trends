@@ -1,0 +1,521 @@
+{
+ "date": "2026-12-14",
+ "collected_at": "2026-12-14T18:25+09:00",
+ "errors": {},
+ "google": [
+  {
+   "term": "葉山奨之",
+   "traffic": "10000+",
+   "news_title": "きゃりーぱみゅぱみゅ「二度とその笑顔見せんな」夫・葉山奨之にブチギレた出産秘話…「夫が寝たあとに」（スポーツ報知）",
+   "news_url": "https://news.yahoo.co.jp/articles/a57d06f83d5d0d621af7e21a707fc8d085925904",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "流星群 2026",
+   "traffic": "2000+",
+   "news_title": "三大流星群「ふたご座流星群」 今夜ピークに",
+   "news_url": "https://weathernews.jp/news/202612/140021/",
+   "news_source": "ウェザーニュース"
+  },
+  {
+   "term": "news every.",
+   "traffic": "1000+",
+   "news_title": "日テレ森圭介アナ、取材のため『news every.』を休演 鈴江奈々アナが伝える",
+   "news_url": "https://www.asahi.com/and/entertainment/17131110",
+   "news_source": "朝日新聞"
+  },
+  {
+   "term": "オリコン",
+   "traffic": "500+",
+   "news_title": "BUMP OF CHICKEN 藤原基央の喉の症状回復を報告 19、20日の愛知公演は予定通り開催へ（スポニチアネックス）",
+   "news_url": "https://news.yahoo.co.jp/articles/a138765dacbb1b88d223be33e99a0798966950ba",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "オリコンランキング",
+   "traffic": "500+",
+   "news_title": "",
+   "news_url": "",
+   "news_source": ""
+  },
+  {
+   "term": "キテレツ デビュー",
+   "traffic": "500+",
+   "news_title": "「素直に喜べない」KEY TO LIT 初日60万枚突破の華々しいデビューも…一部ファンが拭えない“喪失感”（女性自身）",
+   "news_url": "https://news.yahoo.co.jp/articles/9dd083cb66b8d298b8f13f51955c070e784b7ca6",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "icc cwc qualifiers playoff",
+   "traffic": "200+",
+   "news_title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+   "news_url": "https://www.cricbuzz.com/player-match-performance/match/178260/player/6808/batting",
+   "news_source": "Cricbuzz"
+  },
+  {
+   "term": "愛宕神社",
+   "traffic": "200+",
+   "news_title": "神社に放火疑い 警察が防犯カメラの映像を公開 新潟（テレビ朝日系（ANN））",
+   "news_url": "https://news.yahoo.co.jp/articles/63012287f3591ca2dd97ed25c1dfcff288f0d2b0",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "マチノマ平野",
+   "traffic": "100+",
+   "news_title": "三菱商事都市開発／「マチノマ平野」に物販・飲食など13店舗27年3月6日オープン",
+   "news_url": "https://www.ryutsuu.biz/store/s121477.html",
+   "news_source": "流通ニュース"
+  },
+  {
+   "term": "川崎競馬",
+   "traffic": "100+",
+   "news_title": "【全日本２歳優駿・枠順確定】ＪＢＣ２歳優駿で２着のマルカルーカスは７枠１１番 騎手時代に２着３回の福永調教師が待望初Ｖ狙う",
+   "news_url": "https://news.yahoo.co.jp/articles/cd523bc95bf2687614c004181a7d8bf6b0c52f97",
+   "news_source": "Yahoo!ニュース"
+  }
+ ],
+ "x": [
+  {
+   "term": "茨城県議選",
+   "hours": 16,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=%E8%8C%A8%E5%9F%8E%E7%9C%8C%E8%AD%B0%E9%81%B8"
+  },
+  {
+   "term": "精進料理",
+   "hours": 16,
+   "best_rank": 11,
+   "url": "https://x.com/search?q=%E7%B2%BE%E9%80%B2%E6%96%99%E7%90%86"
+  },
+  {
+   "term": "バンタン",
+   "hours": 14,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=%E3%83%90%E3%83%B3%E3%82%BF%E3%83%B3"
+  },
+  {
+   "term": "白銀の城",
+   "hours": 13,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=%E7%99%BD%E9%8A%80%E3%81%AE%E5%9F%8E"
+  },
+  {
+   "term": "全員生還",
+   "hours": 13,
+   "best_rank": 28,
+   "url": "https://x.com/search?q=%E5%85%A8%E5%93%A1%E7%94%9F%E9%82%84"
+  },
+  {
+   "term": "南極の日",
+   "hours": 12,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E5%8D%97%E6%A5%B5%E3%81%AE%E6%97%A5"
+  },
+  {
+   "term": "スペイン人",
+   "hours": 12,
+   "best_rank": 9,
+   "url": "https://x.com/search?q=%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3%E4%BA%BA"
+  },
+  {
+   "term": "あなたの推し",
+   "hours": 11,
+   "best_rank": 13,
+   "url": "https://x.com/search?q=%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E6%8E%A8%E3%81%97"
+  },
+  {
+   "term": "猛虎百歩拳",
+   "hours": 11,
+   "best_rank": 14,
+   "url": "https://x.com/search?q=%E7%8C%9B%E8%99%8E%E7%99%BE%E6%AD%A9%E6%8B%B3"
+  },
+  {
+   "term": "ラーメンマン",
+   "hours": 11,
+   "best_rank": 17,
+   "url": "https://x.com/search?q=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E3%83%9E%E3%83%B3"
+  },
+  {
+   "term": "私の推しトップ5",
+   "hours": 11,
+   "best_rank": 19,
+   "url": "https://x.com/search?q=%E7%A7%81%E3%81%AE%E6%8E%A8%E3%81%97%E3%83%88%E3%83%83%E3%83%975"
+  },
+  {
+   "term": "#auPAYからボーナス",
+   "hours": 10,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%23auPAY%E3%81%8B%E3%82%89%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9"
+  },
+  {
+   "term": "#推し越しするなら緑のたぬき",
+   "hours": 10,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%23%E6%8E%A8%E3%81%97%E8%B6%8A%E3%81%97%E3%81%99%E3%82%8B%E3%81%AA%E3%82%89%E7%B7%91%E3%81%AE%E3%81%9F%E3%81%AC%E3%81%8D"
+  },
+  {
+   "term": "大河ドラマ",
+   "hours": 10,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%E5%A4%A7%E6%B2%B3%E3%83%89%E3%83%A9%E3%83%9E"
+  },
+  {
+   "term": "活動自粛",
+   "hours": 10,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E6%B4%BB%E5%8B%95%E8%87%AA%E7%B2%9B"
+  },
+  {
+   "term": "キヨシくん",
+   "hours": 10,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E3%82%AD%E3%83%A8%E3%82%B7%E3%81%8F%E3%82%93"
+  },
+  {
+   "term": "ナムさん",
+   "hours": 10,
+   "best_rank": 22,
+   "url": "https://x.com/search?q=%E3%83%8A%E3%83%A0%E3%81%95%E3%82%93"
+  },
+  {
+   "term": "第1788回",
+   "hours": 10,
+   "best_rank": 27,
+   "url": "https://x.com/search?q=%E7%AC%AC1788%E5%9B%9E"
+  },
+  {
+   "term": "豊臣兄弟",
+   "hours": 9,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E8%B1%8A%E8%87%A3%E5%85%84%E5%BC%9F"
+  },
+  {
+   "term": "雨の月曜日",
+   "hours": 9,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%E9%9B%A8%E3%81%AE%E6%9C%88%E6%9B%9C%E6%97%A5"
+  },
+  {
+   "term": "#はま寿司旨ねたこれ食べる",
+   "hours": 9,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%23%E3%81%AF%E3%81%BE%E5%AF%BF%E5%8F%B8%E6%97%A8%E3%81%AD%E3%81%9F%E3%81%93%E3%82%8C%E9%A3%9F%E3%81%B9%E3%82%8B"
+  },
+  {
+   "term": "ツォリス",
+   "hours": 9,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=%E3%83%84%E3%82%A9%E3%83%AA%E3%82%B9"
+  },
+  {
+   "term": "忠臣蔵の日",
+   "hours": 9,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E5%BF%A0%E8%87%A3%E8%94%B5%E3%81%AE%E6%97%A5"
+  },
+  {
+   "term": "アンダラ",
+   "hours": 9,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E3%82%A2%E3%83%B3%E3%83%80%E3%83%A9"
+  },
+  {
+   "term": "国立7days",
+   "hours": 9,
+   "best_rank": 13,
+   "url": "https://x.com/search?q=%E5%9B%BD%E7%AB%8B7days"
+  },
+  {
+   "term": "自民10人落選",
+   "hours": 9,
+   "best_rank": 16,
+   "url": "https://x.com/search?q=%E8%87%AA%E6%B0%9110%E4%BA%BA%E8%90%BD%E9%81%B8"
+  },
+  {
+   "term": "ドレミファソラシド",
+   "hours": 8,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E3%83%89%E3%83%AC%E3%83%9F%E3%83%95%E3%82%A1%E3%82%BD%E3%83%A9%E3%82%B7%E3%83%89"
+  },
+  {
+   "term": "本鮪大とろ",
+   "hours": 8,
+   "best_rank": 7,
+   "url": "https://x.com/search?q=%E6%9C%AC%E9%AE%AA%E5%A4%A7%E3%81%A8%E3%82%8D"
+  },
+  {
+   "term": "ハヴァーツ",
+   "hours": 8,
+   "best_rank": 7,
+   "url": "https://x.com/search?q=%E3%83%8F%E3%83%B4%E3%82%A1%E3%83%BC%E3%83%84"
+  },
+  {
+   "term": "モンゴル",
+   "hours": 8,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=%E3%83%A2%E3%83%B3%E3%82%B4%E3%83%AB"
+  },
+  {
+   "term": "本鮪大トロ",
+   "hours": 8,
+   "best_rank": 11,
+   "url": "https://x.com/search?q=%E6%9C%AC%E9%AE%AA%E5%A4%A7%E3%83%88%E3%83%AD"
+  },
+  {
+   "term": "事前告知キャンペーン開催中",
+   "hours": 8,
+   "best_rank": 14,
+   "url": "https://x.com/search?q=%E4%BA%8B%E5%89%8D%E5%91%8A%E7%9F%A5%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E9%96%8B%E5%82%AC%E4%B8%AD"
+  },
+  {
+   "term": "最後のエレベーター",
+   "hours": 8,
+   "best_rank": 16,
+   "url": "https://x.com/search?q=%E6%9C%80%E5%BE%8C%E3%81%AE%E3%82%A8%E3%83%AC%E3%83%99%E3%83%BC%E3%82%BF%E3%83%BC"
+  },
+  {
+   "term": "無事帰宅",
+   "hours": 8,
+   "best_rank": 24,
+   "url": "https://x.com/search?q=%E7%84%A1%E4%BA%8B%E5%B8%B0%E5%AE%85"
+  },
+  {
+   "term": "誰タイプ",
+   "hours": 8,
+   "best_rank": 29,
+   "url": "https://x.com/search?q=%E8%AA%B0%E3%82%BF%E3%82%A4%E3%83%97"
+  },
+  {
+   "term": "#日向坂で会いましょう",
+   "hours": 7,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%23%E6%97%A5%E5%90%91%E5%9D%82%E3%81%A7%E4%BC%9A%E3%81%84%E3%81%BE%E3%81%97%E3%82%87%E3%81%86"
+  },
+  {
+   "term": "#乃木坂工事中",
+   "hours": 7,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%23%E4%B9%83%E6%9C%A8%E5%9D%82%E5%B7%A5%E4%BA%8B%E4%B8%AD"
+  },
+  {
+   "term": "そばの好き",
+   "hours": 7,
+   "best_rank": 9,
+   "url": "https://x.com/search?q=%E3%81%9D%E3%81%B0%E3%81%AE%E5%A5%BD%E3%81%8D"
+  },
+  {
+   "term": "ウーデゴール",
+   "hours": 7,
+   "best_rank": 10,
+   "url": "https://x.com/search?q=%E3%82%A6%E3%83%BC%E3%83%87%E3%82%B4%E3%83%BC%E3%83%AB"
+  },
+  {
+   "term": "日銀短観",
+   "hours": 7,
+   "best_rank": 11,
+   "url": "https://x.com/search?q=%E6%97%A5%E9%8A%80%E7%9F%AD%E8%A6%B3"
+  }
+ ],
+ "hatena": [
+  {
+   "title": "“ルフィ”事件で詐欺グループトップに死刑判決 | NHKニュース",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91080",
+   "users": 188
+  },
+  {
+   "title": "OpenAI「GPT-6.3 Astra」がすごすぎる　世界中から衝撃の作例が続々",
+   "url": "https://ascii.jp/elem/000/004/460/4460479/",
+   "users": 189
+  },
+  {
+   "title": "“消せない広告”苦情が急増 背景にネット広告の収益構造 | NHKニュース",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90949",
+   "users": 476
+  },
+  {
+   "title": "改めて、AI時代はシャカリキに働かされる時代だなと思った",
+   "url": "https://blog.tinect.jp/?p=91668",
+   "users": 203
+  },
+  {
+   "title": "ネットワークエンジニア向けの無料ツール集「確認さん」を作った - Qiita",
+   "url": "https://qiita.com/kakunin_san/items/a720865a5255105cf4ca",
+   "users": 281
+  },
+  {
+   "title": "詰将棋の自動生成と創作の価値 | やねうら王 公式サイトやねうら王 公式サイト",
+   "url": "https://yaneuraou.yaneu.com/2026/12/14/ai-and-loss-of-aura/",
+   "users": 188
+  },
+  {
+   "title": "「違法性なし」根拠の文書が実は偽造　監査制度も揺るがす福岡県議会：朝日新聞",
+   "url": "https://www.asahi.com/articles/ASVDC3W92VDCTIPE00GM.html",
+   "users": 146
+  },
+  {
+   "title": "【重要】[お名前.com レンタルサーバー] サービスの停止に関するお知らせとお詫び｜[2026/12/14]｜ドメイン取るならお名前.com",
+   "url": "https://www.onamae.com/news/article/11706/",
+   "users": 159
+  },
+  {
+   "title": "サイバー攻撃対策に『テトリス』が有効？実験ではAIがゲームに気を取られ目的を見失うケースも | テクノエッジ TechnoEdge",
+   "url": "https://www.techno-edge.net/article/2026/12/14/5987.html",
+   "users": 286
+  },
+  {
+   "title": "セガ、“来年新展開に力入れてほしい旧作”をユーザー投票で募る。往年IPを掘り起こす「SEGA UNIVERSE」から - AUTOMATON",
+   "url": "https://automaton-media.com/articles/newsjp/20261214-484855/",
+   "users": 37
+  },
+  {
+   "title": "今年の漢字は「嵐」 京都・清水寺で発表 | NHKニュース",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91083",
+   "users": 100
+  },
+  {
+   "title": "【重要】当社システムへの不正アクセスによるメールアドレス流出のお詫びとお知らせ | ヨドバシカメラ グループ企業公式サイト ｜ FIND YOUR BEST",
+   "url": "https://global.yodobashi/announcement/2382/",
+   "users": 69
+  },
+  {
+   "title": "台湾の百貨店で18歳女性を盗撮か　22歳の日本人の男を逮捕、試着室で発覚し父親らが取り押さえ | 梅木奈実 | ニュース",
+   "url": "https://japan.storm.mg/articles/1190632",
+   "users": 56
+  },
+  {
+   "title": "仲野太賀さんは何も悪くない…｢半沢直樹｣流の逆転劇で史実をひっくり返した大河｢豊臣兄弟!｣が失ったもの",
+   "url": "https://president.jp/articles/-/124313",
+   "users": 184
+  },
+  {
+   "title": "ヨドバシ、顧客のメアド1043万件流出　外部サービス連携システムに不正アクセス",
+   "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003999/",
+   "users": 122
+  },
+  {
+   "title": "茨城県議選、自民10人落選　参政初の2議席獲得、立憲は議席失う：朝日新聞",
+   "url": "https://www.asahi.com/articles/ASVDF4HN2VDFUJHB00LM.html",
+   "users": 229
+  },
+  {
+   "title": "小池都知事が憤るのも無理はない…都民の税金1.6兆円を巻き上げ｢借金返済｣に回す総務省のタカリ構造",
+   "url": "https://president.jp/articles/-/124321",
+   "users": 69
+  },
+  {
+   "title": "Googleドライブ、HTMLファイルのWeb公開に対応　Googleサイトで編集",
+   "url": "https://www.watch.impress.co.jp/docs/news/2164497.html",
+   "users": 43
+  },
+  {
+   "title": "【速報中】消費税減税関連法 参議院本会議で可決・成立 | NHKニュース",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
+   "users": 40
+  },
+  {
+   "title": "日本人は長年、海外のようにディベートの授業がないから議論が下手だと思っていたけど、「彼らの言うディベートは全然議論ではなく、悪口勝負で別物だった」と気づいた話",
+   "url": "https://togetter.com/li/2783254",
+   "users": 138
+  },
+  {
+   "title": "小泉防衛相 陸自隊員死亡事件受け特別防衛監察の実施指示へ | NHKニュース",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91212",
+   "users": 67
+  },
+  {
+   "title": "ドミノ・ピザである商品を注文しようとしたら「調査目的のため注文できません。がっかりさせてすみません」→ブチギレた投稿者「おとり広告では？」と消費者庁に問い合わせる",
+   "url": "https://togetter.com/li/2783421",
+   "users": 74
+  },
+  {
+   "title": "はじめに - ポケモンではじめるゲーム理論",
+   "url": "https://pokemon-game-theory-book.void.app/",
+   "users": 98
+  },
+  {
+   "title": "【速報】食料品の消費税減税法案が参議院本会議で可決・成立　“逆転可決”は47年ぶり　来年4月から食料品の消費税率1％に引き下げへ（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/2020dbc1de9c6e9ce90cd8ed433d2069da156742",
+   "users": 49
+  },
+  {
+   "title": "日産、新型「スカイライン」先行公開 6速MT×3.0リッターV6ツインターボFR設定で2027年春正式発表へ",
+   "url": "https://car.watch.impress.co.jp/docs/news/2164408.html",
+   "users": 17
+  },
+  {
+   "title": "「こうなることは誰でもわかっていたし、現にこうなった」新潟県の教員採用予定者、140人ほど不足が判明 氷河期世代の生々しい声が続々と寄せられる",
+   "url": "https://togetter.com/li/2783442",
+   "users": 82
+  },
+  {
+   "title": "非核三原則、緊急時の核持ち込み容認へ→『高市政権でなければできなかった』賛成派と『建前すら捨てるんかよ』反対派が真っ向対立→『既に持ち込んでいただろうけど』密約の既成事実を指摘する声も",
+   "url": "https://posfie.com/@nirvana_oppai/p/h0hzILJ",
+   "users": 53
+  },
+  {
+   "title": "Wii発売から20年、今なお任天堂にとってもっとも重要なゲーム機",
+   "url": "https://jp.ign.com/games/84616/wii20",
+   "users": 65
+  },
+  {
+   "title": "『宇宙人ウダチ襲来』 【無料公開中】 | ヤンマガWeb",
+   "url": "https://yanmaga.jp/comics/%E5%AE%87%E5%AE%99%E4%BA%BA%E3%82%A6%E3%83%80%E3%83%81%E8%A5%B2%E6%9D%A5",
+   "users": 54
+  },
+  {
+   "title": "Amazon.co.jp: Lean で学ぶ数学の証明: 中学校・高等学校の数学から大学2年まで: 教育情報分析研究会: 本",
+   "url": "https://www.amazon.co.jp/gp/product/B0HSKM2JVX",
+   "users": 85
+  },
+  {
+   "title": "休日にしかできないことが、休日を埋めていく｜星影｜Tech Hunter",
+   "url": "https://note.com/unsoluble_sugar/n/nf6004cf3258b",
+   "users": 13
+  },
+  {
+   "title": "【FGO】人気爆発“ダイナマイト利休”開発秘話。第3再臨にはさらに薄着の設定画もあるが“大人の事情”で公開されず。正式名称に色素氏も開発陣も困惑 | ゲーム・エンタメ最新情報のファミ通.com",
+   "url": "https://www.famitsu.com/article/202612/97243",
+   "users": 74
+  },
+  {
+   "title": "AI時代の開発生産性ダッシュボードを作ってみた - カミナシ エンジニアブログ",
+   "url": "https://kaminashi-developer.hatenablog.jp/entry/ai-productivity-dashboard",
+   "users": 76
+  },
+  {
+   "title": "『VIVANT』が暴いたテレビドラマ｢30年間の誤算｣､SNSで熱を帯びる｢面白いvs安っぽい｣論争に潜む\"不都合な真実\"",
+   "url": "https://toyokeizai.net/articles/-/967376?display=b",
+   "users": 219
+  },
+  {
+   "title": "露のウクライナ侵攻から学ぶ　危うい「中国を理解したつもり」 | 毎日新聞",
+   "url": "https://mainichi.jp/articles/20261211/k00/00m/030/082000c",
+   "users": 58
+  },
+  {
+   "title": "近年何かと「つまらない」と厳しい意見が集まる『ONE PIECE』だが、ある感想が褒めているようで皮肉にも聞こえて、複雑な意見が続々と集まる",
+   "url": "https://togetter.com/li/2783099",
+   "users": 200
+  },
+  {
+   "title": "【情報募集】今日、アプリ側から繋がらない症状出てる？経路の切り分けを集めたい - VM・ツール技術板",
+   "url": "https://25ch.jp/thread/6163",
+   "users": 19
+  },
+  {
+   "title": "宇宙人ウダチ襲来 - 宇宙人ウダチ襲来 | ヤンマガWeb",
+   "url": "https://yanmaga.jp/viewer/comics/%E5%AE%87%E5%AE%99%E4%BA%BA%E3%82%A6%E3%83%80%E3%83%81%E8%A5%B2%E6%9D%A5/5d521ea6e455f12d990bb5a7dfd2a81e?cid=06Z1100000001028FREE",
+   "users": 20
+  },
+  {
+   "title": "配達エリアで駐禁の取り締まりが厳格化…時間がかかるマンションに「敷地内に停めさせてくれ」とお願いしたら、コンシェルジュから「知らないです^_^」と…どうすれば？",
+   "url": "https://togetter.com/li/2783209",
+   "users": 121
+  },
+  {
+   "title": "INM語録で綴る80年代アメリカ傭兵学校の思い出だゾ",
+   "url": "https://anond.hatelabo.jp/20261213180441",
+   "users": 118
+  }
+ ]
+}
