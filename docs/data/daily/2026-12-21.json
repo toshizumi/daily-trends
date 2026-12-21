@@ -1,0 +1,521 @@
+{
+ "date": "2026-12-21",
+ "collected_at": "2026-12-21T09:16+09:00",
+ "errors": {},
+ "google": [
+  {
+   "term": "佐々木麟太郎",
+   "traffic": "1000+",
+   "news_title": "菊池雄星の野球施設に大リーガー集結？、ロックアウト長期化なら地元の岩手が調整拠点に…５年前の労使闘争も設立のきっかけ、「僕のメリット」（中日スポーツ）",
+   "news_url": "https://news.yahoo.co.jp/articles/eda99f295ca157e952df50dea1915ae9a92f5257",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "久間田琳加",
+   "traffic": "500+",
+   "news_title": "久間田琳加 ミニスカ×黒タイツのクリスマスディズニーSにファンメロメロ「可愛すぎる」「綺麗」の声（スポニチアネックス）",
+   "news_url": "https://news.yahoo.co.jp/articles/0466694ca3750524e5649030d1fada3cd4c187ab",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "三井 住友 銀行 アプリ 不正 送金",
+   "traffic": "500+",
+   "news_title": "三井住友銀行、iPhone版アプリの更新呼びかけ 前日に数百万円の不正出金報道",
+   "news_url": "https://news.yahoo.co.jp/articles/e2e390338f588da6e0aaff1883de3533d5a286a4",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "エムットバンク",
+   "traffic": "200+",
+   "news_title": "MUFG 貯蓄預金の受け付け再開へ",
+   "news_url": "https://news.yahoo.co.jp/pickup/6607007",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "証券市場",
+   "traffic": "200+",
+   "news_title": "ＰＣＥ価格指数に注目、年末の株高に期待＝今週の米株式市場",
+   "news_url": "https://www.reuters.com/jp/markets/world-indices/57NOQNTKZRM7FO5RPK3JPET3UE-2026-12-20/",
+   "news_source": "Reuters"
+  },
+  {
+   "term": "唐津競艇",
+   "traffic": "200+",
+   "news_title": "【唐津ボート】山田哲也 １、３着の好発進「足は余裕があるし、合えば中堅上位はある」（東スポWEB）",
+   "news_url": "https://news.yahoo.co.jp/articles/ebf139d3cbc0269c8b591c7aaa2d4f80127dadc6",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "税制改正大綱 2027",
+   "traffic": "100+",
+   "news_title": "「強い経済」の実現と社会課題に対応令和9年度税制改正大綱が決定 | 政策 | ニュース",
+   "news_url": "https://www.jimin.jp/news/policy/214884.html",
+   "news_source": "自由民主党"
+  },
+  {
+   "term": "ヒート 対 キングス",
+   "traffic": "100+",
+   "news_title": "Sacramento Kings vs Miami Heat Prediction, Picks & Odds | NBA Sunday",
+   "news_url": "https://www.sportsgambler.com/betting-tips/basketball/sacramento-kings-vs-miami-heat-prediction-odds-6019956/",
+   "news_source": "Sportsgambler"
+  },
+  {
+   "term": "湿度",
+   "traffic": "100+",
+   "news_title": "气候变化背景下全球土壤湿度季节性变化的不对称加剧与驱动机制",
+   "news_url": "https://www.ebiotrade.com/newsf/2026-12/20261219035619632.htm",
+   "news_source": "生物通"
+  },
+  {
+   "term": "シンガタ食材",
+   "traffic": "100+",
+   "news_title": "【倒産】年商約30億円から一転…マグロ加工業者「シンガタ食材」が特別清算へ コロナで外食需要が急減 負債約12億円＝静岡・吉田町【帝国データバンク】 | 静岡のニュース | SBSNEWS | 静岡放送 (2ページ)",
+   "news_url": "https://newsdig.tbs.co.jp/articles/sbs/3169850?page=2",
+   "news_source": "TBS NEWS DIG"
+  }
+ ],
+ "x": [
+  {
+   "term": "ちゃんぴおんず",
+   "hours": 21,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E3%81%A1%E3%82%83%E3%82%93%E3%81%B4%E3%81%8A%E3%82%93%E3%81%9A"
+  },
+  {
+   "term": "豪快キャプテン",
+   "hours": 19,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E8%B1%AA%E5%BF%AB%E3%82%AD%E3%83%A3%E3%83%97%E3%83%86%E3%83%B3"
+  },
+  {
+   "term": "ヤーレンズ",
+   "hours": 18,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E3%83%A4%E3%83%BC%E3%83%AC%E3%83%B3%E3%82%BA"
+  },
+  {
+   "term": "真空ジェシカ",
+   "hours": 17,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E7%9C%9F%E7%A9%BA%E3%82%B8%E3%82%A7%E3%82%B7%E3%82%AB"
+  },
+  {
+   "term": "アインシュタイン",
+   "hours": 17,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E3%82%A2%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%A4%E3%83%B3"
+  },
+  {
+   "term": "ラストイヤー",
+   "hours": 14,
+   "best_rank": 9,
+   "url": "https://x.com/search?q=%E3%83%A9%E3%82%B9%E3%83%88%E3%82%A4%E3%83%A4%E3%83%BC"
+  },
+  {
+   "term": "ジョックロック",
+   "hours": 13,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=%E3%82%B8%E3%83%A7%E3%83%83%E3%82%AF%E3%83%AD%E3%83%83%E3%82%AF"
+  },
+  {
+   "term": "ギャンゴリ",
+   "hours": 13,
+   "best_rank": 7,
+   "url": "https://x.com/search?q=%E3%82%AE%E3%83%A3%E3%83%B3%E3%82%B4%E3%83%AA"
+  },
+  {
+   "term": "空前メテオ",
+   "hours": 12,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E7%A9%BA%E5%89%8D%E3%83%A1%E3%83%86%E3%82%AA"
+  },
+  {
+   "term": "リボーン",
+   "hours": 11,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E3%83%AA%E3%83%9C%E3%83%BC%E3%83%B3"
+  },
+  {
+   "term": "らくがきマッチ",
+   "hours": 11,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%E3%82%89%E3%81%8F%E3%81%8C%E3%81%8D%E3%83%9E%E3%83%83%E3%83%81"
+  },
+  {
+   "term": "#M1グランプリ",
+   "hours": 11,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%23M1%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA"
+  },
+  {
+   "term": "最終決戦",
+   "hours": 11,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=%E6%9C%80%E7%B5%82%E6%B1%BA%E6%88%A6"
+  },
+  {
+   "term": "ダンビラムーチョ",
+   "hours": 11,
+   "best_rank": 9,
+   "url": "https://x.com/search?q=%E3%83%80%E3%83%B3%E3%83%93%E3%83%A9%E3%83%A0%E3%83%BC%E3%83%81%E3%83%A7"
+  },
+  {
+   "term": "松山千春",
+   "hours": 10,
+   "best_rank": 15,
+   "url": "https://x.com/search?q=%E6%9D%BE%E5%B1%B1%E5%8D%83%E6%98%A5"
+  },
+  {
+   "term": "散弾流星脚",
+   "hours": 10,
+   "best_rank": 20,
+   "url": "https://x.com/search?q=%E6%95%A3%E5%BC%BE%E6%B5%81%E6%98%9F%E8%84%9A"
+  },
+  {
+   "term": "ブルック",
+   "hours": 10,
+   "best_rank": 23,
+   "url": "https://x.com/search?q=%E3%83%96%E3%83%AB%E3%83%83%E3%82%AF"
+  },
+  {
+   "term": "ユナイテッド",
+   "hours": 9,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=%E3%83%A6%E3%83%8A%E3%82%A4%E3%83%86%E3%83%83%E3%83%89"
+  },
+  {
+   "term": "豪キャプ",
+   "hours": 9,
+   "best_rank": 16,
+   "url": "https://x.com/search?q=%E8%B1%AA%E3%82%AD%E3%83%A3%E3%83%97"
+  },
+  {
+   "term": "令和ロマン",
+   "hours": 9,
+   "best_rank": 24,
+   "url": "https://x.com/search?q=%E4%BB%A4%E5%92%8C%E3%83%AD%E3%83%9E%E3%83%B3"
+  },
+  {
+   "term": "シューマイ",
+   "hours": 9,
+   "best_rank": 25,
+   "url": "https://x.com/search?q=%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%9E%E3%82%A4"
+  },
+  {
+   "term": "ママタルト",
+   "hours": 8,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E3%83%9E%E3%83%9E%E3%82%BF%E3%83%AB%E3%83%88"
+  },
+  {
+   "term": "#にじきみ_Prism",
+   "hours": 8,
+   "best_rank": 7,
+   "url": "https://x.com/search?q=%23%E3%81%AB%E3%81%98%E3%81%8D%E3%81%BF_Prism"
+  },
+  {
+   "term": "しゅんぎく",
+   "hours": 8,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=%E3%81%97%E3%82%85%E3%82%93%E3%81%8E%E3%81%8F"
+  },
+  {
+   "term": "ツォリス",
+   "hours": 8,
+   "best_rank": 9,
+   "url": "https://x.com/search?q=%E3%83%84%E3%82%A9%E3%83%AA%E3%82%B9"
+  },
+  {
+   "term": "#Ni_ATW",
+   "hours": 8,
+   "best_rank": 9,
+   "url": "https://x.com/search?q=%23Ni_ATW"
+  },
+  {
+   "term": "エバース",
+   "hours": 8,
+   "best_rank": 21,
+   "url": "https://x.com/search?q=%E3%82%A8%E3%83%90%E3%83%BC%E3%82%B9"
+  },
+  {
+   "term": "ラーメンマン",
+   "hours": 8,
+   "best_rank": 27,
+   "url": "https://x.com/search?q=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E3%83%9E%E3%83%B3"
+  },
+  {
+   "term": "ダブルヒガシ",
+   "hours": 7,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%E3%83%80%E3%83%96%E3%83%AB%E3%83%92%E3%82%AC%E3%82%B7"
+  },
+  {
+   "term": "アーセナル",
+   "hours": 7,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=%E3%82%A2%E3%83%BC%E3%82%BB%E3%83%8A%E3%83%AB"
+  },
+  {
+   "term": "#乃木坂工事中",
+   "hours": 7,
+   "best_rank": 7,
+   "url": "https://x.com/search?q=%23%E4%B9%83%E6%9C%A8%E5%9D%82%E5%B7%A5%E4%BA%8B%E4%B8%AD"
+  },
+  {
+   "term": "#篠澤広生誕祭2026",
+   "hours": 7,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=%23%E7%AF%A0%E6%BE%A4%E5%BA%83%E7%94%9F%E8%AA%95%E7%A5%AD2026"
+  },
+  {
+   "term": "俺様クレイジーマン",
+   "hours": 7,
+   "best_rank": 9,
+   "url": "https://x.com/search?q=%E4%BF%BA%E6%A7%98%E3%82%AF%E3%83%AC%E3%82%A4%E3%82%B8%E3%83%BC%E3%83%9E%E3%83%B3"
+  },
+  {
+   "term": "敗者復活",
+   "hours": 7,
+   "best_rank": 11,
+   "url": "https://x.com/search?q=%E6%95%97%E8%80%85%E5%BE%A9%E6%B4%BB"
+  },
+  {
+   "term": "ドロバ禁止",
+   "hours": 7,
+   "best_rank": 16,
+   "url": "https://x.com/search?q=%E3%83%89%E3%83%AD%E3%83%90%E7%A6%81%E6%AD%A2"
+  },
+  {
+   "term": "すき焼き",
+   "hours": 7,
+   "best_rank": 16,
+   "url": "https://x.com/search?q=%E3%81%99%E3%81%8D%E7%84%BC%E3%81%8D"
+  },
+  {
+   "term": "宇宙戦士",
+   "hours": 7,
+   "best_rank": 20,
+   "url": "https://x.com/search?q=%E5%AE%87%E5%AE%99%E6%88%A6%E5%A3%AB"
+  },
+  {
+   "term": "ニセモノAI",
+   "hours": 7,
+   "best_rank": 21,
+   "url": "https://x.com/search?q=%E3%83%8B%E3%82%BB%E3%83%A2%E3%83%8EAI"
+  },
+  {
+   "term": "トロッコ確率",
+   "hours": 7,
+   "best_rank": 22,
+   "url": "https://x.com/search?q=%E3%83%88%E3%83%AD%E3%83%83%E3%82%B3%E7%A2%BA%E7%8E%87"
+  },
+  {
+   "term": "シェフザーデ",
+   "hours": 6,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=%E3%82%B7%E3%82%A7%E3%83%95%E3%82%B6%E3%83%BC%E3%83%87"
+  }
+ ],
+ "hatena": [
+  {
+   "title": "好きな人と付き合うって実際どんな感じなんだろう",
+   "url": "https://anond.hatelabo.jp/20261220092753",
+   "users": 53
+  },
+  {
+   "title": "日本抜きで発展する日本のアイドル文化",
+   "url": "https://anond.hatelabo.jp/20261221061621",
+   "users": 52
+  },
+  {
+   "title": "豪快キャプテン「M-1グランプリ2026」優勝 - お笑いナタリー",
+   "url": "https://natalie.mu/owarai/news/703900",
+   "users": 195
+  },
+  {
+   "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性",
+   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+   "users": 58
+  },
+  {
+   "title": "ポリティカルパン最終回を終えて｜野田洋次郎",
+   "url": "https://note.com/yoji_noda0705/n/ne3c9cbd77dc2",
+   "users": 30
+  },
+  {
+   "title": "眠っていたEcho Show 5を再生！中身をLinux化してMetaのAI「Muse」専用端末にした｜noz.app",
+   "url": "https://note.com/noz_app/n/nefff0f6cc9e8",
+   "users": 36
+  },
+  {
+   "title": "2026 年に読んでよかった本",
+   "url": "https://azukiazusa.dev/blog/books-i-liked-in-2026",
+   "users": 190
+  },
+  {
+   "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
+   "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
+   "users": 227
+  },
+  {
+   "title": "実家じまい体験談 - 団塊シニアのひとりごと",
+   "url": "https://se278019.hatenablog.com/entry/2026/12/21/%E5%AE%9F%E5%AE%B6%E3%81%98%E3%81%BE%E3%81%84%E4%BD%93%E9%A8%93%E8%AB%87",
+   "users": 50
+  },
+  {
+   "title": "なぜ日本のロボゲーは海外の一般層に受け入れられにくいのか【オリーさんのロボゲーコラム】 | Game*Spark - 国内・海外ゲーム情報サイト",
+   "url": "https://www.gamespark.jp/article/2026/12/20/176348.html",
+   "users": 66
+  },
+  {
+   "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
+   "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
+   "users": 36
+  },
+  {
+   "title": "死亡の陸尉、違約金100万円超支払う　「私的訓練」主催OBに | 毎日新聞",
+   "url": "https://mainichi.jp/articles/20261220/kyd/00m/040/005000c",
+   "users": 225
+  },
+  {
+   "title": "知識も安全対策も不十分な「私的訓練」、平然と仲間に向けた銃口…陸自ＯＢ「追従メンバー」ら残り過激化か",
+   "url": "https://www.yomiuri.co.jp/national/incident/20261221-GYT1T00024/",
+   "users": 37
+  },
+  {
+   "title": "女性支援団体Colaboの「少女たちを無断撮影」「スタッフにパワハラ」証拠を公開",
+   "url": "http://dailycult.blogspot.com/2026/12/colabo.html",
+   "users": 102
+  },
+  {
+   "title": "原子力潜水艦の検討急ぐ政府、高い性能「原潜には原潜で対抗しかない」…建造費など「課題」と「切迫感」",
+   "url": "https://www.yomiuri.co.jp/politics/20261220-GYT1T00303/",
+   "users": 30
+  },
+  {
+   "title": "最近の円安見てて思うんやが、ワイ、アメリカ人なんやけど、日本って国として結構終わってへんか？",
+   "url": "https://anond.hatelabo.jp/20261218153904",
+   "users": 383
+  },
+  {
+   "title": "「新連載の1話」にもっと出会える漫画情報サイト「よみぞめ」をリリースしました - VTuberになったプログラマーの魂の残滓",
+   "url": "https://holygrail.hatenablog.com/entry/2026/12/20/140402",
+   "users": 15
+  },
+  {
+   "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment | Amazon Web Services",
+   "url": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
+   "users": 17
+  },
+  {
+   "title": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+   "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+   "users": 16
+  },
+  {
+   "title": "無料でオープンソースの視覚的UI設計ツール「Onlook」、AIエージェントと連携し実際のアプリをキャンバス上にリアルタイム表示して複数案を比較可能でローカルのフォントやアセットを使ったウェブサイト・ポスター制作にも対応",
+   "url": "https://gigazine.net/news/20261220-onlook/",
+   "users": 27
+  },
+  {
+   "title": "仕様検証に使う形式言語を比較してみた（Z3 / Quint / Alloy / Lean 4 ほか全17種）",
+   "url": "https://zenn.dev/neko3cs/articles/formal-spec-verification-tools-comparison",
+   "users": 138
+  },
+  {
+   "title": "笑われる勇気――１億総ツッコミ時代にそれでもボケでありつづける意味を考える｜海燕（月刊エンタメ情報誌〈Something Orange〉個人編集）",
+   "url": "https://note.com/kaien/n/nf8e3e34ecae5",
+   "users": 13
+  },
+  {
+   "title": "「趣旨とズレるけど理想の一人部屋過ぎる」押入れに一人部屋を作るも2時間後に娘二人に乗っ取られた父親、7年間の画像付き時系列がほっこりする",
+   "url": "https://togetter.com/li/2786807",
+   "users": 43
+  },
+  {
+   "title": "マクロ経済学の家計行動モデルにAIを組み込むとどうなるか - 元官庁エコノミストのブログ",
+   "url": "http://economist.cocolog-nifty.com/blog/2026/12/post-5c6126.html",
+   "users": 15
+  },
+  {
+   "title": "Semantic Versioning is Dead",
+   "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+   "users": 31
+  },
+  {
+   "title": "諸星大二郎劇場・1巻−ゴジラを見た少年 | ビッコミ（ビッグコミックス）",
+   "url": "https://bigcomics.jp/episodes/c3e77e88485b3",
+   "users": 9
+  },
+  {
+   "title": "売れなくなったレコードを作り続け…｢アジア唯一｣と呼ばれた老舗メーカーが過去最高の年商70億円になるまで",
+   "url": "https://president.jp/articles/-/124584",
+   "users": 52
+  },
+  {
+   "title": "「私的訓練」で死亡の自衛隊員に百数十万円要求、逮捕の陸自ＯＢら…口外の「示談金」や「精算金」口実に",
+   "url": "https://www.yomiuri.co.jp/national/incident/20261221-GYT1T00003/",
+   "users": 21
+  },
+  {
+   "title": "陸自、文民統制揺らぐ66％　文科相不適任84％、共同調査",
+   "url": "https://www.47news.jp/15406828.html",
+   "users": 148
+  },
+  {
+   "title": "石破茂前首相「自衛隊には最高の規律と最高の栄誉がなければいけない」 | 文化放送",
+   "url": "https://www.joqr.co.jp/news/article/187808/",
+   "users": 199
+  },
+  {
+   "title": "麻枝准、呪いと解呪をめぐって",
+   "url": "https://anond.hatelabo.jp/20261220195654",
+   "users": 66
+  },
+  {
+   "title": "サイバーエージェント株主総会で「ちいかわがヒットしても権利を持っておらず還元がない」と藤田氏が反省→「原作を奪う気か」と誤解する方もいるが全うな反省では",
+   "url": "https://togetter.com/li/2786742",
+   "users": 125
+  },
+  {
+   "title": "出版社系WebメディアのPVが5年でほぼ半減し文藝春秋PLUS編集長が危機感を吐露→AIなどの影響もあるが読者からは「凶悪な全面広告やページ分割が原因」と厳しい声が相次ぐ",
+   "url": "https://togetter.com/li/2786760",
+   "users": 95
+  },
+  {
+   "title": "21歳女がラブホテルに滞在し焼き鳥弁当など無銭飲食した疑い、別事件で女をマークしていた警察は駐車場で待機「間違いないです」北海道函館市 | TBS NEWS DIG",
+   "url": "https://newsdig.tbs.co.jp/articles/-/3169945",
+   "users": 52
+  },
+  {
+   "title": "【分析】新政権打倒のうねりが街頭へ、退陣後も続くネタニヤフ氏の闘い",
+   "url": "https://www.cnn.co.jp/world/35256667.html",
+   "users": 63
+  },
+  {
+   "title": "macOS 27.3 Golden GateやiOS 27.3のSafariではアクセスしたWebサイトに対し個人情報の売却や共有をしないように要求する「グローバルプライバシーコントロール(GPC)」が利用可能に。",
+   "url": "https://applech2.com/archives/20261219-macos-and-ios-27-3-safari-support-global-privacy-control.html",
+   "users": 9
+  },
+  {
+   "title": "I put macOS on top of Windows 11 and now I get why people love Macs",
+   "url": "https://www.makeuseof.com/i-put-macos-on-top-of-windows-11-and-now-i-get-why-people-love-macs/",
+   "users": 21
+  },
+  {
+   "title": "【第3回】3COINSの「スマホ用サブモニター」で、5台のSwitchBotセンサーをまとめて表示してみた | Touch Lab - タッチ ラボ",
+   "url": "https://touchlab.jp/2026/12/3coins-sub-monitor-switchbot-sensors/",
+   "users": 121
+  },
+  {
+   "title": "無印で買い物したあとに外で待ってた妻と合流したら、めっちゃ泣いててめちゃくちゃ焦った→理由を聞いたら、やべぇ女だった",
+   "url": "https://togetter.com/li/2786792",
+   "users": 13
+  },
+  {
+   "title": "推しが燃えた。ぼくが燃やしたらしい。｜しすい",
+   "url": "https://note.com/shisui_kyo/n/n4a21efccbc79",
+   "users": 27
+  }
+ ]
+}
