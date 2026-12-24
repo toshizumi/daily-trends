@@ -1,0 +1,521 @@
+{
+ "date": "2026-12-24",
+ "collected_at": "2026-12-24T10:14+09:00",
+ "errors": {},
+ "google": [
+  {
+   "term": "タイピング",
+   "traffic": "5000+",
+   "news_title": "タイピングしながら理科を学ぶ、小学生向け無料教材を拡充（こどもとIT）",
+   "news_url": "https://news.yahoo.co.jp/articles/423ba930d5a61c1fa39d988415889a447e567f99",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "nhk",
+   "traffic": "1000+",
+   "news_title": "2026年最も聴かれた楽曲は米津玄師さんの「IRIS OUT」",
+   "news_url": "https://news.web.nhk/newsweb/na/nd-20261224de96581",
+   "news_source": "NHKニュース"
+  },
+  {
+   "term": "菅野",
+   "traffic": "500+",
+   "news_title": "菅野智之が巨人に電撃復帰へ",
+   "news_url": "https://news.yahoo.co.jp/pickup/6607406",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "シクサーズ 対 ロケッツ",
+   "traffic": "200+",
+   "news_title": "76ers, already without Joel Embiid, rule LeBron James out Wednesday vs. Rockets",
+   "news_url": "https://www.espn.com/nba/story/_/id/50862122/76ers-already-embiid-rule-lebron-vs-rockets",
+   "news_source": "ESPN"
+  },
+  {
+   "term": "ios",
+   "traffic": "200+",
+   "news_title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+   "news_url": "https://www.reuters.com/technology/apple-says-security-flaw-exploited-extremely-sophisticated-attack-2026-12-22/",
+   "news_source": "Reuters"
+  },
+  {
+   "term": "baba嵐 ババ抜き最弱王決定戦",
+   "traffic": "100+",
+   "news_title": "＜中村陽喜＞弟・中村夏幹とのタッグで父・中村獅童とババ抜き対決 「パパ、負けたらめっちゃ恥ずかしいよ！」 「最弱王」出演へ",
+   "news_url": "https://news.yahoo.co.jp/articles/a951e46df4b2c667886a8f3118ae05077f988d15",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "セルティックス 対 ブレイザーズ",
+   "traffic": "100+",
+   "news_title": "「最高の組み合わせになっている」ジョージがテイタムとの共闘に手応え！「力になれることは何でもしたい」＜DUNKSHOOT＞",
+   "news_url": "https://news.yahoo.co.jp/articles/b36478049f77d6c30c3bd5b57884885662f0ed9e",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "ミヤマクワガタ",
+   "traffic": "100+",
+   "news_title": "クワガタなどの昆虫を育てたことはありますか？",
+   "news_url": "https://news.yahoo.co.jp/polls/80221",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "norad",
+   "traffic": "100+",
+   "news_title": "How To Track Santa Live On Christmas Eve 2026 With A Real Flight Tracker",
+   "news_url": "https://simpleflying.com/how-to-track-santa-live-flight-tracker/",
+   "news_source": "Simple Flying"
+  },
+  {
+   "term": "ひき逃げ",
+   "traffic": "100+",
+   "news_title": "【ひき逃げ】73歳女性がタンクローリーにはねられ死亡 過失運転致死などの疑いでトラック運転手を逮捕 大阪・堺市西区",
+   "news_url": "https://news.yahoo.co.jp/articles/4dda76d5db0f7d47b1f1c0da7fbcf601f7efa247",
+   "news_source": "Yahoo!ニュース"
+  }
+ ],
+ "x": [
+  {
+   "term": "クリスマスイブ",
+   "hours": 27,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%A4%E3%83%96"
+  },
+  {
+   "term": "身長2mの司令塔",
+   "hours": 17,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E8%BA%AB%E9%95%B72m%E3%81%AE%E5%8F%B8%E4%BB%A4%E5%A1%94"
+  },
+  {
+   "term": "本格バスケ漫画",
+   "hours": 16,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=%E6%9C%AC%E6%A0%BC%E3%83%90%E3%82%B9%E3%82%B1%E6%BC%AB%E7%94%BB"
+  },
+  {
+   "term": "イッキ読み",
+   "hours": 16,
+   "best_rank": 7,
+   "url": "https://x.com/search?q=%E3%82%A4%E3%83%83%E3%82%AD%E8%AA%AD%E3%81%BF"
+  },
+  {
+   "term": "LINEマンガ",
+   "hours": 16,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=LINE%E3%83%9E%E3%83%B3%E3%82%AC"
+  },
+  {
+   "term": "名探偵津田",
+   "hours": 12,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E5%90%8D%E6%8E%A2%E5%81%B5%E6%B4%A5%E7%94%B0"
+  },
+  {
+   "term": "相葉ちゃん",
+   "hours": 12,
+   "best_rank": 11,
+   "url": "https://x.com/search?q=%E7%9B%B8%E8%91%89%E3%81%A1%E3%82%83%E3%82%93"
+  },
+  {
+   "term": "相葉くん",
+   "hours": 12,
+   "best_rank": 12,
+   "url": "https://x.com/search?q=%E7%9B%B8%E8%91%89%E3%81%8F%E3%82%93"
+  },
+  {
+   "term": "強行採決",
+   "hours": 11,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E5%BC%B7%E8%A1%8C%E6%8E%A1%E6%B1%BA"
+  },
+  {
+   "term": "深層相談",
+   "hours": 11,
+   "best_rank": 11,
+   "url": "https://x.com/search?q=%E6%B7%B1%E5%B1%A4%E7%9B%B8%E8%AB%87"
+  },
+  {
+   "term": "サンタさん",
+   "hours": 10,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%E3%82%B5%E3%83%B3%E3%82%BF%E3%81%95%E3%82%93"
+  },
+  {
+   "term": "#だいたい研究所",
+   "hours": 10,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%23%E3%81%A0%E3%81%84%E3%81%9F%E3%81%84%E7%A0%94%E7%A9%B6%E6%89%80"
+  },
+  {
+   "term": "立法事実",
+   "hours": 10,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%E7%AB%8B%E6%B3%95%E4%BA%8B%E5%AE%9F"
+  },
+  {
+   "term": "モモコール",
+   "hours": 10,
+   "best_rank": 13,
+   "url": "https://x.com/search?q=%E3%83%A2%E3%83%A2%E3%82%B3%E3%83%BC%E3%83%AB"
+  },
+  {
+   "term": "クリぼっち",
+   "hours": 10,
+   "best_rank": 32,
+   "url": "https://x.com/search?q=%E3%82%AF%E3%83%AA%E3%81%BC%E3%81%A3%E3%81%A1"
+  },
+  {
+   "term": "#水曜日のダウンタウン",
+   "hours": 9,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%23%E6%B0%B4%E6%9B%9C%E6%97%A5%E3%81%AE%E3%83%80%E3%82%A6%E3%83%B3%E3%82%BF%E3%82%A6%E3%83%B3"
+  },
+  {
+   "term": "#相葉雅紀誕生祭2026",
+   "hours": 9,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%23%E7%9B%B8%E8%91%89%E9%9B%85%E7%B4%80%E8%AA%95%E7%94%9F%E7%A5%AD2026"
+  },
+  {
+   "term": "理奈ちゃん",
+   "hours": 9,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E7%90%86%E5%A5%88%E3%81%A1%E3%82%83%E3%82%93"
+  },
+  {
+   "term": "#ブラウザゲーム",
+   "hours": 9,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%23%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E3%82%B2%E3%83%BC%E3%83%A0"
+  },
+  {
+   "term": "虚偽答弁",
+   "hours": 9,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E8%99%9A%E5%81%BD%E7%AD%94%E5%BC%81"
+  },
+  {
+   "term": "スクラッチ",
+   "hours": 9,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%83%E3%83%81"
+  },
+  {
+   "term": "津田さん",
+   "hours": 9,
+   "best_rank": 11,
+   "url": "https://x.com/search?q=%E6%B4%A5%E7%94%B0%E3%81%95%E3%82%93"
+  },
+  {
+   "term": "民主主義",
+   "hours": 9,
+   "best_rank": 12,
+   "url": "https://x.com/search?q=%E6%B0%91%E4%B8%BB%E4%B8%BB%E7%BE%A9"
+  },
+  {
+   "term": "炎の性質",
+   "hours": 9,
+   "best_rank": 13,
+   "url": "https://x.com/search?q=%E7%82%8E%E3%81%AE%E6%80%A7%E8%B3%AA"
+  },
+  {
+   "term": "めりーくりすますいぶ",
+   "hours": 9,
+   "best_rank": 26,
+   "url": "https://x.com/search?q=%E3%82%81%E3%82%8A%E3%83%BC%E3%81%8F%E3%82%8A%E3%81%99%E3%81%BE%E3%81%99%E3%81%84%E3%81%B6"
+  },
+  {
+   "term": "クリント・イーストウッド",
+   "hours": 8,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E3%82%AF%E3%83%AA%E3%83%B3%E3%83%88%E3%83%BB%E3%82%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%82%A6%E3%83%83%E3%83%89"
+  },
+  {
+   "term": "#議員定数削減反対",
+   "hours": 8,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%23%E8%AD%B0%E5%93%A1%E5%AE%9A%E6%95%B0%E5%89%8A%E6%B8%9B%E5%8F%8D%E5%AF%BE"
+  },
+  {
+   "term": "モンスト",
+   "hours": 8,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E3%83%A2%E3%83%B3%E3%82%B9%E3%83%88"
+  },
+  {
+   "term": "スーパームーン",
+   "hours": 8,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%A0%E3%83%BC%E3%83%B3"
+  },
+  {
+   "term": "火の輪くぐり",
+   "hours": 8,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=%E7%81%AB%E3%81%AE%E8%BC%AA%E3%81%8F%E3%81%90%E3%82%8A"
+  },
+  {
+   "term": "みかわさん",
+   "hours": 8,
+   "best_rank": 11,
+   "url": "https://x.com/search?q=%E3%81%BF%E3%81%8B%E3%82%8F%E3%81%95%E3%82%93"
+  },
+  {
+   "term": "国民民主",
+   "hours": 8,
+   "best_rank": 15,
+   "url": "https://x.com/search?q=%E5%9B%BD%E6%B0%91%E6%B0%91%E4%B8%BB"
+  },
+  {
+   "term": "ケツバット",
+   "hours": 8,
+   "best_rank": 30,
+   "url": "https://x.com/search?q=%E3%82%B1%E3%83%84%E3%83%90%E3%83%83%E3%83%88"
+  },
+  {
+   "term": "シェア助力イベント",
+   "hours": 8,
+   "best_rank": 33,
+   "url": "https://x.com/search?q=%E3%82%B7%E3%82%A7%E3%82%A2%E5%8A%A9%E5%8A%9B%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88"
+  },
+  {
+   "term": "最大220連相当の報酬",
+   "hours": 8,
+   "best_rank": 34,
+   "url": "https://x.com/search?q=%E6%9C%80%E5%A4%A7220%E9%80%A3%E7%9B%B8%E5%BD%93%E3%81%AE%E5%A0%B1%E9%85%AC"
+  },
+  {
+   "term": "#SASUKE2026",
+   "hours": 7,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%23SASUKE2026"
+  },
+  {
+   "term": "#お雑煮でバレる出身地",
+   "hours": 7,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=%23%E3%81%8A%E9%9B%91%E7%85%AE%E3%81%A7%E3%83%90%E3%83%AC%E3%82%8B%E5%87%BA%E8%BA%AB%E5%9C%B0"
+  },
+  {
+   "term": "ダーティハリー",
+   "hours": 7,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=%E3%83%80%E3%83%BC%E3%83%86%E3%82%A3%E3%83%8F%E3%83%AA%E3%83%BC"
+  },
+  {
+   "term": "横浜FC",
+   "hours": 7,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=%E6%A8%AA%E6%B5%9CFC"
+  },
+  {
+   "term": "グラン・トリノ",
+   "hours": 7,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%BB%E3%83%88%E3%83%AA%E3%83%8E"
+  }
+ ],
+ "hatena": [
+  {
+   "title": "「ゲームが下手」は普通にゲームが出来る人間からは想像できない次元でできないからマジでビビる話…指示厨が憤死するレベルのゲーム下手VTuberたちのプレイ動画が集まる",
+   "url": "https://togetter.com/li/2788491",
+   "users": 189
+  },
+  {
+   "title": "高市首相、防衛省報告遅れ批判　３等陸尉死亡巡り：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2026122301205&g=pol",
+   "users": 64
+  },
+  {
+   "title": "「物価高はもちろんつらいけれど、物の質が落ちていることが何よりもこたえる」値段は上がっているのに、品質は下がっていることがここ最近は顕著に増えた",
+   "url": "https://togetter.com/li/2788339",
+   "users": 197
+  },
+  {
+   "title": "セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 - NTT WEST Engineers' Blog",
+   "url": "https://engineers.ntt-west.co.jp/entry/2026/12/23/093000",
+   "users": 97
+  },
+  {
+   "title": "Playwright の E2E テストの整備を通して気づいた、ハーネスエンジニアリングの大切さ - OPTiM TECH BLOG",
+   "url": "https://tech-blog.optim.co.jp/entry/2026/12/23/100000",
+   "users": 98
+  },
+  {
+   "title": "神職なので断言します。今日から8日間は夜の神社に行ってはいけません。社務所に明かりがついていても窓や戸を叩いて声をかけてはいけません…→オカルトかと思いきや",
+   "url": "https://togetter.com/li/2788482",
+   "users": 79
+  },
+  {
+   "title": "「むちで50回以上たたいた」逮捕の元自衛官が供述　陸自3尉死亡：朝日新聞",
+   "url": "https://www.asahi.com/articles/ASVDR26CVVDROXIE03KM.html",
+   "users": 53
+  },
+  {
+   "title": "生成AI時代にウェブは本当に終わるのか？ 2026年末の現在地 | 天使やカイザーと呼ばれて",
+   "url": "https://www.eisbahn.jp/yoichiro/2026/12/web_and_generative_ai_in_2026.html",
+   "users": 65
+  },
+  {
+   "title": "会社の忘年会の幹事を担当して余った金額が4000円、幹事をやった自分へのご褒美として自己判断で4000円を頂いたら、横領したことにされてクビになりそう…会社がおかしい？",
+   "url": "https://togetter.com/li/2788540",
+   "users": 44
+  },
+  {
+   "title": "「主人公が女性のゲームで一般浸透したもの」が思い浮かばない、何がある？→FF13にトゥームレイダー、アトリエにぷよぷよ…たくさんあるよね？",
+   "url": "https://togetter.com/li/2787688",
+   "users": 28
+  },
+  {
+   "title": "人型ロボット400台が24時間ひたすら皿洗いする施設　米企業が公開--その目的とは",
+   "url": "https://japan.cnet.com/article/35256868/",
+   "users": 55
+  },
+  {
+   "title": "やめろ好きになってしまう第78話 海神作戦｜ヤンジャン＋集英社公式・ジャンプ系青年マンガ誌アプリ",
+   "url": "https://ynjn.jp/viewer/21346/333121",
+   "users": 101
+  },
+  {
+   "title": "「上官にとんでもない訓練だと伝えた」　阿部容疑者に誘われた現職自衛官が証言　「訓練と呼べるものではない」 | AERA DIGITAL（アエラデジタル）",
+   "url": "https://dot.asahi.com/articles/-/300934?page=1",
+   "users": 130
+  },
+  {
+   "title": "「私にもう少し早い報告あれば」　高市首相、「私的訓練」事件巡り | 毎日新聞",
+   "url": "https://mainichi.jp/articles/20261223/k00/00m/010/344000c",
+   "users": 86
+  },
+  {
+   "title": "国民民主党は議席の約7割が比例選出にもかかわらず、なぜ戦後最大の定数31削減に賛成するのか？（西田亮介） - エキスパート - Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/expert/articles/92a56f493ff011880d02120f53095ba9bc71ff87",
+   "users": 24
+  },
+  {
+   "title": "「史上最低の決勝戦」の声も…今年の「M-1」が前年超えの高視聴率だったのに酷評されている“仕方がない”理由（東洋経済オンライン） - Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/377d7f294dd1e3e71206b0eef457321dc1052c55",
+   "users": 63
+  },
+  {
+   "title": "今の時期の北海道だというのに夏タイヤの車から追突された話…乗っていたのは80代後半の高齢者で警察が来るまで一度も車から降りず謝罪もせず無保険でやりたい放題",
+   "url": "https://togetter.com/li/2788481",
+   "users": 55
+  },
+  {
+   "title": "ブラックフライデーセールで｢Google AI Pro｣に加入した一部ユーザーで突然解約される問題が発生中 | 気になる、記になる…",
+   "url": "https://taisy0.com/2026/12/24/232402.html",
+   "users": 32
+  },
+  {
+   "title": "トヨタ、「技術IR」で次世代THSを組み込んだ新型直列4気筒1.5リッターエンジン公開 次期カローラなど広く搭載か？",
+   "url": "https://car.watch.impress.co.jp/docs/news/2167250.html",
+   "users": 25
+  },
+  {
+   "title": "git worktree friendly なローカル開発環境を構築した話",
+   "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
+   "users": 23
+  },
+  {
+   "title": "第27話 ポー中と懲罰房 / ギャル神官はリザレがダルい - 秋★枝 | サンデーうぇぶり",
+   "url": "https://www.sunday-webry.com/episode/12207421984693050702",
+   "users": 30
+  },
+  {
+   "title": "二階堂地獄ゴルフ - 福本伸行 / 第１５９話「慈雨」 | コミックDAYS",
+   "url": "https://comic-days.com/episode/12207421984530328209",
+   "users": 24
+  },
+  {
+   "title": "小学生にINMU KINGが拡散したらしく、娘が「お前やりますねスギィ」とか歌っていたので「それは歌うべきでない」と軽く叱責、淫夢の歴史などから問題点を解説しておいた",
+   "url": "https://togetter.com/li/2788393",
+   "users": 96
+  },
+  {
+   "title": "18階建て木造ビル「日本橋&forest」、外も中も木質感にあふれていた",
+   "url": "https://www.watch.impress.co.jp/docs/news/2167367.html",
+   "users": 36
+  },
+  {
+   "title": "[第11話]七等星をみつけて - 本田三五 | 少年ジャンプ＋",
+   "url": "https://shonenjumpplus.com/episode/9253191258425838356",
+   "users": 17
+  },
+  {
+   "title": "中国の暴力的な餃子（油潑餃子）の作り方 - 黒色中国BLOG",
+   "url": "https://bci.hatenablog.com/entry/youpojiaozi",
+   "users": 12
+  },
+  {
+   "title": "トヨタ・日産提携交渉　車産業の危機、70年来のライバル近づける - 日本経済新聞",
+   "url": "https://www.nikkei.com/article/DGXZQOUC23AWD0T21C26A2000000/",
+   "users": 22
+  },
+  {
+   "title": "その処理 wasm で書く？ JS で書く？",
+   "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
+   "users": 19
+  },
+  {
+   "title": "「国民も人手不足」　衆院定数削減、唯一賛成の識者が見解表明 | 毎日新聞",
+   "url": "https://mainichi.jp/articles/20261223/k00/00m/010/217000c",
+   "users": 36
+  },
+  {
+   "title": "画面ロックもエージェントの sudo も、immurok で指紋認証にしてみた",
+   "url": "https://zenn.dev/dress_code/articles/2af5ca8a8f2618",
+   "users": 16
+  },
+  {
+   "title": "いじめられ、カッコ悪い（第一回）なぜいじめ被害は恥と屈辱のスティグマを呼び起こすのか？｜海燕（月刊エンタメ情報誌〈Something Orange〉個人編集）",
+   "url": "https://note.com/kaien/n/nf8b5747512d6",
+   "users": 12
+  },
+  {
+   "title": "暖かくてコスパのいいTAIONダウンおすすめ5選！ベストやジャケットなど5,000円台から - ソレドコ",
+   "url": "https://soredoko.jp/entry/2026/12/23/103000",
+   "users": 8
+  },
+  {
+   "title": "「同志社の教育」とは｜辺野古ボート転覆事故遺族メモ",
+   "url": "https://note.com/beloved_tomoka/n/n1a89fc40be5c",
+   "users": 196
+  },
+  {
+   "title": "フロントエンドテストを速くしたいならVitestの設定を見直そう",
+   "url": "https://zenn.dev/socialplus/articles/a06277d632f76d",
+   "users": 7
+  },
+  {
+   "title": "PR で動く CI の実行時間を約15分から約5分に短縮した取り組み - kickflow Tech Blog",
+   "url": "https://tech.kickflow.co.jp/entry/2026/12/23/110000",
+   "users": 7
+  },
+  {
+   "title": "自衛隊に重大事案が発生した場合の報告体制について",
+   "url": "https://anond.hatelabo.jp/20261224053021",
+   "users": 5
+  },
+  {
+   "title": "高市首相「もう少し早い報告があればよかった」　自衛隊員死亡めぐり：朝日新聞",
+   "url": "https://www.asahi.com/articles/ASVDR3T7DVDRUTFK01LM.html",
+   "users": 5
+  },
+  {
+   "title": "米連邦地裁、トランプ政権のソマリア難民強制送還計画を一時差し止め",
+   "url": "https://www.cnn.co.jp/usa/35256912.html",
+   "users": 7
+  },
+  {
+   "title": "ソースコードとログまで調べる問い合わせ調査エージェントを3ヶ月運用してみた - kickflow Tech Blog",
+   "url": "https://tech.kickflow.co.jp/entry/2026/12/24/100000",
+   "users": 7
+  },
+  {
+   "title": "インフラエンジニアのためのCloudflare入門 - ネットワールド らぼ",
+   "url": "https://blogs.networld.co.jp/entry/2026/12/22/162514",
+   "users": 194
+  }
+ ]
+}
