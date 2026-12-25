@@ -1,0 +1,521 @@
+{
+ "date": "2026-12-25",
+ "collected_at": "2026-12-25T10:09+09:00",
+ "errors": {},
+ "google": [
+  {
+   "term": "日産自動車 株価",
+   "traffic": "5000+",
+   "news_title": "日産が2社に出資を要請 トヨタは「検討せず」、ホンダは再協議へ",
+   "news_url": "https://www.nikkei.com/article/DGXZQOUC245Q30U6A221C2000000/",
+   "news_source": "日本経済新聞"
+  },
+  {
+   "term": "宝くじロト6当選番号",
+   "traffic": "5000+",
+   "news_title": "第2166回ロト6の当選番号速報 12月24日の抽選結果、キャリーオーバー額",
+   "news_url": "https://www.fukuishimbun.co.jp/articles/-/2780938",
+   "news_source": "福井新聞社"
+  },
+  {
+   "term": "競輪 中止 25 日",
+   "traffic": "2000+",
+   "news_title": "【競輪】25日も開催順延・打ち切りに JKAが発表 不正アクセスによる情報漏洩の可能性を調査中 | 競輪ニュース - netkeirin（ネットケイリン）",
+   "news_url": "https://keirin.netkeiba.com/news/news_detail.html?id=50857",
+   "news_source": "netkeirin"
+  },
+  {
+   "term": "中山 競馬 場 馬場 状態",
+   "traffic": "2000+",
+   "news_title": "【有馬記念】記者が芝コースを歩いた 馬場造園課「ここまで荒れていることは…」騎手の感触は（日刊スポーツ）",
+   "news_url": "https://news.yahoo.co.jp/articles/ae9d62d615077966d2ddcb8820ac766a3f498584",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "総務省",
+   "traffic": "2000+",
+   "news_title": "【独自】NTTドコモの顧客が再び大量流出、内部データで10～12月期の「MNP大幅マイナス」判明…値上げ・つながりにくい問題・通信障害・不正アクセスなど“負の連鎖”で打撃",
+   "news_url": "https://diamond.jp/articles/-/406789",
+   "news_source": "ダイヤモンド・オンライン"
+  },
+  {
+   "term": "日本経済新聞",
+   "traffic": "500+",
+   "news_title": "米国株、チャートにともる「W」の底入れサイン",
+   "news_url": "https://www.nikkei.com/article/DGXZQOGN24CJJ0U6A221C2000000/",
+   "news_source": "日本経済新聞"
+  },
+  {
+   "term": "ウルトラクイズ",
+   "traffic": "200+",
+   "news_title": "渋谷で「アメリカ横断ウルトラクイズ」体験イベント 早押しクイズなど（みんなの経済新聞ネットワーク）",
+   "news_url": "https://news.yahoo.co.jp/articles/578f40ad05004c6cd07da7b7dbe60cb9faa283a3",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "ファーストリテイリング",
+   "traffic": "200+",
+   "news_title": "「ユニクロ」のファストリ初任給40万円に 8年で約2倍",
+   "news_url": "https://news.yahoo.co.jp/pickup/6607522",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "ダウンタウン",
+   "traffic": "200+",
+   "news_title": "【重大発表】浜田雅功が松本人志について予言「勝手なこと言うてますけど」大阪に凱旋（テレビ朝日系（ANN））",
+   "news_url": "https://news.yahoo.co.jp/articles/9a6d08d49b183813fd3e5341fc9f07960f355bf8",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "強盗",
+   "traffic": "200+",
+   "news_title": "強盗関与か 偽造ナンバー疑い逮捕",
+   "news_url": "https://news.yahoo.co.jp/pickup/6607450",
+   "news_source": "Yahoo!ニュース"
+  }
+ ],
+ "x": [
+  {
+   "term": "サンタさん",
+   "hours": 27,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E3%82%B5%E3%83%B3%E3%82%BF%E3%81%95%E3%82%93"
+  },
+  {
+   "term": "メリクリー",
+   "hours": 25,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=%E3%83%A1%E3%83%AA%E3%82%AF%E3%83%AA%E3%83%BC"
+  },
+  {
+   "term": "めりーくりすます",
+   "hours": 24,
+   "best_rank": 14,
+   "url": "https://x.com/search?q=%E3%82%81%E3%82%8A%E3%83%BC%E3%81%8F%E3%82%8A%E3%81%99%E3%81%BE%E3%81%99"
+  },
+  {
+   "term": "クリぼっち",
+   "hours": 20,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=%E3%82%AF%E3%83%AA%E3%81%BC%E3%81%A3%E3%81%A1"
+  },
+  {
+   "term": "クリスマス",
+   "hours": 19,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9"
+  },
+  {
+   "term": "スーパームーン",
+   "hours": 19,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%A0%E3%83%BC%E3%83%B3"
+  },
+  {
+   "term": "トナカイ",
+   "hours": 17,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%E3%83%88%E3%83%8A%E3%82%AB%E3%82%A4"
+  },
+  {
+   "term": "サンタクロース",
+   "hours": 17,
+   "best_rank": 22,
+   "url": "https://x.com/search?q=%E3%82%B5%E3%83%B3%E3%82%BF%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%B9"
+  },
+  {
+   "term": "メリークルシミマス",
+   "hours": 15,
+   "best_rank": 28,
+   "url": "https://x.com/search?q=%E3%83%A1%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%AB%E3%82%B7%E3%83%9F%E3%83%9E%E3%82%B9"
+  },
+  {
+   "term": "サンタコス",
+   "hours": 14,
+   "best_rank": 18,
+   "url": "https://x.com/search?q=%E3%82%B5%E3%83%B3%E3%82%BF%E3%82%B3%E3%82%B9"
+  },
+  {
+   "term": "チキンとケーキ",
+   "hours": 14,
+   "best_rank": 19,
+   "url": "https://x.com/search?q=%E3%83%81%E3%82%AD%E3%83%B3%E3%81%A8%E3%82%B1%E3%83%BC%E3%82%AD"
+  },
+  {
+   "term": "カップル",
+   "hours": 13,
+   "best_rank": 15,
+   "url": "https://x.com/search?q=%E3%82%AB%E3%83%83%E3%83%97%E3%83%AB"
+  },
+  {
+   "term": "最高のプレゼント",
+   "hours": 13,
+   "best_rank": 22,
+   "url": "https://x.com/search?q=%E6%9C%80%E9%AB%98%E3%81%AE%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88"
+  },
+  {
+   "term": "仕事納め",
+   "hours": 12,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E4%BB%95%E4%BA%8B%E7%B4%8D%E3%82%81"
+  },
+  {
+   "term": "サスケくん",
+   "hours": 11,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=%E3%82%B5%E3%82%B9%E3%82%B1%E3%81%8F%E3%82%93"
+  },
+  {
+   "term": "まっすー",
+   "hours": 11,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E3%81%BE%E3%81%A3%E3%81%99%E3%83%BC"
+  },
+  {
+   "term": "ケンタッキー",
+   "hours": 11,
+   "best_rank": 12,
+   "url": "https://x.com/search?q=%E3%82%B1%E3%83%B3%E3%82%BF%E3%83%83%E3%82%AD%E3%83%BC"
+  },
+  {
+   "term": "サモーン",
+   "hours": 11,
+   "best_rank": 21,
+   "url": "https://x.com/search?q=%E3%82%B5%E3%83%A2%E3%83%BC%E3%83%B3"
+  },
+  {
+   "term": "#声優当てます",
+   "hours": 10,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%23%E5%A3%B0%E5%84%AA%E5%BD%93%E3%81%A6%E3%81%BE%E3%81%99"
+  },
+  {
+   "term": "Merry Christmas",
+   "hours": 10,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=Merry%20Christmas"
+  },
+  {
+   "term": "ナガノ先生",
+   "hours": 10,
+   "best_rank": 20,
+   "url": "https://x.com/search?q=%E3%83%8A%E3%82%AC%E3%83%8E%E5%85%88%E7%94%9F"
+  },
+  {
+   "term": "明石家サンタ",
+   "hours": 9,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E6%98%8E%E7%9F%B3%E5%AE%B6%E3%82%B5%E3%83%B3%E3%82%BF"
+  },
+  {
+   "term": "#ぐるナイ",
+   "hours": 9,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%23%E3%81%90%E3%82%8B%E3%83%8A%E3%82%A4"
+  },
+  {
+   "term": "Christmas",
+   "hours": 9,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=Christmas"
+  },
+  {
+   "term": "連打回数",
+   "hours": 9,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=%E9%80%A3%E6%89%93%E5%9B%9E%E6%95%B0"
+  },
+  {
+   "term": "シャンメリー",
+   "hours": 9,
+   "best_rank": 16,
+   "url": "https://x.com/search?q=%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%A1%E3%83%AA%E3%83%BC"
+  },
+  {
+   "term": "全国の独身者",
+   "hours": 9,
+   "best_rank": 26,
+   "url": "https://x.com/search?q=%E5%85%A8%E5%9B%BD%E3%81%AE%E7%8B%AC%E8%BA%AB%E8%80%85"
+  },
+  {
+   "term": "森本さん",
+   "hours": 8,
+   "best_rank": 7,
+   "url": "https://x.com/search?q=%E6%A3%AE%E6%9C%AC%E3%81%95%E3%82%93"
+  },
+  {
+   "term": "Clara",
+   "hours": 7,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=Clara"
+  },
+  {
+   "term": "Lila",
+   "hours": 7,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=Lila"
+  },
+  {
+   "term": "#ミュージックソン",
+   "hours": 7,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%23%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF%E3%82%BD%E3%83%B3"
+  },
+  {
+   "term": "バニーガール焼肉",
+   "hours": 7,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=%E3%83%90%E3%83%8B%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%AB%E7%84%BC%E8%82%89"
+  },
+  {
+   "term": "#崩壊スターレイル",
+   "hours": 7,
+   "best_rank": 9,
+   "url": "https://x.com/search?q=%23%E5%B4%A9%E5%A3%8A%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%AC%E3%82%A4%E3%83%AB"
+  },
+  {
+   "term": "サンタ業務完了",
+   "hours": 7,
+   "best_rank": 9,
+   "url": "https://x.com/search?q=%E3%82%B5%E3%83%B3%E3%82%BF%E6%A5%AD%E5%8B%99%E5%AE%8C%E4%BA%86"
+  },
+  {
+   "term": "ローストチキン",
+   "hours": 7,
+   "best_rank": 13,
+   "url": "https://x.com/search?q=%E3%83%AD%E3%83%BC%E3%82%B9%E3%83%88%E3%83%81%E3%82%AD%E3%83%B3"
+  },
+  {
+   "term": "ローストビーフ",
+   "hours": 7,
+   "best_rank": 14,
+   "url": "https://x.com/search?q=%E3%83%AD%E3%83%BC%E3%82%B9%E3%83%88%E3%83%93%E3%83%BC%E3%83%95"
+  },
+  {
+   "term": "超特急15周年",
+   "hours": 7,
+   "best_rank": 24,
+   "url": "https://x.com/search?q=%E8%B6%85%E7%89%B9%E6%80%A515%E5%91%A8%E5%B9%B4"
+  },
+  {
+   "term": "特者生存ワンダラダー",
+   "hours": 7,
+   "best_rank": 24,
+   "url": "https://x.com/search?q=%E7%89%B9%E8%80%85%E7%94%9F%E5%AD%98%E3%83%AF%E3%83%B3%E3%83%80%E3%83%A9%E3%83%80%E3%83%BC"
+  },
+  {
+   "term": "私の理想",
+   "hours": 7,
+   "best_rank": 31,
+   "url": "https://x.com/search?q=%E7%A7%81%E3%81%AE%E7%90%86%E6%83%B3"
+  },
+  {
+   "term": "#メリクリauPAY",
+   "hours": 6,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=%23%E3%83%A1%E3%83%AA%E3%82%AF%E3%83%AAauPAY"
+  }
+ ],
+ "hatena": [
+  {
+   "title": "いつも思うんだけど、日本と大して変わらん経済力で、我々より高い給料と休みの多い生活で、欧州なんで経済回ってるんやろなあ→「税金を庶民よりも金持ちから多く取り、それを大企業に回すよりも国民に還元してるからでしょう」",
+   "url": "https://posfie.com/@mumimushunyu/p/Mc37JhQ",
+   "users": 215
+  },
+  {
+   "title": "2026年末、AI コーディング環境の現在地",
+   "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+   "users": 220
+  },
+  {
+   "title": "1日7時間の質疑は「人間の集中力の限界を超える」　自民が首相の国会出席を減らす「改革」提言：東京新聞デジタル",
+   "url": "https://www.tokyo-np.co.jp/article/537271",
+   "users": 315
+  },
+  {
+   "title": "コンサートホールで一番良い席はどこ？｜朝日新聞社 メディア研究開発センター",
+   "url": "https://note.com/asahi_ictrad/n/n33d645bc4d5e",
+   "users": 50
+  },
+  {
+   "title": "でもさ、小泉進次郎だけじゃなく東大出クラスの優秀な官僚たちが全員重大..",
+   "url": "https://anond.hatelabo.jp/20261223063842",
+   "users": 72
+  },
+  {
+   "title": "M-1が終わった｜ヤーレンズ 出井隼之介",
+   "url": "https://note.com/yarlens_dei/n/nf6bf5eb9738e",
+   "users": 139
+  },
+  {
+   "title": "『超かぐや姫！』×ヤマハのDTM講座動画が公開 “いろP”がはじめての音楽制作を指導",
+   "url": "https://kai-you.net/article/97538",
+   "users": 50
+  },
+  {
+   "title": "Claude Code のハーネスは、作り込んでも固執しない：自作から公式の Projects に寄せた話 - ホワイトヘルスケア - テックブログ",
+   "url": "https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802",
+   "users": 92
+  },
+  {
+   "title": "FLY - HeitorAmatsu / 【海外漫画賞読み切り】FLY | コミックDAYS",
+   "url": "https://comic-days.com/episode/12207421984543403979",
+   "users": 48
+  },
+  {
+   "title": "国会超速報｜国会の審議を最速で文字起こし",
+   "url": "https://chosokuho.team-mir.ai/222/",
+   "users": 34
+  },
+  {
+   "title": "3Dモデリングの用語と手法",
+   "url": "https://kotokata.makery.co.jp/modeling",
+   "users": 118
+  },
+  {
+   "title": "「そこは透けないようになってるんだ…」女性用下着メーカーのワコールが販売しているレース仕様の男性用下着、履いていると仕事で嫌味を言われても気にならなくなる",
+   "url": "https://togetter.com/li/2788999",
+   "users": 69
+  },
+  {
+   "title": "第6話 赤い糸 / Honey Creep - 柳本光晴 | サンデーうぇぶり",
+   "url": "https://www.sunday-webry.com/episode/12207421984693195551",
+   "users": 34
+  },
+  {
+   "title": "【速報】特別監察、防衛相が積極的に情報得ずと指摘",
+   "url": "https://www.47news.jp/15430054.html",
+   "users": 52
+  },
+  {
+   "title": "Claude Code の定期実行にタスク管理から実行まで任せて、人は判断だけする",
+   "url": "https://zenn.dev/mixi/articles/claude-scheduled-task-board",
+   "users": 99
+  },
+  {
+   "title": "ダダリオのギターストラップ購入でストラップロックが貰える！安いストラップ買って得しちゃえ！ | ギターいじリストのおうち",
+   "url": "https://guitar-ijiri.com/blog/matome/soundhouse-campaign-daddario_free_strap_lock/",
+   "users": 16
+  },
+  {
+   "title": "「12月に入って急に売れなくなった」「クリスマス商戦が酷い」小売・飲食・物流・宿泊など現場から悲鳴が続出する一方で「繁盛している店もある」と消費の二極化の声も",
+   "url": "https://togetter.com/li/2788864",
+   "users": 240
+  },
+  {
+   "title": "お知らせ 【重要】BEKKOAME/INTERNET サービス提供終了のお知らせ",
+   "url": "https://www.bekkoame.jp/support/oshirase_20261223.html",
+   "users": 144
+  },
+  {
+   "title": "アニメ「CLANNAD」再放送決定SPOT",
+   "url": "https://www.youtube.com/watch?v=QCH4sQwotsA",
+   "users": 23
+  },
+  {
+   "title": "AIによってやる気をなくしてしまったエンジニアの生き残り戦略",
+   "url": "https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
+   "users": 217
+  },
+  {
+   "title": "建設労働者「退職金」の違法転売が横行　国が対応検討（毎日新聞） - Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/c32ca8e515e5fae2ef7420365eb442798e7e23ce",
+   "users": 32
+  },
+  {
+   "title": "AI エージェントにも使われる前提で運用 CLI を設計する - カミナシ エンジニアブログ",
+   "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents",
+   "users": 26
+  },
+  {
+   "title": "陸尉死亡の私的訓練を「イベント」と報告、「異常性・犯罪性を矮小化」…特別監察・初期報告案の概要判明",
+   "url": "https://www.yomiuri.co.jp/politics/20261225-GYT1T00023/",
+   "users": 32
+  },
+  {
+   "title": "ヤニねこ - 434mg | ヤンマガWeb",
+   "url": "https://yanmaga.jp/viewer/comics/%E3%83%A4%E3%83%8B%E3%81%AD%E3%81%93/9900af976c773085227011dabb5fdf03?cid=06A0000000001065618Y",
+   "users": 12
+  },
+  {
+   "title": "【独自】「Qilin」大物ハッカー逮捕の舞台裏…大阪で“恋人と旅行中”に拘束　“逆ハッキング”で居場所特定…日本とドイツの捜査連携が実を結ぶまで【news23】 | TBS NEWS DIG",
+   "url": "https://newsdig.tbs.co.jp/articles/-/3182031",
+   "users": 78
+  },
+  {
+   "title": "AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由",
+   "url": "https://zenn.dev/aircloset/articles/4456f7ea0a979e",
+   "users": 21
+  },
+  {
+   "title": "北朝鮮からロシアへの武器供給がほぼ停止状態 : ユーラシアリサーチ　服部倫卓ブログ",
+   "url": "https://www.hattorimichitaka.net/archives/60182113.html",
+   "users": 41
+  },
+  {
+   "title": "封印されし暗黒竜｜佐々木マサヒト｜6B",
+   "url": "https://6b-manga.com/read/01M9W58A3AJJHE60W9058G5HEE",
+   "users": 61
+  },
+  {
+   "title": "共働き増加による「主婦年金」廃止論は「気持ちいいくらいの間違い」　権丈教授が語る「年金改革論」",
+   "url": "https://www.zeiri4.com/c_1076/n_1375/",
+   "users": 17
+  },
+  {
+   "title": "「トナカイかと思った」　聖夜のコーヒー店に「珍客」シカが侵入（毎日新聞） - Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/7e9d5953c71b833910d1882fba38fb5f7b060c35",
+   "users": 37
+  },
+  {
+   "title": "共同通信が34歳記者を懲戒解雇 神戸市職員に対する暴力行為 総務局長「到底許されず」",
+   "url": "https://news.tv-asahi.co.jp/news_society/articles/000557546.html",
+   "users": 20
+  },
+  {
+   "title": "「トナカイかと思った」　聖夜のコーヒー店に「珍客」シカが侵入 | 毎日新聞",
+   "url": "https://mainichi.jp/articles/20261224/k00/00m/310/431000c",
+   "users": 33
+  },
+  {
+   "title": "ベテランDJが放送中に番組と契約終了を暴露して話題になっていた福岡のラジオ局CROSS FMが、公取委からフリーランス法違反で勧告される……当事者のDJは意味深なポスト",
+   "url": "https://togetter.com/li/2788907",
+   "users": 56
+  },
+  {
+   "title": "あなたの秘密鍵の素数、本当に素数ですか？ 〜リーマン予想でRSA鍵を検査してみた〜 - エムスリーテックブログ",
+   "url": "https://www.m3tech.blog/entry/2026/12/24/183921",
+   "users": 14
+  },
+  {
+   "title": "サンタ支持率３％　一夜で歴史的急落　本紙世論調査",
+   "url": "https://kyoko-np.net/2026122501.html",
+   "users": 5
+  },
+  {
+   "title": "「人類を終わらせる。」AIから宣告文が届く日　27年、共存への仮想実験 - 日本経済新聞",
+   "url": "https://www.nikkei.com/telling/DGXZTS00023000R11C26A2000000/",
+   "users": 27
+  },
+  {
+   "title": "実装して体感する『AIが買い物をする未来』 / 開発者向けブログ・イベント | GMO Developers",
+   "url": "https://developers.gmo.jp/technology/89555/",
+   "users": 11
+  },
+  {
+   "title": "Leanで「自分がQuineであること」を証明するQuineを書く - エムスリーテックブログ",
+   "url": "https://www.m3tech.blog/entry/lean-quine",
+   "users": 9
+  },
+  {
+   "title": "福岡市が職員104人分「しんぶん赤旗」解約申し出書を提出 | NHKニュース",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96920",
+   "users": 130
+  },
+  {
+   "title": "木根さんの１人でキネマ・59本目　続編映画製作ゲーム(改) | ヤングアニマルWeb",
+   "url": "https://younganimal.com/episodes/42a27fb765aca",
+   "users": 5
+  }
+ ]
+}
