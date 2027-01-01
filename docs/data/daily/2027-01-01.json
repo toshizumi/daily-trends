@@ -1,0 +1,521 @@
+{
+ "date": "2027-01-01",
+ "collected_at": "2027-01-01T10:49+09:00",
+ "errors": {},
+ "google": [
+  {
+   "term": "天気、風",
+   "traffic": "20000+",
+   "news_title": "【気象予報士解説】日本海側を中心に大雪 猛吹雪に警戒を",
+   "news_url": "https://news.web.nhk/newsweb/na/nd-20270101de99852",
+   "news_source": "NHKニュース"
+  },
+  {
+   "term": "ebidan 新聞",
+   "traffic": "20000+",
+   "news_title": "『紅白歌合戦』大晦日の祭りを熱くしたEBiDAN、ゆず、吉田拓郎 例年になく緊張感が張り詰めた？（武井保之） - エキスパート",
+   "news_url": "https://news.yahoo.co.jp/expert/articles/218b3364b6a6da0d8d8dd4f787d563a95b382cf4",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "竹崎由佳",
+   "traffic": "2000+",
+   "news_title": "",
+   "news_url": "",
+   "news_source": ""
+  },
+  {
+   "term": "倉科 カナ",
+   "traffic": "2000+",
+   "news_title": "倉科カナ、元旦に「ご報告」今後について発表 エージェント契約に移行「個人の事務所として」（オリコン）",
+   "news_url": "https://news.yahoo.co.jp/articles/5f1626b6376d50c54b2b427b7d56a377e0a22cec",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "ビットコイン",
+   "traffic": "1000+",
+   "news_title": "ビットコイン、あらゆる「試験」に落第",
+   "news_url": "https://jp.wsj.com/articles/bitcoin-has-flunked-every-test-27dd9c17",
+   "news_source": "WSJ"
+  },
+  {
+   "term": "しまむら ポケモン 福袋",
+   "traffic": "500+",
+   "news_title": "2027年「しまむら福袋」！2200円でジップパーカとパンツの上下に、キャミソールやシュシュまで5点がそろう！黒とグレーの2タイプ（LIMO）",
+   "news_url": "https://news.yahoo.co.jp/articles/cef13fb4c5eac593c865096ffe163f7e73f607fd",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "花園",
+   "traffic": "500+",
+   "news_title": "3回戦 桐蔭学園(神奈川) vs. 常翔学園(大阪第１) - 全国高校ラグビー大会 - ライブ配信",
+   "news_url": "https://sports.yahoo.co.jp/livestream/mbs/hsrugby/26hsrugby302",
+   "news_source": "スポーツナビ"
+  },
+  {
+   "term": "郵便 値上げ",
+   "traffic": "200+",
+   "news_title": "【独自】郵便料金１０月にも値上げ、はがき１２０円・封書１４０円…コスト上昇受け（読売新聞オンライン）",
+   "news_url": "https://news.yahoo.co.jp/articles/a26b4779894468972d27babd924ce26227767b65",
+   "news_source": "Yahoo!ニュース"
+  },
+  {
+   "term": "ゼロックス",
+   "traffic": "100+",
+   "news_title": "株価2倍超のゼロックス、約658億円で買収したIT事業は「次のサンディスク」になり得るか",
+   "news_url": "https://forbesjapan.com/articles/detail/110246",
+   "news_source": "Forbes JAPAN"
+  },
+  {
+   "term": "箱根駅伝 コース",
+   "traffic": "100+",
+   "news_title": "クマ出没まで想定…箱根駅伝を守る神奈川県警の覚悟「絶対に失敗は許されない」 2日間延べ2600人を投入（THE ANSWER）",
+   "news_url": "https://news.yahoo.co.jp/articles/cf0f53bafd09071d0bcb6bf3ae06786c0b64fe23",
+   "news_source": "Yahoo!ニュース"
+  }
+ ],
+ "x": [
+  {
+   "term": "新年の挨拶",
+   "hours": 19,
+   "best_rank": 17,
+   "url": "https://x.com/search?q=%E6%96%B0%E5%B9%B4%E3%81%AE%E6%8C%A8%E6%8B%B6"
+  },
+  {
+   "term": "初日の出",
+   "hours": 17,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E5%88%9D%E6%97%A5%E3%81%AE%E5%87%BA"
+  },
+  {
+   "term": "年越しそば",
+   "hours": 17,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E5%B9%B4%E8%B6%8A%E3%81%97%E3%81%9D%E3%81%B0"
+  },
+  {
+   "term": "除夜の鐘",
+   "hours": 17,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=%E9%99%A4%E5%A4%9C%E3%81%AE%E9%90%98"
+  },
+  {
+   "term": "カウコン",
+   "hours": 15,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E3%82%AB%E3%82%A6%E3%82%B3%E3%83%B3"
+  },
+  {
+   "term": "Happy New Year",
+   "hours": 14,
+   "best_rank": 2,
+   "url": "https://x.com/search?q=Happy%20New%20Year"
+  },
+  {
+   "term": "カウントダウン",
+   "hours": 14,
+   "best_rank": 20,
+   "url": "https://x.com/search?q=%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%83%80%E3%82%A6%E3%83%B3"
+  },
+  {
+   "term": "新年早々",
+   "hours": 13,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%E6%96%B0%E5%B9%B4%E6%97%A9%E3%80%85"
+  },
+  {
+   "term": "描き納め",
+   "hours": 13,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E6%8F%8F%E3%81%8D%E7%B4%8D%E3%82%81"
+  },
+  {
+   "term": "橙子さん",
+   "hours": 13,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=%E6%A9%99%E5%AD%90%E3%81%95%E3%82%93"
+  },
+  {
+   "term": "モーリス",
+   "hours": 13,
+   "best_rank": 8,
+   "url": "https://x.com/search?q=%E3%83%A2%E3%83%BC%E3%83%AA%E3%82%B9"
+  },
+  {
+   "term": "新年一発目",
+   "hours": 13,
+   "best_rank": 9,
+   "url": "https://x.com/search?q=%E6%96%B0%E5%B9%B4%E4%B8%80%E7%99%BA%E7%9B%AE"
+  },
+  {
+   "term": "年越し蕎麦",
+   "hours": 12,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E5%B9%B4%E8%B6%8A%E3%81%97%E8%95%8E%E9%BA%A6"
+  },
+  {
+   "term": "ごさいます",
+   "hours": 12,
+   "best_rank": 23,
+   "url": "https://x.com/search?q=%E3%81%94%E3%81%95%E3%81%84%E3%81%BE%E3%81%99"
+  },
+  {
+   "term": "ハッピーニューイヤー",
+   "hours": 11,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%A4%E3%83%A4%E3%83%BC"
+  },
+  {
+   "term": "ᎩᎬᎯR",
+   "hours": 11,
+   "best_rank": 23,
+   "url": "https://x.com/search?q=%E1%8E%A9%E1%8E%AC%E1%8E%AFR"
+  },
+  {
+   "term": "HᎯᏢᏢᎩ✮ŊᎬᎳ",
+   "hours": 11,
+   "best_rank": 29,
+   "url": "https://x.com/search?q=H%E1%8E%AF%E1%8F%A2%E1%8F%A2%E1%8E%A9%E2%9C%AE%C5%8A%E1%8E%AC%E1%8E%B3"
+  },
+  {
+   "term": "謹賀新年",
+   "hours": 10,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E8%AC%B9%E8%B3%80%E6%96%B0%E5%B9%B4"
+  },
+  {
+   "term": "新年の運試し",
+   "hours": 10,
+   "best_rank": 6,
+   "url": "https://x.com/search?q=%E6%96%B0%E5%B9%B4%E3%81%AE%E9%81%8B%E8%A9%A6%E3%81%97"
+  },
+  {
+   "term": "あけおメェ",
+   "hours": 10,
+   "best_rank": 14,
+   "url": "https://x.com/search?q=%E3%81%82%E3%81%91%E3%81%8A%E3%83%A1%E3%82%A7"
+  },
+  {
+   "term": "年明け早々",
+   "hours": 10,
+   "best_rank": 19,
+   "url": "https://x.com/search?q=%E5%B9%B4%E6%98%8E%E3%81%91%E6%97%A9%E3%80%85"
+  },
+  {
+   "term": "サカナクション",
+   "hours": 9,
+   "best_rank": 3,
+   "url": "https://x.com/search?q=%E3%82%B5%E3%82%AB%E3%83%8A%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3"
+  },
+  {
+   "term": "稲葉さん",
+   "hours": 9,
+   "best_rank": 4,
+   "url": "https://x.com/search?q=%E7%A8%B2%E8%91%89%E3%81%95%E3%82%93"
+  },
+  {
+   "term": "年くる年",
+   "hours": 9,
+   "best_rank": 7,
+   "url": "https://x.com/search?q=%E5%B9%B4%E3%81%8F%E3%82%8B%E5%B9%B4"
+  },
+  {
+   "term": "あと数時間",
+   "hours": 9,
+   "best_rank": 7,
+   "url": "https://x.com/search?q=%E3%81%82%E3%81%A8%E6%95%B0%E6%99%82%E9%96%93"
+  },
+  {
+   "term": "マイペース",
+   "hours": 9,
+   "best_rank": 15,
+   "url": "https://x.com/search?q=%E3%83%9E%E3%82%A4%E3%83%9A%E3%83%BC%E3%82%B9"
+  },
+  {
+   "term": "サーティーン",
+   "hours": 9,
+   "best_rank": 18,
+   "url": "https://x.com/search?q=%E3%82%B5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%83%B3"
+  },
+  {
+   "term": "ケンティー",
+   "hours": 9,
+   "best_rank": 20,
+   "url": "https://x.com/search?q=%E3%82%B1%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC"
+  },
+  {
+   "term": "年越しの瞬間",
+   "hours": 9,
+   "best_rank": 22,
+   "url": "https://x.com/search?q=%E5%B9%B4%E8%B6%8A%E3%81%97%E3%81%AE%E7%9E%AC%E9%96%93"
+  },
+  {
+   "term": "ホロドリ",
+   "hours": 9,
+   "best_rank": 23,
+   "url": "https://x.com/search?q=%E3%83%9B%E3%83%AD%E3%83%89%E3%83%AA"
+  },
+  {
+   "term": "#CDTVライブライブ",
+   "hours": 8,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%23CDTV%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%82%A4%E3%83%96"
+  },
+  {
+   "term": "#NHK紅白",
+   "hours": 8,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%23NHK%E7%B4%85%E7%99%BD"
+  },
+  {
+   "term": "東山さん",
+   "hours": 8,
+   "best_rank": 5,
+   "url": "https://x.com/search?q=%E6%9D%B1%E5%B1%B1%E3%81%95%E3%82%93"
+  },
+  {
+   "term": "CDTV",
+   "hours": 8,
+   "best_rank": 11,
+   "url": "https://x.com/search?q=CDTV"
+  },
+  {
+   "term": "イヤッッホォォオゥ",
+   "hours": 8,
+   "best_rank": 13,
+   "url": "https://x.com/search?q=%E3%82%A4%E3%83%A4%E3%83%83%E3%83%83%E3%83%9B%E3%82%A9%E3%82%A9%E3%82%AA%E3%82%A5"
+  },
+  {
+   "term": "仕事始め",
+   "hours": 8,
+   "best_rank": 14,
+   "url": "https://x.com/search?q=%E4%BB%95%E4%BA%8B%E5%A7%8B%E3%82%81"
+  },
+  {
+   "term": "アンダルシア",
+   "hours": 8,
+   "best_rank": 14,
+   "url": "https://x.com/search?q=%E3%82%A2%E3%83%B3%E3%83%80%E3%83%AB%E3%82%B7%E3%82%A2"
+  },
+  {
+   "term": "にゅーい",
+   "hours": 8,
+   "best_rank": 24,
+   "url": "https://x.com/search?q=%E3%81%AB%E3%82%85%E3%83%BC%E3%81%84"
+  },
+  {
+   "term": "KPレスゲーム",
+   "hours": 8,
+   "best_rank": 29,
+   "url": "https://x.com/search?q=KP%E3%83%AC%E3%82%B9%E3%82%B2%E3%83%BC%E3%83%A0"
+  },
+  {
+   "term": "#ネトフリでカウコン",
+   "hours": 7,
+   "best_rank": 1,
+   "url": "https://x.com/search?q=%23%E3%83%8D%E3%83%88%E3%83%95%E3%83%AA%E3%81%A7%E3%82%AB%E3%82%A6%E3%82%B3%E3%83%B3"
+  }
+ ],
+ "hatena": [
+  {
+   "title": "【独自】「私的訓練」逮捕の陸自ＯＢ、隊員ら５０人グループ化…７年前から活動・「駐屯地で訓練」証言も",
+   "url": "https://www.yomiuri.co.jp/national/incident/20261231-GYT1T00288/",
+   "users": 224
+  },
+  {
+   "title": "平均44歳の紅白に、44歳がいない",
+   "url": "https://kenbunroku.github.io/kohaku-age/",
+   "users": 57
+  },
+  {
+   "title": "【独自】郵便料金１０月にも値上げ、はがき１２０円・封書１４０円…コスト上昇受け",
+   "url": "https://www.yomiuri.co.jp/national/20261231-GYT1T00200/",
+   "users": 118
+  },
+  {
+   "title": "「東大に入って自分が凡人だと気づいた」という話を聞くたびに思うこと｜脳ジュース@東大卒の成れの果て",
+   "url": "https://note.com/brainjuice901/n/n31785dca30d0",
+   "users": 49
+  },
+  {
+   "title": "ロジカルシンキングを本気で鍛えるための読書マップ｜基礎から戦略・価値創造まで39冊｜Counsulbooks",
+   "url": "https://note.com/humble_gecko6246/n/n27da37f4f87f",
+   "users": 440
+  },
+  {
+   "title": "高市早苗があまりにも可哀想すぎる件｜菅野完",
+   "url": "https://note.com/noiehoie/n/n681f3799ff28",
+   "users": 46
+  },
+  {
+   "title": "GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう | やねうら王 公式サイトやねうら王 公式サイト",
+   "url": "https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/",
+   "users": 230
+  },
+  {
+   "title": "2027年からエンジニアは不要になるので、ビジネスサイドに移動する方法を解説する｜手羽先",
+   "url": "https://note.com/teba_eleven/n/n33d4e23ac125",
+   "users": 162
+  },
+  {
+   "title": "「手を動かすこと」自体に価値があった時代の終わり｜Keiichiro Ono",
+   "url": "https://note.com/viz2k/n/naa78d24ee1a5",
+   "users": 32
+  },
+  {
+   "title": "第77回NHK紅白の「ちいかわ」ステージがファンの求めるものどころか寄稿されたイラストが地獄の癖全開…想像を超えてくるのがナガノ節すぎる",
+   "url": "https://togetter.com/li/2793188",
+   "users": 68
+  },
+  {
+   "title": "2026年　うつ病で買ってよかったもの9選",
+   "url": "https://celeryin.serorin.com/2026/12/31/jitojito/",
+   "users": 61
+  },
+  {
+   "title": "鴨川に定着「病院ユニクロ」 着替え、退院時の服はお任せ 院外からも意外な需要",
+   "url": "https://www.chibanippo.co.jp//articles/1710025",
+   "users": 31
+  },
+  {
+   "title": "Claudeやめた - まいの雑記帳",
+   "url": "https://mq1.dev/entry/P3T88MOdMBMY",
+   "users": 50
+  },
+  {
+   "title": "もっとも効果的な、AI臭のする文章の脱臭スキル",
+   "url": "https://gist.github.com/sevenc-nanashi/91ae13582b261e5105a9b635f27af107",
+   "users": 59
+  },
+  {
+   "title": "「『人』は支え合う形」　習氏、演説で「人類運命共同体」強調 | 毎日新聞",
+   "url": "https://mainichi.jp/articles/20261231/k00/00m/030/136000c",
+   "users": 26
+  },
+  {
+   "title": "シェイクスピアは炒飯を作れたのか",
+   "url": "https://anond.hatelabo.jp/20261231114304",
+   "users": 25
+  },
+  {
+   "title": "紅白歌合戦のレベルが下がった？",
+   "url": "https://simonecosac.com/",
+   "users": 120
+  },
+  {
+   "title": "「明日から僕、何を食べたらいいの？」と言われ…息子を殺害した67歳被告が裁判で語った“生活苦” | FRIDAYデジタル",
+   "url": "https://friday.kodansha.co.jp/article/490950",
+   "users": 28
+  },
+  {
+   "title": "数年前スーパーの自動釣銭機でお札を取り忘れ、気づいた時にはすでになし…咄嗟に「警察！」と叫んだら、男が財布から5000円を取り出して「残ってましたよ～」→警察沙汰に",
+   "url": "https://togetter.com/li/2793159",
+   "users": 44
+  },
+  {
+   "title": "士業vs私立文系ホワイトカラー、先にギュられるのはどっちか｜納豆🔩/Z世代上京上昇エリサラの憂鬱",
+   "url": "https://note.com/natto1919/n/ne03b9eda0825",
+   "users": 59
+  },
+  {
+   "title": "GitHub - OWASP/cve-lite-cli: Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transitive visibility, --fix, SBOMs, and practical remediation",
+   "url": "https://github.com/OWASP/CVE-Lite-CLI",
+   "users": 34
+  },
+  {
+   "title": "性交渉での感染が都市圏で増加…ウイルス原因の血液がん「ATL」1年以内の再発が7割、新薬開発の現在地 | TBS NEWS DIG",
+   "url": "https://newsdig.tbs.co.jp/articles/-/3190098",
+   "users": 24
+  },
+  {
+   "title": "スバル「インプレッサ」、日本仕様の生産終了へ　2027年夏ごろに：朝日新聞",
+   "url": "https://www.asahi.com/articles/ASVDX2G8QVDXULFA00BM.html",
+   "users": 33
+  },
+  {
+   "title": "首相、総裁選で無投票再選狙う　対立候補が現れるかが焦点 | NEWSjp",
+   "url": "https://news.jp/i/1511292207848358640",
+   "users": 5
+  },
+  {
+   "title": "初詣は増田神社にお詣りしましょう",
+   "url": "https://anond.hatelabo.jp/20270101003054",
+   "users": 8
+  },
+  {
+   "title": "高市首相が強くくぎ刺し「党首討論入れたらあかん」、集中審議で幕を開ける新年政局の見立てと内実",
+   "url": "https://diamond.jp/articles/-/406963",
+   "users": 6
+  },
+  {
+   "title": "天皇皇后両陛下 ことしも被災地を訪問へ | NHKニュース",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261231de99736",
+   "users": 19
+  },
+  {
+   "title": "米NSAなど5機関、AIで弱体化した現行暗号を名指し公表。あと4年許容から直ちに非推奨など、耐量子暗号移行が3年～8年前倒し | テクノエッジ TechnoEdge",
+   "url": "https://www.techno-edge.net/article/2026/12/31/6200.html",
+   "users": 16
+  },
+  {
+   "title": "【独自】「指導役」を別の隊員傷害疑い立件検討　死亡した自衛官の死因特定急ぐ　松本市での「訓練」｜信濃毎日新聞デジタル　信州・長野県のニュースサイト",
+   "url": "https://www.shinmai.co.jp/news/article/gf01dcr3lglcp1et5ufevn2g",
+   "users": 7
+  },
+  {
+   "title": "わたしとピンク・レディーの20年史【あれからアイドルは、幸せになれましたか】｜ 少 年 ア ヤ （松橋裕一郎）",
+   "url": "https://note.com/princess_ayapi/n/nf84747a239c2",
+   "users": 5
+  },
+  {
+   "title": "ロシア軍の攻勢はなぜ行き詰まったのか、元陸将が読み解くプーチンの3つの誤算と戦争をやめられない理由 戦争を続けても国力が衰え、終わらせても経済と権力構造が揺らぐプーチン政権のジレンマ | JBpress (ジェイビープレス)",
+   "url": "https://jbpress.ismedia.jp/articles/-/98776",
+   "users": 14
+  },
+  {
+   "title": "紅白の裏では一方、テレ東の美川憲一は君の想像を超える…もうバケモノじゃねぇか「左上に体力ゲージがあるのかと思った」「エンタメしてんなぁｗ」",
+   "url": "https://togetter.com/li/2793150",
+   "users": 46
+  },
+  {
+   "title": "東京駅の改札口で前の人が自分の乗車券も取っていってしまう事案が発生…別々に切符が出てくるはずなのになぜ？と疑問だらけ→駅員さんの手書きの紙切れで乗車することに",
+   "url": "https://togetter.com/li/2793175",
+   "users": 38
+  },
+  {
+   "title": "セブンイレブンのアプリで1万円以上の高級おせちを注文、引き取りに行ったら手違いで他のお客様に引き渡された模様…仕方なく安いものを受け取り、差額は返金になった話",
+   "url": "https://togetter.com/li/2793145",
+   "users": 35
+  },
+  {
+   "title": "Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita",
+   "url": "https://qiita.com/_nambu_/items/eeb2adb746e14eff8271",
+   "users": 127
+  },
+  {
+   "title": "黒沢清監督「ひとつの映画史の終焉」　イーストウッドさんを悼む：朝日新聞",
+   "url": "https://www.asahi.com/articles/ASVDX25CMVDXKQIP00WM.html",
+   "users": 6
+  },
+  {
+   "title": "三菱UFJやみずほ、個人情報｢持たず｣に転換　8000万口座サイバー防御 - 日本経済新聞",
+   "url": "https://www.nikkei.com/article/DGXZQOUB152AV0V11C26A2000000/",
+   "users": 32
+  },
+  {
+   "title": "Apple Silicon M1～M6上でLinux/Windowsを動作させるオープンソースプラットフォーム「Aurora Silicon」",
+   "url": "https://gigazine.net/news/20261231-linux-on-apple-silicon-m1-m6/",
+   "users": 19
+  },
+  {
+   "title": "インプレッサ、販売終了へ　スバル、35年の歴史に幕 | NEWSjp",
+   "url": "https://news.jp/i/1511384098964308619",
+   "users": 11
+  },
+  {
+   "title": "自民党本部、愛知県知事選で新人の萱野稔人・津田塾大教授支持へ…県連は大村知事支援で事実上の分裂",
+   "url": "https://www.yomiuri.co.jp/election/20270101-GYT1T00001/",
+   "users": 4
+  }
+ ]
+}
