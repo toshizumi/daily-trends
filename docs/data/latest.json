@@ -1,529 +1,530 @@
 {
- "generated_at": "2027-01-01T10:49+09:00",
+ "generated_at": "2027-01-02T10:51+09:00",
  "today": {
-  "date": "2027-01-01",
-  "collected_at": "2027-01-01T10:49+09:00",
+  "date": "2027-01-02",
+  "collected_at": "2027-01-02T10:51+09:00",
   "errors": {},
   "google": [
    {
-    "term": "天気、風",
-    "traffic": "20000+",
-    "news_title": "【気象予報士解説】日本海側を中心に大雪 猛吹雪に警戒を",
-    "news_url": "https://news.web.nhk/newsweb/na/nd-20270101de99852",
-    "news_source": "NHKニュース"
-   },
-   {
-    "term": "ebidan 新聞",
-    "traffic": "20000+",
-    "news_title": "『紅白歌合戦』大晦日の祭りを熱くしたEBiDAN、ゆず、吉田拓郎 例年になく緊張感が張り詰めた？（武井保之） - エキスパート",
-    "news_url": "https://news.yahoo.co.jp/expert/articles/218b3364b6a6da0d8d8dd4f787d563a95b382cf4",
-    "news_source": "Yahoo!ニュース"
-   },
-   {
-    "term": "竹崎由佳",
+    "term": "天皇陛下",
     "traffic": "2000+",
-    "news_title": "",
-    "news_url": "",
-    "news_source": ""
+    "news_title": "皇居で新年祝賀の儀…天皇陛下「新しい年をともに祝うことを誠にうれしく思います」",
+    "news_url": "https://www.yomiuri.co.jp/koushitsu/20270101-GYT1T00169/",
+    "news_source": "読売新聞"
    },
    {
-    "term": "倉科 カナ",
-    "traffic": "2000+",
-    "news_title": "倉科カナ、元旦に「ご報告」今後について発表 エージェント契約に移行「個人の事務所として」（オリコン）",
-    "news_url": "https://news.yahoo.co.jp/articles/5f1626b6376d50c54b2b427b7d56a377e0a22cec",
-    "news_source": "Yahoo!ニュース"
-   },
-   {
-    "term": "ビットコイン",
+    "term": "台湾問題",
     "traffic": "1000+",
-    "news_title": "ビットコイン、あらゆる「試験」に落第",
-    "news_url": "https://jp.wsj.com/articles/bitcoin-has-flunked-every-test-27dd9c17",
-    "news_source": "WSJ"
-   },
-   {
-    "term": "しまむら ポケモン 福袋",
-    "traffic": "500+",
-    "news_title": "2027年「しまむら福袋」！2200円でジップパーカとパンツの上下に、キャミソールやシュシュまで5点がそろう！黒とグレーの2タイプ（LIMO）",
-    "news_url": "https://news.yahoo.co.jp/articles/cef13fb4c5eac593c865096ffe163f7e73f607fd",
+    "news_title": "「日本が台湾問題で前に出ることだけは…」高市首相に中国が過剰に怒る目的と、それに日本人が毎度うろたえてしまう「意外な原因」（文春オンライン）",
+    "news_url": "https://news.yahoo.co.jp/articles/63c5723c8407f5cf8a2cac6c09804933eb48a510",
     "news_source": "Yahoo!ニュース"
    },
    {
-    "term": "花園",
-    "traffic": "500+",
-    "news_title": "3回戦 桐蔭学園(神奈川) vs. 常翔学園(大阪第１) - 全国高校ラグビー大会 - ライブ配信",
-    "news_url": "https://sports.yahoo.co.jp/livestream/mbs/hsrugby/26hsrugby302",
-    "news_source": "スポーツナビ"
+    "term": "竹内涼真",
+    "traffic": "1000+",
+    "news_title": "【2027冬ドラ】杉咲花主演のヒット作続編ほか、ドラマライター太鼓判の「これだけはリアタイしてほしい」GP帯３作",
+    "news_url": "https://mi-mollet.com/articles/-/62546?page=3",
+    "news_source": "mi-mollet（ミモレ）"
    },
    {
-    "term": "郵便 値上げ",
+    "term": "本間颯",
+    "traffic": "1000+",
+    "news_title": "3区史上初の3年連続区間賞へ 中央大・本間颯は回復150%で臨む [箱根駅伝]",
+    "news_url": "https://www.asahi.com/articles/ASVDY33CSVDYUTQP019M.html",
+    "news_source": "朝日新聞"
+   },
+   {
+    "term": "アスリート",
+    "traffic": "500+",
+    "news_title": "阪神、結婚ラッシュの年末年始 才木が一般女性と結婚（ベースボールキング）",
+    "news_url": "https://news.yahoo.co.jp/articles/320abcefd6a38ea89399ab19cf961ec44fc2553c",
+    "news_source": "Yahoo!ニュース"
+   },
+   {
+    "term": "首都高 渋滞",
     "traffic": "200+",
-    "news_title": "【独自】郵便料金１０月にも値上げ、はがき１２０円・封書１４０円…コスト上昇受け（読売新聞オンライン）",
-    "news_url": "https://news.yahoo.co.jp/articles/a26b4779894468972d27babd924ce26227767b65",
+    "news_title": "【首都高速情報】首都高速が2027年1月の渋滞予測カレンダーを発表。年明けの1月は、全般的に渋滞は少なそうだ",
+    "news_url": "https://topics.smt.docomo.ne.jp/article/motormagazine/trend/motormagazine-bfc45e8e013d54ded6cbf552cd29e0958f4c8633?page=3",
+    "news_source": "ｄメニューニュース"
+   },
+   {
+    "term": "ラヴィット!",
+    "traffic": "200+",
+    "news_title": "ラヴィット！＞1～3月のシーズンレギュラー発表（MANTANWEB）",
+    "news_url": "https://news.yahoo.co.jp/articles/69bd046b7d45f495d46fe04d783c3b166ae47768",
     "news_source": "Yahoo!ニュース"
    },
    {
-    "term": "ゼロックス",
-    "traffic": "100+",
-    "news_title": "株価2倍超のゼロックス、約658億円で買収したIT事業は「次のサンディスク」になり得るか",
-    "news_url": "https://forbesjapan.com/articles/detail/110246",
-    "news_source": "Forbes JAPAN"
+    "term": "順天堂大学 駅伝",
+    "traffic": "200+",
+    "news_title": "今日と明日は#箱根駅伝🏃‍➡️#印西市には、順天堂大学のさくらキャンパスがあります。",
+    "news_url": "https://go2senkyo.com/seijika/199673/posts/1632860",
+    "news_source": "選挙ドットコム"
    },
    {
-    "term": "箱根駅伝 コース",
+    "term": "ロケッツ 対 マーベリックス",
+    "traffic": "200+",
+    "news_title": "ヒューストン・ロケッツ 対 ダラス・マーベリックス",
+    "news_url": "https://nba.docomo.ne.jp/games/38627",
+    "news_source": "NBA docomo"
+   },
+   {
+    "term": "ダテニム",
     "traffic": "100+",
-    "news_title": "クマ出没まで想定…箱根駅伝を守る神奈川県警の覚悟「絶対に失敗は許されない」 2日間延べ2600人を投入（THE ANSWER）",
-    "news_url": "https://news.yahoo.co.jp/articles/cf0f53bafd09071d0bcb6bf3ae06786c0b64fe23",
+    "news_title": "ビジュ公開》「辞めとけ」「ネタだよね？」と不安視も『ダテニム』宮舘涼太が韓国でバズった実績（週刊女性PRIME",
+    "news_url": "https://news.yahoo.co.jp/articles/fe7350e3af9922351b49535590e0c418ee54b236",
     "news_source": "Yahoo!ニュース"
    }
   ],
   "x": [
    {
-    "term": "新年の挨拶",
-    "hours": 19,
-    "best_rank": 17,
-    "url": "https://x.com/search?q=%E6%96%B0%E5%B9%B4%E3%81%AE%E6%8C%A8%E6%8B%B6"
+    "term": "日本1.2億人中",
+    "hours": 16,
+    "best_rank": 12,
+    "url": "https://x.com/search?q=%E6%97%A5%E6%9C%AC1.2%E5%84%84%E4%BA%BA%E4%B8%AD"
    },
    {
-    "term": "初日の出",
-    "hours": 17,
+    "term": "#箱根駅伝",
+    "hours": 14,
     "best_rank": 1,
-    "url": "https://x.com/search?q=%E5%88%9D%E6%97%A5%E3%81%AE%E5%87%BA"
+    "url": "https://x.com/search?q=%23%E7%AE%B1%E6%A0%B9%E9%A7%85%E4%BC%9D"
    },
    {
-    "term": "年越しそば",
-    "hours": 17,
-    "best_rank": 1,
-    "url": "https://x.com/search?q=%E5%B9%B4%E8%B6%8A%E3%81%97%E3%81%9D%E3%81%B0"
-   },
-   {
-    "term": "除夜の鐘",
-    "hours": 17,
-    "best_rank": 8,
-    "url": "https://x.com/search?q=%E9%99%A4%E5%A4%9C%E3%81%AE%E9%90%98"
-   },
-   {
-    "term": "カウコン",
-    "hours": 15,
-    "best_rank": 3,
-    "url": "https://x.com/search?q=%E3%82%AB%E3%82%A6%E3%82%B3%E3%83%B3"
-   },
-   {
-    "term": "Happy New Year",
+    "term": "新年の運だめし",
     "hours": 14,
     "best_rank": 2,
-    "url": "https://x.com/search?q=Happy%20New%20Year"
+    "url": "https://x.com/search?q=%E6%96%B0%E5%B9%B4%E3%81%AE%E9%81%8B%E3%81%A0%E3%82%81%E3%81%97"
    },
    {
-    "term": "カウントダウン",
+    "term": "開運のカギ",
     "hours": 14,
-    "best_rank": 20,
-    "url": "https://x.com/search?q=%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%83%80%E3%82%A6%E3%83%B3"
+    "best_rank": 2,
+    "url": "https://x.com/search?q=%E9%96%8B%E9%81%8B%E3%81%AE%E3%82%AB%E3%82%AE"
    },
    {
-    "term": "新年早々",
-    "hours": 13,
-    "best_rank": 1,
-    "url": "https://x.com/search?q=%E6%96%B0%E5%B9%B4%E6%97%A9%E3%80%85"
-   },
-   {
-    "term": "描き納め",
-    "hours": 13,
-    "best_rank": 5,
-    "url": "https://x.com/search?q=%E6%8F%8F%E3%81%8D%E7%B4%8D%E3%82%81"
-   },
-   {
-    "term": "橙子さん",
-    "hours": 13,
-    "best_rank": 8,
-    "url": "https://x.com/search?q=%E6%A9%99%E5%AD%90%E3%81%95%E3%82%93"
-   },
-   {
-    "term": "モーリス",
-    "hours": 13,
-    "best_rank": 8,
-    "url": "https://x.com/search?q=%E3%83%A2%E3%83%BC%E3%83%AA%E3%82%B9"
-   },
-   {
-    "term": "新年一発目",
-    "hours": 13,
-    "best_rank": 9,
-    "url": "https://x.com/search?q=%E6%96%B0%E5%B9%B4%E4%B8%80%E7%99%BA%E7%9B%AE"
-   },
-   {
-    "term": "年越し蕎麦",
-    "hours": 12,
+    "term": "DAIGO",
+    "hours": 14,
     "best_rank": 3,
-    "url": "https://x.com/search?q=%E5%B9%B4%E8%B6%8A%E3%81%97%E8%95%8E%E9%BA%A6"
+    "url": "https://x.com/search?q=DAIGO"
    },
    {
-    "term": "ごさいます",
-    "hours": 12,
-    "best_rank": 23,
-    "url": "https://x.com/search?q=%E3%81%94%E3%81%95%E3%81%84%E3%81%BE%E3%81%99"
+    "term": "フリーズ回転数",
+    "hours": 14,
+    "best_rank": 11,
+    "url": "https://x.com/search?q=%E3%83%95%E3%83%AA%E3%83%BC%E3%82%BA%E5%9B%9E%E8%BB%A2%E6%95%B0"
    },
    {
-    "term": "ハッピーニューイヤー",
-    "hours": 11,
-    "best_rank": 4,
-    "url": "https://x.com/search?q=%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%A4%E3%83%A4%E3%83%BC"
+    "term": "神戸くん",
+    "hours": 13,
+    "best_rank": 2,
+    "url": "https://x.com/search?q=%E7%A5%9E%E6%88%B8%E3%81%8F%E3%82%93"
    },
    {
-    "term": "ᎩᎬᎯR",
-    "hours": 11,
-    "best_rank": 23,
-    "url": "https://x.com/search?q=%E1%8E%A9%E1%8E%AC%E1%8E%AFR"
-   },
-   {
-    "term": "HᎯᏢᏢᎩ✮ŊᎬᎳ",
-    "hours": 11,
-    "best_rank": 29,
-    "url": "https://x.com/search?q=H%E1%8E%AF%E1%8F%A2%E1%8F%A2%E1%8E%A9%E2%9C%AE%C5%8A%E1%8E%AC%E1%8E%B3"
-   },
-   {
-    "term": "謹賀新年",
-    "hours": 10,
-    "best_rank": 3,
-    "url": "https://x.com/search?q=%E8%AC%B9%E8%B3%80%E6%96%B0%E5%B9%B4"
+    "term": "人ランキング",
+    "hours": 13,
+    "best_rank": 7,
+    "url": "https://x.com/search?q=%E4%BA%BA%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0"
    },
    {
     "term": "新年の運試し",
-    "hours": 10,
-    "best_rank": 6,
+    "hours": 13,
+    "best_rank": 7,
     "url": "https://x.com/search?q=%E6%96%B0%E5%B9%B4%E3%81%AE%E9%81%8B%E8%A9%A6%E3%81%97"
    },
    {
-    "term": "あけおメェ",
-    "hours": 10,
-    "best_rank": 14,
-    "url": "https://x.com/search?q=%E3%81%82%E3%81%91%E3%81%8A%E3%83%A1%E3%82%A7"
+    "term": "#なんのたね",
+    "hours": 12,
+    "best_rank": 1,
+    "url": "https://x.com/search?q=%23%E3%81%AA%E3%82%93%E3%81%AE%E3%81%9F%E3%81%AD"
    },
    {
-    "term": "年明け早々",
-    "hours": 10,
-    "best_rank": 19,
-    "url": "https://x.com/search?q=%E5%B9%B4%E6%98%8E%E3%81%91%E6%97%A9%E3%80%85"
+    "term": "右京さん",
+    "hours": 12,
+    "best_rank": 6,
+    "url": "https://x.com/search?q=%E5%8F%B3%E4%BA%AC%E3%81%95%E3%82%93"
    },
    {
-    "term": "サカナクション",
+    "term": "格付けチェック",
+    "hours": 11,
+    "best_rank": 1,
+    "url": "https://x.com/search?q=%E6%A0%BC%E4%BB%98%E3%81%91%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF"
+   },
+   {
+    "term": "新年早々",
+    "hours": 11,
+    "best_rank": 4,
+    "url": "https://x.com/search?q=%E6%96%B0%E5%B9%B4%E6%97%A9%E3%80%85"
+   },
+   {
+    "term": "GACKT",
+    "hours": 11,
+    "best_rank": 8,
+    "url": "https://x.com/search?q=GACKT"
+   },
+   {
+    "term": "大河内さん",
+    "hours": 11,
+    "best_rank": 8,
+    "url": "https://x.com/search?q=%E5%A4%A7%E6%B2%B3%E5%86%85%E3%81%95%E3%82%93"
+   },
+   {
+    "term": "#日向坂46_アーカイブ",
+    "hours": 10,
+    "best_rank": 1,
+    "url": "https://x.com/search?q=%23%E6%97%A5%E5%90%91%E5%9D%8246_%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96"
+   },
+   {
+    "term": "#星野リゾート旅みくじ",
+    "hours": 10,
+    "best_rank": 1,
+    "url": "https://x.com/search?q=%23%E6%98%9F%E9%87%8E%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%E6%97%85%E3%81%BF%E3%81%8F%E3%81%98"
+   },
+   {
+    "term": "正月早々",
+    "hours": 10,
+    "best_rank": 21,
+    "url": "https://x.com/search?q=%E6%AD%A3%E6%9C%88%E6%97%A9%E3%80%85"
+   },
+   {
+    "term": "初夢の日",
     "hours": 9,
     "best_rank": 3,
-    "url": "https://x.com/search?q=%E3%82%B5%E3%82%AB%E3%83%8A%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3"
+    "url": "https://x.com/search?q=%E5%88%9D%E5%A4%A2%E3%81%AE%E6%97%A5"
    },
    {
-    "term": "稲葉さん",
+    "term": "ユーキくん",
     "hours": 9,
-    "best_rank": 4,
-    "url": "https://x.com/search?q=%E7%A8%B2%E8%91%89%E3%81%95%E3%82%93"
+    "best_rank": 8,
+    "url": "https://x.com/search?q=%E3%83%A6%E3%83%BC%E3%82%AD%E3%81%8F%E3%82%93"
    },
    {
-    "term": "年くる年",
+    "term": "亀山くん",
     "hours": 9,
-    "best_rank": 7,
-    "url": "https://x.com/search?q=%E5%B9%B4%E3%81%8F%E3%82%8B%E5%B9%B4"
+    "best_rank": 12,
+    "url": "https://x.com/search?q=%E4%BA%80%E5%B1%B1%E3%81%8F%E3%82%93"
    },
    {
-    "term": "あと数時間",
+    "term": "第1807回",
     "hours": 9,
-    "best_rank": 7,
-    "url": "https://x.com/search?q=%E3%81%82%E3%81%A8%E6%95%B0%E6%99%82%E9%96%93"
+    "best_rank": 16,
+    "url": "https://x.com/search?q=%E7%AC%AC1807%E5%9B%9E"
    },
    {
-    "term": "マイペース",
+    "term": "年賀状の仕分けバイト",
     "hours": 9,
-    "best_rank": 15,
-    "url": "https://x.com/search?q=%E3%83%9E%E3%82%A4%E3%83%9A%E3%83%BC%E3%82%B9"
+    "best_rank": 31,
+    "url": "https://x.com/search?q=%E5%B9%B4%E8%B3%80%E7%8A%B6%E3%81%AE%E4%BB%95%E5%88%86%E3%81%91%E3%83%90%E3%82%A4%E3%83%88"
    },
    {
-    "term": "サーティーン",
-    "hours": 9,
-    "best_rank": 18,
-    "url": "https://x.com/search?q=%E3%82%B5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%83%B3"
-   },
-   {
-    "term": "ケンティー",
-    "hours": 9,
-    "best_rank": 20,
-    "url": "https://x.com/search?q=%E3%82%B1%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC"
-   },
-   {
-    "term": "年越しの瞬間",
-    "hours": 9,
-    "best_rank": 22,
-    "url": "https://x.com/search?q=%E5%B9%B4%E8%B6%8A%E3%81%97%E3%81%AE%E7%9E%AC%E9%96%93"
-   },
-   {
-    "term": "ホロドリ",
-    "hours": 9,
-    "best_rank": 23,
-    "url": "https://x.com/search?q=%E3%83%9B%E3%83%AD%E3%83%89%E3%83%AA"
-   },
-   {
-    "term": "#CDTVライブライブ",
+    "term": "#アメリカ横断ウルトラクイズ",
     "hours": 8,
-    "best_rank": 1,
-    "url": "https://x.com/search?q=%23CDTV%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%82%A4%E3%83%96"
+    "best_rank": 2,
+    "url": "https://x.com/search?q=%23%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E6%A8%AA%E6%96%AD%E3%82%A6%E3%83%AB%E3%83%88%E3%83%A9%E3%82%AF%E3%82%A4%E3%82%BA"
    },
    {
-    "term": "#NHK紅白",
+    "term": "モンスト界隈",
     "hours": 8,
-    "best_rank": 1,
-    "url": "https://x.com/search?q=%23NHK%E7%B4%85%E7%99%BD"
+    "best_rank": 6,
+    "url": "https://x.com/search?q=%E3%83%A2%E3%83%B3%E3%82%B9%E3%83%88%E7%95%8C%E9%9A%88"
    },
    {
-    "term": "東山さん",
+    "term": "謹賀新年",
     "hours": 8,
-    "best_rank": 5,
-    "url": "https://x.com/search?q=%E6%9D%B1%E5%B1%B1%E3%81%95%E3%82%93"
+    "best_rank": 12,
+    "url": "https://x.com/search?q=%E8%AC%B9%E8%B3%80%E6%96%B0%E5%B9%B4"
    },
    {
-    "term": "CDTV",
-    "hours": 8,
-    "best_rank": 11,
-    "url": "https://x.com/search?q=CDTV"
-   },
-   {
-    "term": "イヤッッホォォオゥ",
+    "term": "おつホロランキング",
     "hours": 8,
     "best_rank": 13,
-    "url": "https://x.com/search?q=%E3%82%A4%E3%83%A4%E3%83%83%E3%83%83%E3%83%9B%E3%82%A9%E3%82%A9%E3%82%AA%E3%82%A5"
+    "url": "https://x.com/search?q=%E3%81%8A%E3%81%A4%E3%83%9B%E3%83%AD%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0"
    },
    {
-    "term": "仕事始め",
+    "term": "TAKAHIRO先生",
     "hours": 8,
-    "best_rank": 14,
-    "url": "https://x.com/search?q=%E4%BB%95%E4%BA%8B%E5%A7%8B%E3%82%81"
+    "best_rank": 15,
+    "url": "https://x.com/search?q=TAKAHIRO%E5%85%88%E7%94%9F"
    },
    {
-    "term": "アンダルシア",
+    "term": "ホシノ誕生日",
     "hours": 8,
-    "best_rank": 14,
-    "url": "https://x.com/search?q=%E3%82%A2%E3%83%B3%E3%83%80%E3%83%AB%E3%82%B7%E3%82%A2"
-   },
-   {
-    "term": "にゅーい",
-    "hours": 8,
-    "best_rank": 24,
-    "url": "https://x.com/search?q=%E3%81%AB%E3%82%85%E3%83%BC%E3%81%84"
+    "best_rank": 20,
+    "url": "https://x.com/search?q=%E3%83%9B%E3%82%B7%E3%83%8E%E8%AA%95%E7%94%9F%E6%97%A5"
    },
    {
     "term": "KPレスゲーム",
     "hours": 8,
-    "best_rank": 29,
+    "best_rank": 20,
     "url": "https://x.com/search?q=KP%E3%83%AC%E3%82%B9%E3%82%B2%E3%83%BC%E3%83%A0"
    },
    {
-    "term": "#ネトフリでカウコン",
+    "term": "描き初め",
+    "hours": 8,
+    "best_rank": 23,
+    "url": "https://x.com/search?q=%E6%8F%8F%E3%81%8D%E5%88%9D%E3%82%81"
+   },
+   {
+    "term": "杉山勝彦",
+    "hours": 8,
+    "best_rank": 30,
+    "url": "https://x.com/search?q=%E6%9D%89%E5%B1%B1%E5%8B%9D%E5%BD%A6"
+   },
+   {
+    "term": "#相棒25",
     "hours": 7,
     "best_rank": 1,
-    "url": "https://x.com/search?q=%23%E3%83%8D%E3%83%88%E3%83%95%E3%83%AA%E3%81%A7%E3%82%AB%E3%82%A6%E3%82%B3%E3%83%B3"
+    "url": "https://x.com/search?q=%23%E7%9B%B8%E6%A3%9225"
+   },
+   {
+    "term": "吉兆全開",
+    "hours": 7,
+    "best_rank": 9,
+    "url": "https://x.com/search?q=%E5%90%89%E5%85%86%E5%85%A8%E9%96%8B"
+   },
+   {
+    "term": "すき焼き",
+    "hours": 7,
+    "best_rank": 12,
+    "url": "https://x.com/search?q=%E3%81%99%E3%81%8D%E7%84%BC%E3%81%8D"
+   },
+   {
+    "term": "オリジナル番組",
+    "hours": 7,
+    "best_rank": 13,
+    "url": "https://x.com/search?q=%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E7%95%AA%E7%B5%84"
+   },
+   {
+    "term": "T.O.P",
+    "hours": 7,
+    "best_rank": 13,
+    "url": "https://x.com/search?q=T.O.P"
+   },
+   {
+    "term": "星のや竹富島",
+    "hours": 7,
+    "best_rank": 14,
+    "url": "https://x.com/search?q=%E6%98%9F%E3%81%AE%E3%82%84%E7%AB%B9%E5%AF%8C%E5%B3%B6"
+   },
+   {
+    "term": "赤瓦の集落",
+    "hours": 7,
+    "best_rank": 15,
+    "url": "https://x.com/search?q=%E8%B5%A4%E7%93%A6%E3%81%AE%E9%9B%86%E8%90%BD"
+   },
+   {
+    "term": "ホットプール",
+    "hours": 7,
+    "best_rank": 16,
+    "url": "https://x.com/search?q=%E3%83%9B%E3%83%83%E3%83%88%E3%83%97%E3%83%BC%E3%83%AB"
    }
   ],
   "hatena": [
    {
-    "title": "【独自】「私的訓練」逮捕の陸自ＯＢ、隊員ら５０人グループ化…７年前から活動・「駐屯地で訓練」証言も",
-    "url": "https://www.yomiuri.co.jp/national/incident/20261231-GYT1T00288/",
-    "users": 224
+    "title": "【魚拓】「告白」｜オピニオン｜BioMedサーカス.com",
+    "url": "https://megalodon.jp/2026-1231-1735-30/https://biomedcircus.com:443/research_02_93.html",
+    "users": 130
    },
    {
-    "title": "平均44歳の紅白に、44歳がいない",
-    "url": "https://kenbunroku.github.io/kohaku-age/",
-    "users": 57
+    "title": "「アメリカとイスラエルがイランを攻撃」 複数の米メディア | NHKニュース",
+    "url": "https://news.web.nhk/newsweb/na/nd-20270102de00263",
+    "users": 70
    },
    {
-    "title": "【独自】郵便料金１０月にも値上げ、はがき１２０円・封書１４０円…コスト上昇受け",
-    "url": "https://www.yomiuri.co.jp/national/20261231-GYT1T00200/",
+    "title": "「私的訓練」死亡で陸自ＯＢ、凄惨な訓練動画など投稿しグループ内で共有…現役人脈を誇示し服従要求 : 読売新聞",
+    "url": "https://www.yomiuri.co.jp/national/20270101-GYT1T00014/",
+    "users": 112
+   },
+   {
+    "title": "既存の FastAPI に2行足すだけで MCP サーバーが作れるようになったので試してみた | DevelopersIO",
+    "url": "https://dev.classmethod.jp/articles/fastapi-official-mcp-server/",
+    "users": 45
+   },
+   {
+    "title": "32歳になるまでASDに気づかなかった",
+    "url": "https://anond.hatelabo.jp/20270101155953",
+    "users": 103
+   },
+   {
+    "title": "なぜ堺雅人は壊れてしまったのか――誰もスカしてはならぬ紅白2026｜紫藤春香(はるちん)",
+    "url": "https://note.com/chuck_abril17/n/nec2a98db147b",
+    "users": 29
+   },
+   {
+    "title": "ドカ食いダイスキ！ もちづきさん・第27話 | ヤングアニマルWeb",
+    "url": "https://younganimal.com/episodes/d12d278791d09",
+    "users": 125
+   },
+   {
+    "title": "たった一週間でAIだらけ50体の会社ができるまで｜shi3z",
+    "url": "https://note.com/shi3zblog/n/n62d2d5989d0c",
+    "users": 30
+   },
+   {
+    "title": "親戚の集まりで中学生の子が突然「この中で一番金額が高いお年玉くれた人にはキャッシュバックします！！」と言い出し、先の読めない展開になってきた→賛否分かれるやり方",
+    "url": "https://togetter.com/li/2793731",
     "users": 118
    },
    {
-    "title": "「東大に入って自分が凡人だと気づいた」という話を聞くたびに思うこと｜脳ジュース@東大卒の成れの果て",
-    "url": "https://note.com/brainjuice901/n/n31785dca30d0",
-    "users": 49
-   },
-   {
-    "title": "ロジカルシンキングを本気で鍛えるための読書マップ｜基礎から戦略・価値創造まで39冊｜Counsulbooks",
-    "url": "https://note.com/humble_gecko6246/n/n27da37f4f87f",
-    "users": 440
-   },
-   {
-    "title": "高市早苗があまりにも可哀想すぎる件｜菅野完",
-    "url": "https://note.com/noiehoie/n/n681f3799ff28",
-    "users": 46
-   },
-   {
-    "title": "GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう | やねうら王 公式サイトやねうら王 公式サイト",
-    "url": "https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/",
-    "users": 230
-   },
-   {
-    "title": "2027年からエンジニアは不要になるので、ビジネスサイドに移動する方法を解説する｜手羽先",
-    "url": "https://note.com/teba_eleven/n/n33d4e23ac125",
-    "users": 162
-   },
-   {
-    "title": "「手を動かすこと」自体に価値があった時代の終わり｜Keiichiro Ono",
-    "url": "https://note.com/viz2k/n/naa78d24ee1a5",
-    "users": 32
-   },
-   {
-    "title": "第77回NHK紅白の「ちいかわ」ステージがファンの求めるものどころか寄稿されたイラストが地獄の癖全開…想像を超えてくるのがナガノ節すぎる",
-    "url": "https://togetter.com/li/2793188",
-    "users": 68
-   },
-   {
-    "title": "2026年　うつ病で買ってよかったもの9選",
-    "url": "https://celeryin.serorin.com/2026/12/31/jitojito/",
-    "users": 61
-   },
-   {
-    "title": "鴨川に定着「病院ユニクロ」 着替え、退院時の服はお任せ 院外からも意外な需要",
-    "url": "https://www.chibanippo.co.jp//articles/1710025",
+    "title": "【2027年・未年】東京で食べる羊肉料理おすすめ15選！味坊系から羊の丸焼き、ウイグル料理、羊スープまで - 東京で中華を食らう",
+    "url": "https://chuka.tokyo/yangrou_haochi",
     "users": 31
    },
    {
-    "title": "Claudeやめた - まいの雑記帳",
-    "url": "https://mq1.dev/entry/P3T88MOdMBMY",
-    "users": 50
+    "title": "「知り合い」がなかなかゲームをクリアしないので、先に攻略して“クソ煽ってやった”話。いやならコントローラーを置けばいい【Cairn登山記】",
+    "url": "https://news.denfaminicogamer.jp/kikakuthetower/270101c",
+    "users": 30
    },
    {
-    "title": "もっとも効果的な、AI臭のする文章の脱臭スキル",
-    "url": "https://gist.github.com/sevenc-nanashi/91ae13582b261e5105a9b635f27af107",
-    "users": 59
-   },
-   {
-    "title": "「『人』は支え合う形」　習氏、演説で「人類運命共同体」強調 | 毎日新聞",
-    "url": "https://mainichi.jp/articles/20261231/k00/00m/030/136000c",
-    "users": 26
-   },
-   {
-    "title": "シェイクスピアは炒飯を作れたのか",
-    "url": "https://anond.hatelabo.jp/20261231114304",
+    "title": "ヤマハ公式オリジナルTシャツ絶賛発売中｜ファン待望の楽器10種×8シリーズ×カラバリ多数登場！ | ギターいじリストのおうち",
+    "url": "https://guitar-ijiri.com/blog/review/apparel/yamaha-original-tshirt/",
     "users": 25
    },
    {
-    "title": "紅白歌合戦のレベルが下がった？",
-    "url": "https://simonecosac.com/",
-    "users": 120
+    "title": "2027年からエンジニアは不要になるって本当ですか？ - 芳賀 雅樹 のページ",
+    "url": "https://silasol.la/posts/2027-01-01-01_are-engineers-obsolete/",
+    "users": 41
    },
    {
-    "title": "「明日から僕、何を食べたらいいの？」と言われ…息子を殺害した67歳被告が裁判で語った“生活苦” | FRIDAYデジタル",
-    "url": "https://friday.kodansha.co.jp/article/490950",
-    "users": 28
+    "title": "米国がイラン再攻撃、トランプ氏発表　イスラエル軍と共同作戦 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOGR0203H0S7A100C2000000/",
+    "users": 40
    },
    {
-    "title": "数年前スーパーの自動釣銭機でお札を取り忘れ、気づいた時にはすでになし…咄嗟に「警察！」と叫んだら、男が財布から5000円を取り出して「残ってましたよ～」→警察沙汰に",
-    "url": "https://togetter.com/li/2793159",
-    "users": 44
+    "title": "韓国26年輸出額で日本超え　1兆1931億ドルで世界4位へ | 毎日新聞",
+    "url": "https://mainichi.jp/articles/20270101/k00/00m/030/123000c",
+    "users": 137
    },
    {
-    "title": "士業vs私立文系ホワイトカラー、先にギュられるのはどっちか｜納豆🔩/Z世代上京上昇エリサラの憂鬱",
-    "url": "https://note.com/natto1919/n/ne03b9eda0825",
-    "users": 59
+    "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
+    "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
+    "users": 20
    },
    {
-    "title": "GitHub - OWASP/cve-lite-cli: Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transitive visibility, --fix, SBOMs, and practical remediation",
-    "url": "https://github.com/OWASP/CVE-Lite-CLI",
-    "users": 34
-   },
-   {
-    "title": "性交渉での感染が都市圏で増加…ウイルス原因の血液がん「ATL」1年以内の再発が7割、新薬開発の現在地 | TBS NEWS DIG",
-    "url": "https://newsdig.tbs.co.jp/articles/-/3190098",
+    "title": "ベーシックインカムは私達を体制の飼い犬にする、その後…… - シロクマの屑籠",
+    "url": "https://p-shirokuma.hatenadiary.com/entry/20270101/1798759800",
     "users": 24
    },
    {
-    "title": "スバル「インプレッサ」、日本仕様の生産終了へ　2027年夏ごろに：朝日新聞",
-    "url": "https://www.asahi.com/articles/ASVDX2G8QVDXULFA00BM.html",
-    "users": 33
+    "title": "高市早苗首相、習近平氏への接触「勇気振り絞ったわけではない」　G20サミット - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUA010UW0R00C27A1000000/",
+    "users": 39
    },
    {
-    "title": "首相、総裁選で無投票再選狙う　対立候補が現れるかが焦点 | NEWSjp",
-    "url": "https://news.jp/i/1511292207848358640",
-    "users": 5
-   },
-   {
-    "title": "初詣は増田神社にお詣りしましょう",
-    "url": "https://anond.hatelabo.jp/20270101003054",
-    "users": 8
-   },
-   {
-    "title": "高市首相が強くくぎ刺し「党首討論入れたらあかん」、集中審議で幕を開ける新年政局の見立てと内実",
-    "url": "https://diamond.jp/articles/-/406963",
-    "users": 6
-   },
-   {
-    "title": "天皇皇后両陛下 ことしも被災地を訪問へ | NHKニュース",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261231de99736",
-    "users": 19
-   },
-   {
-    "title": "米NSAなど5機関、AIで弱体化した現行暗号を名指し公表。あと4年許容から直ちに非推奨など、耐量子暗号移行が3年～8年前倒し | テクノエッジ TechnoEdge",
-    "url": "https://www.techno-edge.net/article/2026/12/31/6200.html",
-    "users": 16
-   },
-   {
-    "title": "【独自】「指導役」を別の隊員傷害疑い立件検討　死亡した自衛官の死因特定急ぐ　松本市での「訓練」｜信濃毎日新聞デジタル　信州・長野県のニュースサイト",
-    "url": "https://www.shinmai.co.jp/news/article/gf01dcr3lglcp1et5ufevn2g",
-    "users": 7
-   },
-   {
-    "title": "わたしとピンク・レディーの20年史【あれからアイドルは、幸せになれましたか】｜ 少 年 ア ヤ （松橋裕一郎）",
-    "url": "https://note.com/princess_ayapi/n/nf84747a239c2",
-    "users": 5
-   },
-   {
-    "title": "ロシア軍の攻勢はなぜ行き詰まったのか、元陸将が読み解くプーチンの3つの誤算と戦争をやめられない理由 戦争を続けても国力が衰え、終わらせても経済と権力構造が揺らぐプーチン政権のジレンマ | JBpress (ジェイビープレス)",
-    "url": "https://jbpress.ismedia.jp/articles/-/98776",
+    "title": "【謎】 シェイクスピアの作品、なぜかAmazonのベストセラーに入り始める : ゴールデンタイムズ",
+    "url": "https://goldennews.blog.jp/archives/52312043.html",
     "users": 14
    },
    {
-    "title": "紅白の裏では一方、テレ東の美川憲一は君の想像を超える…もうバケモノじゃねぇか「左上に体力ゲージがあるのかと思った」「エンタメしてんなぁｗ」",
-    "url": "https://togetter.com/li/2793150",
-    "users": 46
+    "title": "2027年はマンション買わない方がいい（一次取得者向け）｜そらまめ",
+    "url": "https://note.com/soramame_kusa/n/n757f4709d951",
+    "users": 164
    },
    {
-    "title": "東京駅の改札口で前の人が自分の乗車券も取っていってしまう事案が発生…別々に切符が出てくるはずなのになぜ？と疑問だらけ→駅員さんの手書きの紙切れで乗車することに",
-    "url": "https://togetter.com/li/2793175",
-    "users": 38
+    "title": "デリヘル呼んだら元同級生が来た - 第１９話 | ヤンマガWeb",
+    "url": "https://yanmaga.jp/viewer/comics/%E3%83%87%E3%83%AA%E3%83%98%E3%83%AB%E5%91%BC%E3%82%93%E3%81%A0%E3%82%89%E5%85%83%E5%90%8C%E7%B4%9A%E7%94%9F%E3%81%8C%E6%9D%A5%E3%81%9F/b267d7eca1686cf7119c4249c9fb7cf5?cid=06A0000000001030333E",
+    "users": 29
    },
    {
-    "title": "セブンイレブンのアプリで1万円以上の高級おせちを注文、引き取りに行ったら手違いで他のお客様に引き渡された模様…仕方なく安いものを受け取り、差額は返金になった話",
-    "url": "https://togetter.com/li/2793145",
-    "users": 35
-   },
-   {
-    "title": "Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita",
-    "url": "https://qiita.com/_nambu_/items/eeb2adb746e14eff8271",
-    "users": 127
-   },
-   {
-    "title": "黒沢清監督「ひとつの映画史の終焉」　イーストウッドさんを悼む：朝日新聞",
-    "url": "https://www.asahi.com/articles/ASVDX25CMVDXKQIP00WM.html",
-    "users": 6
-   },
-   {
-    "title": "三菱UFJやみずほ、個人情報｢持たず｣に転換　8000万口座サイバー防御 - 日本経済新聞",
-    "url": "https://www.nikkei.com/article/DGXZQOUB152AV0V11C26A2000000/",
-    "users": 32
-   },
-   {
-    "title": "Apple Silicon M1～M6上でLinux/Windowsを動作させるオープンソースプラットフォーム「Aurora Silicon」",
-    "url": "https://gigazine.net/news/20261231-linux-on-apple-silicon-m1-m6/",
+    "title": "『エルデンリング』実写映画版の監督、ゲームが好きすぎてキャスト陣を集め「実演プレイ会」していた。7周遊んだ強火ファン、まずは“原作の布教”から - AUTOMATON",
+    "url": "https://automaton-media.com/articles/newsjp/20270101-488088/",
     "users": 19
    },
    {
-    "title": "インプレッサ、販売終了へ　スバル、35年の歴史に幕 | NEWSjp",
-    "url": "https://news.jp/i/1511384098964308619",
-    "users": 11
+    "title": "新 美味しんぼ：大塚明夫インタビュー　父・大塚周夫さんから受け継ぐ海原雄山役　「親父だったら……」と考える - MANTANWEB（まんたんウェブ）",
+    "url": "https://mantan-web.jp/article/20261201dog00m200113000a.html",
+    "users": 14
    },
    {
-    "title": "自民党本部、愛知県知事選で新人の萱野稔人・津田塾大教授支持へ…県連は大村知事支援で事実上の分裂",
-    "url": "https://www.yomiuri.co.jp/election/20270101-GYT1T00001/",
-    "users": 4
+    "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
+    "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
+    "users": 9
+   },
+   {
+    "title": "「お楽しみの年末年始」前日に執行された西山省三死刑囚、国賠訴訟で生じていた法務当局との遺恨　　 - 内外タイムス",
+    "url": "https://naigaitimes.com/society/626543/",
+    "users": 110
+   },
+   {
+    "title": "ラーメン大好き小泉さん・121杯目 | チャンピオンクロス",
+    "url": "https://championcross.jp/episodes/55ecb949e95bc",
+    "users": 6
+   },
+   {
+    "title": "[年賀イラスト] やめろ好きになってしまう - もりぐちあきら | となりのヤングジャンプ",
+    "url": "https://tonarinoyj.jp/episode/12207421984660882073",
+    "users": 17
+   },
+   {
+    "title": "「C#がWindowsアプリ開発を衰退させた」Microsoft元幹部がWin32への回帰を提言 | ソフトアンテナ",
+    "url": "https://softantenna.com/blog/microsoft-exec-win32-csharp-windows-apps/",
+    "users": 43
+   },
+   {
+    "title": "高2の始業式、肌荒れを隠すためにコンシーラーしていたら、先生にバレて全校生徒がいる体育館で1人で立たされることに…メイク落としでニキビだらけの顔を拭かれて怒られた",
+    "url": "https://togetter.com/li/2793687",
+    "users": 61
+   },
+   {
+    "title": "2026年 このクソ映画が逆にすごい！13選",
+    "url": "https://www.gokkan-chinsaku.com/2026/12/kuso-2026.html",
+    "users": 12
+   },
+   {
+    "title": "2026 ベスト映画｜映画感想note",
+    "url": "https://note.com/movie_review525/n/n5b743f81c97f",
+    "users": 6
+   },
+   {
+    "title": "プログラミングも野球も未経験、それでもAIで戦略を立案　「東大野球部」学生アナリスト組織運営の工夫",
+    "url": "https://www.itmedia.co.jp/news/article/2701/02/2000004289/",
+    "users": 9
+   },
+   {
+    "title": "Chat titles and location data erroneously shared with our fraud prevention provider | Claude Help Center",
+    "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    "users": 10
+   },
+   {
+    "title": "東武鉄道、70歳まで運転士勤務可能に　50代大量退職に備え - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC100VQ0Q6A810C2000000/",
+    "users": 23
+   },
+   {
+    "title": "ヒトはいつ出現し、どう進化をたどってきたのか 【アップデート版 ver2.1】｜河田 雅圭",
+    "url": "https://note.com/masakadokawata/n/nb00a5bdfcc0b",
+    "users": 12
+   },
+   {
+    "title": "How we exposed customer account details on December 30",
+    "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+    "users": 12
+   },
+   {
+    "title": "気になってる人が男じゃなかった：伊瀬茉莉也×鬼頭明里インタビュー　「みつきになれた」「あやがしっくりきた」　掛け合いで生まれた空気感 - MANTANWEB（まんたんウェブ）",
+    "url": "https://mantan-web.jp/article/20261224dog00m200000000a.html",
+    "users": 5
+   },
+   {
+    "title": "紅白・ポケモン合唱に松本梨香は不在。大晦日が映した“アニソンは歌うが原曲の担い手は外す”構造 #エキスパートトピ（多根清史） - エキスパート - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/expert/articles/8adcf45141fd46feec4993a765813b17ad717fba",
+    "users": 91
+   },
+   {
+    "title": "第3話 やすらぎの日々 後編 / 葬送のフリーレン 別譚 - 山田鐘人/アベツカサ/八目迷 | サンデーうぇぶり",
+    "url": "https://www.sunday-webry.com/episode/12207421984702741114",
+    "users": 24
+   },
+   {
+    "title": "GitHub - RoanBrand/espix: A Unix(-like) kernel/runtime environment for ESP32, built on ESP-IDF.",
+    "url": "https://github.com/RoanBrand/espix",
+    "users": 6
    }
   ]
  },
- "history_days": 80,
+ "history_days": 81,
  "history_since": "2026-10-12",
  "dates": [
+  "2027-01-02",
   "2027-01-01",
   "2026-12-31",
   "2026-12-30",
@@ -608,90 +609,102 @@
  "wiki_yesterday": [
   {
    "article": "ソンミ村虐殺事件",
-   "views": 1712732
+   "views": 1757408
   },
   {
-   "article": "切り裂きジャック",
-   "views": 134860
+   "article": "ピンク・レディー",
+   "views": 618721
   },
   {
    "article": "ジョーンズタウン",
-   "views": 126023
+   "views": 446337
   },
   {
-   "article": "佐藤めぐみ",
-   "views": 124094
+   "article": "未唯mie",
+   "views": 240883
   },
   {
-   "article": "アクリフーズ農薬混入事件",
-   "views": 91920
+   "article": "増田惠子",
+   "views": 213104
   },
   {
-   "article": "モナキ",
-   "views": 85068
+   "article": "切り裂きジャック",
+   "views": 201350
   },
   {
-   "article": "日本レコード大賞",
-   "views": 76931
+   "article": "堺雅人",
+   "views": 194544
+  },
+  {
+   "article": "吉田拓郎",
+   "views": 174983
+  },
+  {
+   "article": "杏里",
+   "views": 173151
+  },
+  {
+   "article": "趣里",
+   "views": 154284
+  },
+  {
+   "article": "高田みづえ",
+   "views": 153695
   },
   {
    "article": "M!LK",
-   "views": 75063
+   "views": 153036
   },
   {
-   "article": "Mrs._GREEN_APPLE",
-   "views": 70468
+   "article": "L'Arc〜en〜Ciel",
+   "views": 150798
   },
   {
-   "article": "EBiDAN",
-   "views": 67272
+   "article": "朝井リョウ",
+   "views": 132266
   },
   {
-   "article": "山田五郎",
-   "views": 59542
+   "article": "Hyde",
+   "views": 128938
   },
   {
-   "article": "アイナ・ジ・エンド",
-   "views": 56182
-  },
-  {
-   "article": "ILLIT",
-   "views": 52019
+   "article": "TMNETWORK",
+   "views": 127172
   },
   {
    "article": "&TEAM",
-   "views": 44689
+   "views": 126666
   },
   {
-   "article": "BE：FIRST",
-   "views": 43484
+   "article": "EBiDAN",
+   "views": 123531
   },
   {
-   "article": "川口春奈",
-   "views": 42863
+   "article": "芦田愛菜",
+   "views": 116593
   },
   {
-   "article": "Ayumu_Imazu",
-   "views": 38962
-  },
-  {
-   "article": "大森元貴",
-   "views": 38055
-  },
-  {
-   "article": "堂本光一",
-   "views": 37086
-  },
-  {
-   "article": "利用者‐会話:MARIE-YELL",
-   "views": 34128
+   "article": "モナキ",
+   "views": 116430
   }
  ],
- "wiki_date": "2026-12-30",
+ "wiki_date": "2026-12-31",
  "wiki_rising": [
   {
    "article": "ソンミ村虐殺事件",
-   "recent_avg": 244676,
+   "recent_avg": 495734,
+   "base_avg": 0,
+   "ratio": null
+  },
+  {
+   "article": "ジョーンズタウン",
+   "recent_avg": 81766,
+   "base_avg": 0,
+   "ratio": null
+  },
+  {
+   "article": "切り裂きジャック",
+   "recent_avg": 48030,
    "base_avg": 0,
    "ratio": null
   },
@@ -712,11 +725,103 @@
    "recent_avg": 35799,
    "base_avg": 0,
    "ratio": null
+  },
+  {
+   "article": "ピンク・レディー",
+   "recent_avg": 90019,
+   "base_avg": 2655,
+   "ratio": 33.9
+  },
+  {
+   "article": "未唯mie",
+   "recent_avg": 34412,
+   "base_avg": 1581,
+   "ratio": 21.8
+  },
+  {
+   "article": "増田惠子",
+   "recent_avg": 30443,
+   "base_avg": 1430,
+   "ratio": 21.3
+  },
+  {
+   "article": "堺雅人",
+   "recent_avg": 40003,
+   "base_avg": 4016,
+   "ratio": 10.0
+  },
+  {
+   "article": "M!LK",
+   "recent_avg": 50251,
+   "base_avg": 11872,
+   "ratio": 4.2
+  },
+  {
+   "article": "EBiDAN",
+   "recent_avg": 39575,
+   "base_avg": 9890,
+   "ratio": 4.0
+  },
+  {
+   "article": "モナキ",
+   "recent_avg": 36293,
+   "base_avg": 10425,
+   "ratio": 3.5
+  },
+  {
+   "article": "ILLIT",
+   "recent_avg": 31039,
+   "base_avg": 9509,
+   "ratio": 3.3
   }
  ],
  "windows": {
   "7": {
    "recurring": [
+    {
+     "term": "新年早々",
+     "days": 2,
+     "sources": [
+      "x"
+     ],
+     "dates": [
+      "2027-01-01",
+      "2027-01-02"
+     ]
+    },
+    {
+     "term": "謹賀新年",
+     "days": 2,
+     "sources": [
+      "x"
+     ],
+     "dates": [
+      "2027-01-01",
+      "2027-01-02"
+     ]
+    },
+    {
+     "term": "新年の運試し",
+     "days": 2,
+     "sources": [
+      "x"
+     ],
+     "dates": [
+      "2027-01-01",
+      "2027-01-02"
+     ]
+    },
+    {
+     "term": "KPレスゲーム",
+     "days": 2,
+     "sources": [
+      "x"
+     ],
+     "dates": [
+      "2027-01-01",
+      "2027-01-02"
+     ]
+    },
     {
      "term": "年越しそば",
      "days": 2,
@@ -759,17 +864,6 @@
      "dates": [
       "2026-12-28",
       "2026-12-30"
-     ]
-    },
-    {
-     "term": "仕事納め",
-     "days": 2,
-     "sources": [
-      "x"
-     ],
-     "dates": [
-      "2026-12-26",
-      "2026-12-29"
      ]
     },
     {
@@ -834,123 +928,123 @@
     "articles": [
      {
       "article": "ソンミ村虐殺事件",
-      "views": 1712732
+      "views": 3470140
+     },
+     {
+      "article": "ピンク・レディー",
+      "views": 630134
+     },
+     {
+      "article": "ジョーンズタウン",
+      "views": 572360
+     },
+     {
+      "article": "M!LK",
+      "views": 351760
+     },
+     {
+      "article": "切り裂きジャック",
+      "views": 336210
      },
      {
       "article": "相模原障害者施設殺傷事件",
       "views": 307644
      },
      {
+      "article": "堺雅人",
+      "views": 280021
+     },
+     {
+      "article": "EBiDAN",
+      "views": 277026
+     },
+     {
       "article": "髙階恵美子",
       "views": 271163
+     },
+     {
+      "article": "モナキ",
+      "views": 254049
      },
      {
       "article": "タモリ",
       "views": 250590
      },
      {
-      "article": "M!LK",
-      "views": 209895
+      "article": "未唯mie",
+      "views": 240883
+     },
+     {
+      "article": "ILLIT",
+      "views": 217271
+     },
+     {
+      "article": "増田惠子",
+      "views": 213104
+     },
+     {
+      "article": "Mrs._GREEN_APPLE",
+      "views": 203769
      },
      {
       "article": "東国原英夫",
       "views": 195302
      },
      {
+      "article": "&TEAM",
+      "views": 180804
+     },
+     {
+      "article": "高田みづえ",
+      "views": 180157
+     },
+     {
+      "article": "吉田拓郎",
+      "views": 174983
+     },
+     {
+      "article": "杏里",
+      "views": 173151
+     },
+     {
+      "article": "芦田愛菜",
+      "views": 172908
+     },
+     {
       "article": "アクリフーズ農薬混入事件",
       "views": 168917
      },
      {
-      "article": "EBiDAN",
-      "views": 162323
+      "article": "小栗忠順",
+      "views": 163656
      },
      {
-      "article": "森本裕介",
-      "views": 157131
+      "article": "趣里",
+      "views": 154284
      },
      {
-      "article": "モナキ",
-      "views": 149874
+      "article": "佐野勇斗",
+      "views": 154107
+     },
+     {
+      "article": "L'Arc〜en〜Ciel",
+      "views": 150798
      },
      {
       "article": "アイナ・ジ・エンド",
       "views": 148329
      },
      {
-      "article": "小栗忠順",
-      "views": 140298
+      "article": "TMNETWORK",
+      "views": 140264
      },
      {
-      "article": "クリント・イーストウッド",
-      "views": 137097
+      "article": "朝井リョウ",
+      "views": 132266
      },
      {
-      "article": "切り裂きジャック",
-      "views": 134860
-     },
-     {
-      "article": "ミュージックステーション",
-      "views": 128671
-     },
-     {
-      "article": "ジョーンズタウン",
-      "views": 126023
-     },
-     {
-      "article": "佐藤めぐみ",
-      "views": 124094
-     },
-     {
-      "article": "ILLIT",
-      "views": 122069
-     },
-     {
-      "article": "VIVANT",
-      "views": 111174
-     },
-     {
-      "article": "Mrs._GREEN_APPLE",
-      "views": 109197
-     },
-     {
-      "article": "東郷青児",
-      "views": 102698
-     },
-     {
-      "article": "森山未唯",
-      "views": 101712
-     },
-     {
-      "article": "堺雅人",
-      "views": 101673
-     },
-     {
-      "article": "佐野勇斗",
-      "views": 98623
-     },
-     {
-      "article": "キューバ",
-      "views": 92795
-     },
-     {
-      "article": "超特急_(音楽グループ)",
-      "views": 87114
-     },
-     {
-      "article": "マイケル・ジャクソン",
-      "views": 86485
-     },
-     {
-      "article": "久米宏",
-      "views": 86101
-     },
-     {
-      "article": "草薙和輝",
-      "views": 84778
-     },
-     {
-      "article": "菅野智之",
-      "views": 82368
+      "article": "Hyde",
+      "views": 128938
      }
     ]
    }
@@ -1092,15 +1186,92 @@
      ]
     },
     {
-     "term": "週の真ん中",
-     "days": 3,
+     "term": "ダテニム",
+     "days": 2,
+     "sources": [
+      "google",
+      "x"
+     ],
+     "dates": [
+      "2026-12-07",
+      "2027-01-02"
+     ]
+    },
+    {
+     "term": "神戸くん",
+     "days": 2,
      "sources": [
       "x"
      ],
      "dates": [
-      "2026-12-03",
-      "2026-12-09",
-      "2026-12-16"
+      "2026-12-17",
+      "2027-01-02"
+     ]
+    },
+    {
+     "term": "右京さん",
+     "days": 2,
+     "sources": [
+      "x"
+     ],
+     "dates": [
+      "2026-12-17",
+      "2027-01-02"
+     ]
+    },
+    {
+     "term": "すき焼き",
+     "days": 2,
+     "sources": [
+      "x"
+     ],
+     "dates": [
+      "2026-12-21",
+      "2027-01-02"
+     ]
+    },
+    {
+     "term": "新年早々",
+     "days": 2,
+     "sources": [
+      "x"
+     ],
+     "dates": [
+      "2027-01-01",
+      "2027-01-02"
+     ]
+    },
+    {
+     "term": "謹賀新年",
+     "days": 2,
+     "sources": [
+      "x"
+     ],
+     "dates": [
+      "2027-01-01",
+      "2027-01-02"
+     ]
+    },
+    {
+     "term": "新年の運試し",
+     "days": 2,
+     "sources": [
+      "x"
+     ],
+     "dates": [
+      "2027-01-01",
+      "2027-01-02"
+     ]
+    },
+    {
+     "term": "KPレスゲーム",
+     "days": 2,
+     "sources": [
+      "x"
+     ],
+     "dates": [
+      "2027-01-01",
+      "2027-01-02"
      ]
     },
     {
@@ -1225,108 +1396,34 @@
       "2026-12-28",
       "2026-12-29"
      ]
-    },
-    {
-     "term": "時短アイテム50個",
-     "days": 2,
-     "sources": [
-      "x"
-     ],
-     "dates": [
-      "2026-12-28",
-      "2026-12-29"
-     ]
-    },
-    {
-     "term": "ロブチェン",
-     "days": 2,
-     "sources": [
-      "google",
-      "x"
-     ],
-     "dates": [
-      "2026-12-27",
-      "2026-12-28"
-     ]
-    },
-    {
-     "term": "有馬記念",
-     "days": 2,
-     "sources": [
-      "x"
-     ],
-     "dates": [
-      "2026-12-27",
-      "2026-12-28"
-     ]
-    },
-    {
-     "term": "マイナポータル",
-     "days": 2,
-     "sources": [
-      "x"
-     ],
-     "dates": [
-      "2026-12-23",
-      "2026-12-26"
-     ]
-    },
-    {
-     "term": "サモーン",
-     "days": 2,
-     "sources": [
-      "x"
-     ],
-     "dates": [
-      "2026-12-04",
-      "2026-12-25"
-     ]
-    },
-    {
-     "term": "サンタさん",
-     "days": 2,
-     "sources": [
-      "x"
-     ],
-     "dates": [
-      "2026-12-24",
-      "2026-12-25"
-     ]
-    },
-    {
-     "term": "クリぼっち",
-     "days": 2,
-     "sources": [
-      "x"
-     ],
-     "dates": [
-      "2026-12-24",
-      "2026-12-25"
-     ]
     }
    ],
    "wiki": {
     "covered_days": 30,
     "articles": [
      {
-      "article": "大阪大学",
-      "views": 2267482
-     },
-     {
       "article": "ソンミ村虐殺事件",
-      "views": 1712732
+      "views": 3470140
      },
      {
-      "article": "学習",
-      "views": 605439
+      "article": "ピンク・レディー",
+      "views": 691205
+     },
+     {
+      "article": "M!LK",
+      "views": 624811
      },
      {
       "article": "宇野千代",
-      "views": 543832
+      "views": 578663
+     },
+     {
+      "article": "ジョーンズタウン",
+      "views": 572360
      },
      {
       "article": "小栗忠順",
-      "views": 543178
+      "views": 565852
      },
      {
       "article": "河合郁人",
@@ -1334,47 +1431,51 @@
      },
      {
       "article": "VIVANT",
-      "views": 528205
+      "views": 516770
      },
      {
       "article": "豪快キャプテン",
       "views": 513963
      },
      {
-      "article": "M!LK",
-      "views": 483627
+      "article": "EBiDAN",
+      "views": 504500
+     },
+     {
+      "article": "モナキ",
+      "views": 493817
+     },
+     {
+      "article": "ILLIT",
+      "views": 435971
+     },
+     {
+      "article": "富栄ドラム",
+      "views": 409232
      },
      {
       "article": "クリント・イーストウッド",
       "views": 403155
      },
      {
-      "article": "EBiDAN",
-      "views": 392137
+      "article": "堺雅人",
+      "views": 372392
      },
      {
-      "article": "モナキ",
-      "views": 377387
+      "article": "芦田愛菜",
+      "views": 363814
      },
      {
       "article": "尾崎士郎",
-      "views": 370538
-     },
-     {
-      "article": "富栄ドラム",
-      "views": 357339
-     },
-     {
-      "article": "オープンハウスグループ",
-      "views": 355612
-     },
-     {
-      "article": "ILLIT",
-      "views": 352933
+      "views": 352653
      },
      {
       "article": "薬屋のひとりごと",
       "views": 341853
+     },
+     {
+      "article": "切り裂きジャック",
+      "views": 336210
      },
      {
       "article": "宮川大助・花子",
@@ -1386,11 +1487,7 @@
      },
      {
       "article": "高橋文哉",
-      "views": 320155
-     },
-     {
-      "article": "ウィキペディア",
-      "views": 318639
+      "views": 313537
      },
      {
       "article": "焼身自殺",
@@ -1405,8 +1502,8 @@
       "views": 307644
      },
      {
-      "article": "豊臣秀長",
-      "views": 297678
+      "article": "ウィキペディア",
+      "views": 306416
      },
      {
       "article": "滝川クリステル",
@@ -1417,16 +1514,12 @@
       "views": 290775
      },
      {
-      "article": "麻枝准",
-      "views": 273118
+      "article": "豊臣秀長",
+      "views": 288908
      },
      {
-      "article": "髙階恵美子",
-      "views": 271163
-     },
-     {
-      "article": "森山未唯",
-      "views": 261486
+      "article": "大阪大学",
+      "views": 285909
      }
     ]
    }
@@ -1878,8 +1971,12 @@
     "covered_days": 89,
     "articles": [
      {
+      "article": "ソンミ村虐殺事件",
+      "views": 3470140
+     },
+     {
       "article": "宇野千代",
-      "views": 2651639
+      "views": 2662308
      },
      {
       "article": "大阪大学",
@@ -1887,15 +1984,7 @@
      },
      {
       "article": "VIVANT",
-      "views": 1854384
-     },
-     {
-      "article": "ソンミ村虐殺事件",
-      "views": 1712732
-     },
-     {
-      "article": "簗和生",
-      "views": 1324033
+      "views": 1845129
      },
      {
       "article": "学習",
@@ -1903,27 +1992,27 @@
      },
      {
       "article": "M!LK",
-      "views": 1104601
+      "views": 1245699
      },
      {
-      "article": "福原遥",
-      "views": 1078790
+      "article": "簗和生",
+      "views": 1175413
      },
      {
       "article": "石橋静河",
-      "views": 1063401
+      "views": 1123265
+     },
+     {
+      "article": "モナキ",
+      "views": 1122478
      },
      {
       "article": "富栄ドラム",
-      "views": 1029956
+      "views": 1092007
      },
      {
       "article": "熊谷正寿",
       "views": 1017631
-     },
-     {
-      "article": "モナキ",
-      "views": 1013645
      },
      {
       "article": "豊臣秀次",
@@ -1946,32 +2035,40 @@
       "views": 786236
      },
      {
-      "article": "持統天皇",
-      "views": 732929
+      "article": "EBiDAN",
+      "views": 783423
      },
      {
       "article": "小栗忠順",
-      "views": 726436
+      "views": 760911
+     },
+     {
+      "article": "持統天皇",
+      "views": 732929
      },
      {
       "article": "渋谷謙人",
       "views": 716165
      },
      {
+      "article": "堺雅人",
+      "views": 712076
+     },
+     {
+      "article": "ピンク・レディー",
+      "views": 691205
+     },
+     {
       "article": "ブラッサム",
-      "views": 711802
+      "views": 688047
      },
      {
       "article": "土田大",
       "views": 680096
      },
      {
-      "article": "EBiDAN",
-      "views": 672632
-     },
-     {
-      "article": "山形一家3人殺傷事件",
-      "views": 639899
+      "article": "芦田愛菜",
+      "views": 669126
      },
      {
       "article": "ジェンスン・フアン",
@@ -1986,16 +2083,12 @@
       "views": 589077
      },
      {
-      "article": "リンリン_(俳優)",
-      "views": 567638
+      "article": "ILLIT",
+      "views": 581811
      },
      {
-      "article": "村上龍",
-      "views": 560151
-     },
-     {
-      "article": "ウィキペディア",
-      "views": 553810
+      "article": "ジョーンズタウン",
+      "views": 572360
      }
     ]
    }
